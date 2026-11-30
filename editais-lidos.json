@@ -2023,13 +2023,13 @@
  },
  "https://diofe.portal.ap.gov.br/portal/visualizacoes/pdf/10182/#e:10182/#p:14": {
   "erro": "sem texto (PDF escaneado?)",
-  "em": "2026-11-29T02:20:52.956Z",
-  "tentativas": 2
+  "em": "2026-11-30T03:03:39.109Z",
+  "tentativas": 3
  },
  "https://diofe.portal.ap.gov.br/portal/visualizacoes/pdf/10182/#e:10182/#p:72": {
   "erro": "sem texto (PDF escaneado?)",
-  "em": "2026-11-29T02:20:54.159Z",
-  "tentativas": 2
+  "em": "2026-11-30T03:03:40.291Z",
+  "tentativas": 3
  },
  "https://arquivos-site.institutoaocp.org.br/publicacoes/79c58cdd-9574-48a5-970a-34bf391ebe78.pdf": {
   "cargos": [
@@ -2292,60 +2292,195 @@
   "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/edital-dvacad-fm-213-2026-2026102313422223672231250": {
-  "cargos": [],
-  "vagas": null,
+  "cargos": [
+   {
+    "nome": "Professor Titular",
+    "vagas": 1
+   }
+  ],
+  "vagas": 1,
   "prova": null,
-  "metodo": "regras",
-  "em": "2026-11-28T18:03:28.027Z",
-  "tentativas": 1
+  "metodo": "ia",
+  "em": "2026-11-30T03:06:49.459Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/universidade-estadual-paulista/edital-n-476-2026-de-23-de-outubro-de-2026-202610231344416162231130": {
-  "cargos": [],
-  "vagas": null,
+  "cargos": [
+   {
+    "nome": "Professor Substituto",
+    "vagas": 4
+   }
+  ],
+  "vagas": 4,
   "prova": null,
-  "metodo": "regras",
-  "em": "2026-11-28T18:03:29.222Z",
-  "tentativas": 1
+  "metodo": "ia",
+  "em": "2026-11-30T03:08:30.869Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/ministerio-publico/edital-n-108-2026-de-23-de-outubro-de-2026-202610231340662231484": {
-  "cargos": [],
+  "cargos": [
+   {
+    "nome": "Analista Jurídico",
+    "vagas": null
+   }
+  ],
   "vagas": null,
   "prova": null,
-  "metodo": "regras",
-  "em": "2026-11-28T18:03:30.576Z",
-  "tentativas": 1
+  "metodo": "ia",
+  "em": "2026-11-30T03:10:15.805Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/secretaria-da-administracao-penitenciaria/edital-n-ccp-n-031-2026-de-23-de-outubro-de-2026-202610231312103462231447": {
-  "cargos": [],
+  "cargos": [
+   {
+    "nome": "Agente de Segurança Penitenciária",
+    "vagas": null
+   }
+  ],
   "vagas": null,
   "prova": null,
-  "metodo": "regras",
-  "em": "2026-11-28T18:03:31.548Z",
-  "tentativas": 1
+  "metodo": "ia",
+  "em": "2026-11-30T03:10:18.301Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/secretaria-de-ciencia-tecnologia-e-inovacao/concurso-n-0801-de-23-de-outubro-de-2026-202610231314172742231215": {
-  "cargos": [],
+  "cargos": [
+   {
+    "nome": "Comportamento Organizacional",
+    "vagas": null
+   },
+   {
+    "nome": "Planejamento e Desenvolvimento do TCC em Química",
+    "vagas": null
+   },
+   {
+    "nome": "Química dos Polímeros",
+    "vagas": null
+   },
+   {
+    "nome": "Técnica Dietética II",
+    "vagas": null
+   },
+   {
+    "nome": "Ações Estratégicas de Marketing",
+    "vagas": null
+   },
+   {
+    "nome": "Planejamento e Desenvolvimento do TCC em Logística",
+    "vagas": null
+   },
+   {
+    "nome": "Geografia",
+    "vagas": null
+   },
+   {
+    "nome": "Estudos Avançados em Ciências de Natureza e suas Tecnologias",
+    "vagas": null
+   },
+   {
+    "nome": "Teoria Geral do Processo",
+    "vagas": null
+   },
+   {
+    "nome": "Administração Financeira e Orçamentária",
+    "vagas": null
+   },
+   {
+    "nome": "Projeto Integrador II",
+    "vagas": null
+   },
+   {
+    "nome": "Teoria e Técnica Profissional do Guia de Turismo Regional",
+    "vagas": null
+   },
+   {
+    "nome": "Química",
+    "vagas": null
+   },
+   {
+    "nome": "História",
+    "vagas": null
+   },
+   {
+    "nome": "Projetos de Tecnologia de Informação e Comunicação",
+    "vagas": null
+   }
+  ],
   "vagas": null,
   "prova": null,
-  "metodo": "regras",
-  "em": "2026-11-28T18:03:32.865Z",
-  "tentativas": 1
+  "metodo": "ia",
+  "em": "2026-11-30T03:10:21.557Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/ministerio-publico/edital-n-107-2026-de-22-de-outubro-de-2026-202610231340662231473": {
-  "cargos": [],
+  "cargos": [
+   {
+    "nome": "Oficial de Promotoria I",
+    "vagas": null
+   }
+  ],
   "vagas": null,
   "prova": null,
-  "metodo": "regras",
-  "em": "2026-11-28T18:03:34.168Z",
-  "tentativas": 1
+  "metodo": "ia",
+  "em": "2026-11-30T03:10:23.832Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/secretaria-de-ciencia-tecnologia-e-inovacao/concurso-n-1301-de-23-de-outubro-de-2026-202610231314172742230476": {
-  "cargos": [],
+  "cargos": [
+   {
+    "nome": "Cálculo",
+    "vagas": null
+   },
+   {
+    "nome": "Gestão de Custos",
+    "vagas": null
+   },
+   {
+    "nome": "Gestão Ambiental e da Qualidade na Construção Civil (Controle de Obras)",
+    "vagas": null
+   },
+   {
+    "nome": "Infraestrutura Física em Redes de Computadores (Segurança da Informação)",
+    "vagas": null
+   },
+   {
+    "nome": "Matemática e Estatística (Gestão Pública)",
+    "vagas": null
+   },
+   {
+    "nome": "Sistemas Integrados de Gestão (Gestão Pública)",
+    "vagas": null
+   },
+   {
+    "nome": "Inglês V",
+    "vagas": null
+   },
+   {
+    "nome": "Fisiologia Humana",
+    "vagas": null
+   },
+   {
+    "nome": "Teoria das Organizações",
+    "vagas": null
+   },
+   {
+    "nome": "Humanidades",
+    "vagas": null
+   },
+   {
+    "nome": "Estatística Aplicada à Gestão",
+    "vagas": null
+   },
+   {
+    "nome": "Computação em Nuvem II",
+    "vagas": null
+   }
+  ],
   "vagas": null,
   "prova": null,
-  "metodo": "regras",
-  "em": "2026-11-28T18:03:35.307Z",
-  "tentativas": 1
+  "metodo": "ia",
+  "em": "2026-11-30T03:10:26.895Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/universidade-estadual-paulista/edital-n-477-2026-de-23-de-outubro-de-2026-202610231344416162231163": {
   "cargos": [
@@ -2378,155 +2513,155 @@
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-11-29T02:26:09.847Z",
-  "tentativas": 1
+  "em": "2026-11-30T03:10:28.722Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/edital-igc-usp-atac-n-21-2026-de-22-de-outubro-de-2026-20261022134224362226365": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-11-29T02:26:11.042Z",
-  "tentativas": 1
+  "em": "2026-11-30T03:10:29.915Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/secretaria-de-ciencia-tecnologia-e-inovacao/concurso-n-1301-de-22-de-outubro-de-2026-202610221314172742226677": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-11-29T02:26:12.237Z",
-  "tentativas": 1
+  "em": "2026-11-30T03:10:31.099Z",
+  "tentativas": 2
  },
  "https://ioes.dio.es.gov.br/portal/visualizacoes/pdf/11579/#e:11579/#p:20": {
   "erro": "sem texto (PDF escaneado?)",
-  "em": "2026-11-29T02:26:13.892Z",
-  "tentativas": 1
+  "em": "2026-11-30T03:10:32.830Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/secretaria-de-ciencia-tecnologia-e-inovacao/concurso-n-0301-de-21-de-outubro-de-2026-202610211314172742223149": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-11-29T02:26:15.312Z",
-  "tentativas": 1
+  "em": "2026-11-30T03:10:34.232Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/secretaria-da-fazenda-e-planejamento/edital-n-02-2026-de-21-de-outubro-de-2026-2026102113262162223475": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-11-29T02:26:17.062Z",
-  "tentativas": 1
+  "em": "2026-11-30T03:10:35.942Z",
+  "tentativas": 2
  },
  "https://diofe.portal.ap.gov.br/portal/visualizacoes/pdf/10141/#e:10141/#p:23": {
   "erro": "sem texto (PDF escaneado?)",
-  "em": "2026-11-29T02:26:18.818Z",
-  "tentativas": 1
+  "em": "2026-11-30T03:10:37.648Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/secretaria-de-ciencia-tecnologia-e-inovacao/concurso-n-0901-de-20-de-outubro-de-2026-202610201314172742218741": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-11-29T02:26:19.828Z",
-  "tentativas": 1
+  "em": "2026-11-30T03:10:38.654Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/abertura-concurso-n-052026-de-20-de-outubro-de-2026-2026102013422463672216896": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-11-29T02:26:20.838Z",
-  "tentativas": 1
+  "em": "2026-11-30T03:10:39.733Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/abertura-concurso-n-062026-de-20-de-outubro-de-2026-2026102013422463672216907": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-11-29T02:26:21.849Z",
-  "tentativas": 1
+  "em": "2026-11-30T03:10:40.753Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/secretaria-de-ciencia-tecnologia-e-inovacao/concurso-n-1301-de-20-de-outubro-de-2026-202610201314172742218188": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-11-29T02:26:22.867Z",
-  "tentativas": 1
+  "em": "2026-11-30T03:10:41.766Z",
+  "tentativas": 2
  },
  "https://diofe.portal.ap.gov.br/portal/visualizacoes/pdf/10140/#e:10140/#p:108": {
   "erro": "sem texto (PDF escaneado?)",
-  "em": "2026-11-29T02:26:24.465Z",
-  "tentativas": 1
+  "em": "2026-11-30T03:10:43.317Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/secretaria-de-ciencia-tecnologia-e-inovacao/concurso-n-1302-de-19-de-outubro-de-2026-202610191314172742214750": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-11-29T02:26:26.912Z",
-  "tentativas": 1
+  "em": "2026-11-30T03:10:45.874Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/comunicado-n-202-2026-ref-concurso-n-111-2026-202610191342291662213720": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-11-29T02:26:27.927Z",
-  "tentativas": 1
+  "em": "2026-11-30T03:10:46.874Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/secretaria-de-ciencia-tecnologia-e-inovacao/concurso-n-1301-de-19-de-outubro-de-2026-202610191314172742214724": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-11-29T02:26:28.986Z",
-  "tentativas": 1
+  "em": "2026-11-30T03:10:47.942Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/defensoria-publica-do-estado/comunicado-concurso-202610191341101662215219": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-11-29T02:26:29.998Z",
-  "tentativas": 1
+  "em": "2026-11-30T03:10:48.947Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/universidade-estadual-paulista/edital-n-258-2026-stgp-abertura-de-inscricoes-2026101913444112742215434": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-11-29T02:26:31.216Z",
-  "tentativas": 1
+  "em": "2026-11-30T03:10:50.238Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/defensoria-publica-do-estado/comunicado-concurso-de-16-de-outubro-de-2026-202610161341101662211363": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-11-29T02:26:32.213Z",
-  "tentativas": 1
+  "em": "2026-11-30T03:10:51.239Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/secretaria-de-ciencia-tecnologia-e-inovacao/concurso-n-0801-de-16-de-outubro-de-2026-202610161314172742211904": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-11-29T02:26:33.810Z",
-  "tentativas": 1
+  "em": "2026-11-30T03:10:54.502Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/secretaria-de-ciencia-tecnologia-e-inovacao/concurso-n-0301-de-16-de-outubro-de-2026-202610161314172742212207": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-11-29T02:26:35.648Z",
-  "tentativas": 1
+  "em": "2026-11-30T03:10:56.138Z",
+  "tentativas": 2
  },
  "https://diariooficial.abc.go.gov.br/portal/visualizacoes/pdf/7457/#e:7457/#p:69": {
   "erro": "sem texto (PDF escaneado?)",
-  "em": "2026-11-29T02:26:37.559Z",
-  "tentativas": 1
+  "em": "2026-11-30T03:10:58.360Z",
+  "tentativas": 2
  }
 }

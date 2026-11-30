@@ -719,14 +719,6 @@
   "em": "2026-11-26T19:54:37.173Z",
   "tentativas": 3
  },
- "https://arquivos-site.institutoaocp.org.br/publicacoes/51d24a11-8294-451c-a5bf-71700825d86f.pdf": {
-  "cargos": [],
-  "vagas": null,
-  "prova": "2026-12-13",
-  "metodo": "regras",
-  "em": "2026-11-26T19:54:39.891Z",
-  "tentativas": 3
- },
  "https://arquivos-site.institutoaocp.org.br/publicacoes/a225ec70-1b52-4471-95e7-9d3fb5d03592.pdf": {
   "cargos": [],
   "vagas": null,
@@ -774,55 +766,6 @@
   "metodo": "regras",
   "em": "2026-11-27T19:53:07.621Z",
   "tentativas": 3
- },
- "https://arquivos-site.institutoaocp.org.br/publicacoes/dd8cc889-2d00-4550-8c2b-20f9035a53ac.pdf": {
-  "cargos": [
-   {
-    "nome": "AGENTE DE SANEAMENTO - ASSISTENTE ADMINISTRATIVO",
-    "vagas": null
-   },
-   {
-    "nome": "AGENTE DE SANEAMENTO - AUXILIAR TÉCNICO",
-    "vagas": null
-   },
-   {
-    "nome": "AGENTE DE SANEAMENTO - OFICIAL DE SERVIÇOS E OBRAS",
-    "vagas": null
-   },
-   {
-    "nome": "AGENTE DE SANEAMENTO - OPERADOR DE ESTAÇÃO",
-    "vagas": null
-   },
-   {
-    "nome": "ANALISTA DE SANEAMENTO - ADVOGADO",
-    "vagas": null
-   },
-   {
-    "nome": "ANALISTA DE SANEAMENTO - BIÓLOGO",
-    "vagas": null
-   },
-   {
-    "nome": "ANALISTA DE SANEAMENTO - CONTADOR",
-    "vagas": null
-   },
-   {
-    "nome": "ANALISTA DE SANEAMENTO - ENGENHEIRO (ELÉTRICA)",
-    "vagas": null
-   },
-   {
-    "nome": "TÉCNICO EM SANEAMNETO - TÉCNICO EM EDIFICAÇÕES",
-    "vagas": null
-   },
-   {
-    "nome": "TÉCNICO EM SANEAMNETO - TÉCNICO EM MANUTENÇÃO",
-    "vagas": null
-   }
-  ],
-  "vagas": null,
-  "prova": null,
-  "metodo": "ia",
-  "em": "2026-11-24T20:21:39.084Z",
-  "tentativas": 1
  },
  "https://arquivos-site.institutoaocp.org.br/publicacoes/f5ee9155-1c28-4185-b303-b40823aa323d.pdf": {
   "cargos": [
@@ -2144,152 +2087,232 @@
  },
  "https://diariooficial.abc.go.gov.br/portal/visualizacoes/pdf/7461/#e:7461/#p:85": {
   "erro": "sem texto (PDF escaneado?)",
-  "em": "2026-11-29T18:06:31.406Z",
-  "tentativas": 2
+  "em": "2026-11-30T23:00:19.971Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/executivo/secretaria-de-ciencia-tecnologia-e-inovacao/concurso-n-1301-de-28-de-outubro-de-2026-202610281314172742242231": {
-  "cargos": [],
+  "cargos": [
+   {
+    "nome": "PROGRAMAÇÃO PARA DISPOSITIVOS MÓVEIS",
+    "vagas": null
+   },
+   {
+    "nome": "TÉCNICAS AVANÇADAS DE BANCO DE DADOS RELACIONAL E NÃO RELACIONAL",
+    "vagas": null
+   },
+   {
+    "nome": "MARKETING DE RELACIONAMENTO",
+    "vagas": null
+   },
+   {
+    "nome": "COMPUTAÇÃO EM NUVEM I",
+    "vagas": null
+   },
+   {
+    "nome": "METODOLOGIA DE PROJETO DE REDES DE COMPUTADORES",
+    "vagas": null
+   },
+   {
+    "nome": "GERENCIAMENTO DA CADEIA DE DISTRIBUIÇÃO",
+    "vagas": null
+   },
+   {
+    "nome": "LÍNGUA ESPANHOLA I",
+    "vagas": null
+   },
+   {
+    "nome": "ESTRATÉGIA DE INTERNACIONALIZAÇÃO DE NOVOS NEGÓCIOS",
+    "vagas": null
+   },
+   {
+    "nome": "PROJETO DO PRODUTO I",
+    "vagas": null
+   },
+   {
+    "nome": "AUDITORIA E QUALIDADE EM GESTÃO DE PESSOAS",
+    "vagas": null
+   },
+   {
+    "nome": "SEGURANÇA E DEFESA CIBERNÉTICA",
+    "vagas": null
+   },
+   {
+    "nome": "TÉCNICAS DE PROGRAMAÇÃO II",
+    "vagas": null
+   },
+   {
+    "nome": "DESENVOLVIMENTO WEB II",
+    "vagas": null
+   },
+   {
+    "nome": "TÓPICOS AVANÇADOS EM GESTÃO EMPRESARIAL",
+    "vagas": null
+   },
+   {
+    "nome": "SOCIEDADE, TECNOLOGIA E INOVAÇÃO",
+    "vagas": null
+   },
+   {
+    "nome": "TECNOLOGIAS DIGITAIS IV",
+    "vagas": null
+   }
+  ],
   "vagas": null,
   "prova": null,
-  "metodo": "regras",
-  "em": "2026-11-29T18:20:08.285Z",
-  "tentativas": 2
+  "metodo": "ia",
+  "em": "2026-11-30T23:04:12.335Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/executivo/secretaria-de-ciencia-tecnologia-e-inovacao/concurso-n-0901-de-28-de-outubro-de-2026-202610281314172742242160": {
-  "cargos": [],
-  "vagas": null,
+  "cargos": [
+   {
+    "nome": "Professor de Ensino Médio e Técnico",
+    "vagas": 1
+   }
+  ],
+  "vagas": 1,
   "prova": null,
-  "metodo": "regras",
-  "em": "2026-11-29T18:20:09.523Z",
-  "tentativas": 2
+  "metodo": "ia",
+  "em": "2026-11-30T23:05:03.715Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/executivo/secretaria-da-fazenda-e-planejamento/edital-n-n-03-2026-de-28-de-outubro-de-2026-2026102813262162243292": {
-  "cargos": [],
+  "cargos": [
+   {
+    "nome": "Analista em Planejamento, Orçamento e Finanças Públicas",
+    "vagas": null
+   }
+  ],
   "vagas": null,
   "prova": null,
-  "metodo": "regras",
-  "em": "2026-11-29T18:20:10.725Z",
-  "tentativas": 2
+  "metodo": "ia",
+  "em": "2026-11-30T23:08:12.827Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/abertura-concurso-de-professor-doutor-edital-ee-n-061-2026-de-27-de-outubro-de-2026-202610271342253672237922": {
-  "cargos": [],
-  "vagas": null,
+  "cargos": [
+   {
+    "nome": "Professor Doutor",
+    "vagas": 1
+   }
+  ],
+  "vagas": 1,
   "prova": null,
-  "metodo": "regras",
-  "em": "2026-11-29T18:20:11.804Z",
-  "tentativas": 2
+  "metodo": "ia",
+  "em": "2026-11-30T23:10:03.212Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/executivo/universidade-estadual-de-campinas/edital-n-22-p-22057-2024-de-27-de-outubro-de-2026-20261027134322762236614": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-11-29T18:20:12.887Z",
-  "tentativas": 2
+  "em": "2026-11-30T23:10:05.011Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/executivo/secretaria-de-ciencia-tecnologia-e-inovacao/concurso-n-0901-de-27-de-outubro-de-2026-202610271314172742238089": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-11-29T18:20:14.464Z",
-  "tentativas": 2
+  "em": "2026-11-30T23:10:07.189Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/executivo/secretaria-de-ciencia-tecnologia-e-inovacao/concurso-n-1301-de-27-de-outubro-de-2026-202610271314172742238150": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-11-29T18:20:19.160Z",
-  "tentativas": 2
+  "em": "2026-11-30T23:10:09.542Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/executivo/secretaria-de-ciencia-tecnologia-e-inovacao/concurso-n-1302-de-27-de-outubro-de-2026-202610271314172742238176": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-11-29T18:20:21.407Z",
-  "tentativas": 2
+  "em": "2026-11-30T23:10:11.790Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/concurso-n-21-2026-202610271342222742237249": {
   "cargos": [],
   "vagas": null,
   "prova": "2026-26",
   "metodo": "regras",
-  "em": "2026-11-29T18:20:22.367Z",
-  "tentativas": 2
+  "em": "2026-11-30T23:10:12.811Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/executivo/secretaria-de-ciencia-tecnologia-e-inovacao/concurso-n-0801-de-27-de-outubro-de-2026-202610271314172742238967": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-11-29T18:20:23.556Z",
-  "tentativas": 2
+  "em": "2026-11-30T23:10:14.043Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/executivo/universidade-estadual-paulista/edital-n-262-2026-stgp-abertura-de-inscricoes-2026102713444112742237968": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-11-29T18:20:24.691Z",
-  "tentativas": 2
+  "em": "2026-11-30T23:10:15.294Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/executivo/universidade-estadual-paulista/edital-n-261-2026-stgp-abertura-de-inscricoes-2026102713444112742237346": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-11-29T18:20:25.787Z",
-  "tentativas": 2
+  "em": "2026-11-30T23:10:16.548Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/executivo/secretaria-de-ciencia-tecnologia-e-inovacao/concurso-n-1301-de-26-de-outubro-de-2026-202610261314172742234481": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-11-29T18:20:26.902Z",
-  "tentativas": 2
+  "em": "2026-11-30T23:10:17.780Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/executivo/secretaria-de-ciencia-tecnologia-e-inovacao/concurso-n-0901-de-26-de-outubro-de-2026-202610261314172742234363": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-11-29T18:20:27.857Z",
-  "tentativas": 2
+  "em": "2026-11-30T23:10:18.832Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/abertura-concurso-de-livre-docencia-edital-fmvz-n-32-2026-2026102613422253672235432": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-11-29T18:20:28.940Z",
-  "tentativas": 2
+  "em": "2026-11-30T23:10:20.052Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/executivo/universidade-estadual-paulista/abertura-concurso-n-356-2026-20261026134441913672234074": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-11-29T18:20:30.022Z",
-  "tentativas": 2
+  "em": "2026-11-30T23:10:21.285Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/abertura-concurso-de-livre-docencia-edital-fmvz-n-31-2026-2026102613422253672235367": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-11-29T18:20:31.103Z",
-  "tentativas": 2
+  "em": "2026-11-30T23:10:22.514Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/edital-dvacad-fm-215-2026-2026102613422221662235245": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-11-29T18:20:32.051Z",
-  "tentativas": 2
+  "em": "2026-11-30T23:10:23.535Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/edital-dvacad-fm-213-2026-2026102313422223672231250": {
   "cargos": [
@@ -2663,5 +2686,122 @@
   "erro": "sem texto (PDF escaneado?)",
   "em": "2026-11-30T03:10:58.360Z",
   "tentativas": 2
+ },
+ "https://arquivos-site.institutoaocp.org.br/publicacoes/3caecbaa-9732-48e9-9dcd-ff67d2acfbe6.pdf": {
+  "cargos": [
+   {
+    "nome": "Analista em Gestão Previdenciária",
+    "vagas": 8
+   },
+   {
+    "nome": "Analista Previdenciário - Jurídico",
+    "vagas": null
+   },
+   {
+    "nome": "Analista Previdenciário - Administrador",
+    "vagas": 5
+   },
+   {
+    "nome": "Analista Previdenciário – TI",
+    "vagas": null
+   },
+   {
+    "nome": "Analista Previdenciário – Psicólogo",
+    "vagas": null
+   },
+   {
+    "nome": "Analista Previdenciário – Assistente Social",
+    "vagas": null
+   },
+   {
+    "nome": "Médico",
+    "vagas": null
+   }
+  ],
+  "vagas": 13,
+  "prova": "2026-12-13",
+  "metodo": "ia",
+  "em": "2026-11-30T23:00:48.848Z",
+  "tentativas": 1
+ },
+ "https://arquivos-site.institutoaocp.org.br/publicacoes/4a8dae01-d4cb-448c-a8f8-60e634aac30f.pdf": {
+  "cargos": [],
+  "vagas": null,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-11-30T23:03:48.565Z",
+  "tentativas": 1
+ },
+ "https://www.in.gov.br/web/dou/-/edital-n-6-de-19-de-novembro-de-2026-745772027": {
+  "cargos": [],
+  "vagas": null,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-11-30T23:10:32.009Z",
+  "tentativas": 1
+ },
+ "https://doe.sp.gov.br/executivo/secretaria-da-saude/edital-n-045-2026-de-19-de-novembro-de-2026-2026111913351411862297598": {
+  "cargos": [],
+  "vagas": null,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-11-30T23:10:33.603Z",
+  "tentativas": 1
+ },
+ "https://doe.sp.gov.br/executivo/secretaria-da-saude/edital-n-052-de-19-de-novembro-de-2026-2026111913351062297551": {
+  "cargos": [],
+  "vagas": null,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-11-30T23:10:34.623Z",
+  "tentativas": 1
+ },
+ "https://doe.sp.gov.br/executivo/secretaria-da-saude/18-de-novembro-de-2026-2026111813351413162294138": {
+  "cargos": [],
+  "vagas": null,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-11-30T23:10:35.648Z",
+  "tentativas": 1
+ },
+ "https://www.in.gov.br/web/dou/-/edital-n-9-de-16-de-novembro-de-2026-744955605": {
+  "cargos": [],
+  "vagas": null,
+  "prova": "2027-05-16",
+  "metodo": "regras",
+  "em": "2026-11-30T23:10:44.368Z",
+  "tentativas": 1
+ },
+ "https://doe.sp.gov.br/executivo/secretaria-da-saude/edital-n-051-de-16-de-novembro-de-2026-2026111613351062287371": {
+  "cargos": [],
+  "vagas": null,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-11-30T23:10:45.951Z",
+  "tentativas": 1
+ },
+ "https://doe.sp.gov.br/executivo/secretaria-de-meio-ambiente-infraestrutura-e-logistica/edital-de-17-de-novembro-de-2026-20261117133112362291678": {
+  "cargos": [],
+  "vagas": null,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-11-30T23:10:47.662Z",
+  "tentativas": 1
+ },
+ "https://doe.sp.gov.br/executivo/secretaria-da-saude/edital-n-041-de-13-de-novembro-de-2026-2026111313351412262281541": {
+  "cargos": [],
+  "vagas": null,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-11-30T23:10:48.685Z",
+  "tentativas": 1
+ },
+ "https://doe.sp.gov.br/executivo/secretaria-da-saude/edital-n-044-2026-de-13-de-novembro-de-2026-2026111313351411862282481": {
+  "cargos": [],
+  "vagas": null,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-11-30T23:10:49.714Z",
+  "tentativas": 1
  }
 }

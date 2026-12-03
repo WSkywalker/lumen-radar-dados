@@ -2762,143 +2762,462 @@
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-12-02T07:05:28.422Z",
-  "tentativas": 2
+  "em": "2026-12-03T12:17:09.977Z",
+  "tentativas": 3
  },
  "https://www.in.gov.br/web/dou/-/edital-n-6-de-19-de-novembro-de-2026-745772027": {
-  "cargos": [],
-  "vagas": null,
-  "prova": null,
-  "metodo": "regras",
-  "em": "2026-11-30T23:10:32.009Z",
-  "tentativas": 1
+  "erro": "não baixou",
+  "em": "2026-12-03T12:17:51.854Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/secretaria-da-saude/edital-n-045-2026-de-19-de-novembro-de-2026-2026111913351411862297598": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-11-30T23:10:33.603Z",
-  "tentativas": 1
+  "em": "2026-12-03T12:17:53.153Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/secretaria-da-saude/edital-n-052-de-19-de-novembro-de-2026-2026111913351062297551": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-11-30T23:10:34.623Z",
-  "tentativas": 1
+  "em": "2026-12-03T12:17:54.136Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/secretaria-da-saude/18-de-novembro-de-2026-2026111813351413162294138": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-11-30T23:10:35.648Z",
-  "tentativas": 1
+  "em": "2026-12-03T12:17:55.115Z",
+  "tentativas": 2
  },
  "https://www.in.gov.br/web/dou/-/edital-n-9-de-16-de-novembro-de-2026-744955605": {
   "cargos": [],
   "vagas": null,
   "prova": "2027-05-16",
   "metodo": "regras",
-  "em": "2026-11-30T23:10:44.368Z",
-  "tentativas": 1
+  "em": "2026-12-03T12:18:00.507Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/secretaria-da-saude/edital-n-051-de-16-de-novembro-de-2026-2026111613351062287371": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-11-30T23:10:45.951Z",
-  "tentativas": 1
+  "em": "2026-12-03T12:18:02.104Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/secretaria-de-meio-ambiente-infraestrutura-e-logistica/edital-de-17-de-novembro-de-2026-20261117133112362291678": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-11-30T23:10:47.662Z",
-  "tentativas": 1
+  "em": "2026-12-03T12:18:03.654Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/secretaria-da-saude/edital-n-041-de-13-de-novembro-de-2026-2026111313351412262281541": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-11-30T23:10:48.685Z",
-  "tentativas": 1
+  "em": "2026-12-03T12:18:04.639Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/secretaria-da-saude/edital-n-044-2026-de-13-de-novembro-de-2026-2026111313351411862282481": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-11-30T23:10:49.714Z",
-  "tentativas": 1
+  "em": "2026-12-03T12:18:05.623Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/universidade-estadual-paulista/comunicado-concurso-n-347-2026-20261130134441911662321417": {
-  "cargos": [],
-  "vagas": null,
+  "cargos": [
+   {
+    "nome": "PROFESSOR TITULAR - Química Medicinal",
+    "vagas": 1
+   }
+  ],
+  "vagas": 1,
   "prova": null,
-  "metodo": "regras",
-  "em": "2026-12-02T07:12:16.107Z",
-  "tentativas": 1
+  "metodo": "ia",
+  "em": "2026-12-03T12:15:01.265Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/secretaria-de-ciencia-tecnologia-e-inovacao/concurso-n-0801-de-30-de-novembro-de-2026-202611301314172742322714": {
-  "cargos": [],
+  "cargos": [
+   {
+    "nome": "Estudos Avançados em Ciências de Natureza e suas Tecnologias",
+    "vagas": null
+   },
+   {
+    "nome": "Matemática",
+    "vagas": null
+   },
+   {
+    "nome": "Administração Financeira e Orçamentária",
+    "vagas": null
+   },
+   {
+    "nome": "Custos, Processos e Operações Contábeis",
+    "vagas": null
+   },
+   {
+    "nome": "Ações Estratégicas de Marketing",
+    "vagas": null
+   },
+   {
+    "nome": "Geografia",
+    "vagas": null
+   },
+   {
+    "nome": "Planejamento e Desenvolvimento do TCC em Logística",
+    "vagas": null
+   },
+   {
+    "nome": "História",
+    "vagas": null
+   },
+   {
+    "nome": "Química",
+    "vagas": null
+   },
+   {
+    "nome": "Língua Inglesa",
+    "vagas": null
+   },
+   {
+    "nome": "Educação Física",
+    "vagas": null
+   }
+  ],
   "vagas": null,
   "prova": "2026-12-08",
-  "metodo": "regras",
-  "em": "2026-12-02T07:12:17.335Z",
-  "tentativas": 1
+  "metodo": "ia",
+  "em": "2026-12-03T12:15:24.813Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/secretaria-de-ciencia-tecnologia-e-inovacao/concurso-n-1301-de-30-de-novembro-de-2026-202611301314172742322215": {
-  "cargos": [],
+  "cargos": [
+   {
+    "nome": "Professor de Ensino Superior",
+    "vagas": null
+   }
+  ],
   "vagas": null,
-  "prova": null,
-  "metodo": "regras",
-  "em": "2026-12-02T07:12:18.430Z",
-  "tentativas": 1
+  "prova": "2026-12-08",
+  "metodo": "ia",
+  "em": "2026-12-03T12:17:08.574Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/universidade-estadual-paulista/edital-n-103-2026-sjbv-fe-stgp-nulidade-concurso-publico-20261201134442712742325272": {
-  "cargos": [],
-  "vagas": null,
+  "cargos": [
+   {
+    "nome": "Professor Assistente - Engenharia Aeroespacial",
+    "vagas": 1
+   }
+  ],
+  "vagas": 1,
   "prova": null,
-  "metodo": "regras",
-  "em": "2026-12-02T07:12:19.395Z",
-  "tentativas": 1
+  "metodo": "ia",
+  "em": "2026-12-03T12:12:16.917Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/comunicado-concurso-edital-n-41-2026-de-30-de-novembro-de-2026-2026120113422471662325429": {
-  "cargos": [],
-  "vagas": null,
+  "cargos": [
+   {
+    "nome": "Professor Titular",
+    "vagas": 1
+   }
+  ],
+  "vagas": 1,
   "prova": null,
-  "metodo": "regras",
-  "em": "2026-12-02T07:12:20.470Z",
-  "tentativas": 1
+  "metodo": "ia",
+  "em": "2026-12-03T12:12:35.223Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/comunicado-concurso-edital-n-42-2026-de-30-de-novembro-de-2026-2026120113422471662325443": {
-  "cargos": [],
-  "vagas": null,
+  "cargos": [
+   {
+    "nome": "Professor Titular",
+    "vagas": 1
+   }
+  ],
+  "vagas": 1,
   "prova": null,
-  "metodo": "regras",
-  "em": "2026-12-02T07:12:21.543Z",
-  "tentativas": 1
+  "metodo": "ia",
+  "em": "2026-12-03T12:13:45.435Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/edital-dvacad-046-2026-abertura-concurso-professor-titular-2026120113422203672326817": {
-  "cargos": [],
-  "vagas": null,
+  "cargos": [
+   {
+    "nome": "Professor Titular",
+    "vagas": 1
+   }
+  ],
+  "vagas": 1,
   "prova": null,
-  "metodo": "regras",
-  "em": "2026-12-02T07:12:22.493Z",
-  "tentativas": 1
+  "metodo": "ia",
+  "em": "2026-12-03T12:14:11.467Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/secretaria-de-ciencia-tecnologia-e-inovacao/concurso-n-0801-de-1-de-dezembro-de-2026-202612011314172742326638": {
+  "cargos": [
+   {
+    "nome": "Administração da Produção e Serviços",
+    "vagas": null
+   },
+   {
+    "nome": "Topografia Aplicada à Construção Civil",
+    "vagas": null
+   },
+   {
+    "nome": "Gestão Profissional em Unidades de Alimentação",
+    "vagas": null
+   },
+   {
+    "nome": "Administração Financeira e Orçamentária",
+    "vagas": null
+   },
+   {
+    "nome": "Projeto Integrador II",
+    "vagas": null
+   },
+   {
+    "nome": "Língua Portuguesa",
+    "vagas": null
+   },
+   {
+    "nome": "Assistência de Enfermagem em UTI e Unidades Especializadas",
+    "vagas": null
+   },
+   {
+    "nome": "Comportamento Organizacional",
+    "vagas": null
+   },
+   {
+    "nome": "Desenvolvimento de Modelos de Negócios",
+    "vagas": null
+   },
+   {
+    "nome": "Programação de Aplicativos Mobile I",
+    "vagas": null
+   },
+   {
+    "nome": "Física",
+    "vagas": null
+   },
+   {
+    "nome": "Biologia",
+    "vagas": null
+   },
+   {
+    "nome": "Química",
+    "vagas": null
+   },
+   {
+    "nome": "Assistência de Enfermagem em Urgência e Emergência",
+    "vagas": null
+   },
+   {
+    "nome": "Análise(s) de Processos Físico-Químicos I",
+    "vagas": null
+   },
+   {
+    "nome": "Princípios de Química Orgânica",
+    "vagas": null
+   },
+   {
+    "nome": "Desenvolvimento de Sistemas",
+    "vagas": null
+   },
+   {
+    "nome": "Programação Web I",
+    "vagas": null
+   },
+   {
+    "nome": "Matemática",
+    "vagas": null
+   },
+   {
+    "nome": "História",
+    "vagas": null
+   },
+   {
+    "nome": "FERRAMENTAS DE DESENVOLVIMENTO WEB",
+    "vagas": null
+   },
+   {
+    "nome": "LOGÍSTICA VERDE",
+    "vagas": null
+   },
+   {
+    "nome": "Sociologia",
+    "vagas": null
+   },
+   {
+    "nome": "Educação Física",
+    "vagas": null
+   },
+   {
+    "nome": "GESTÃO DA QUALIDADE",
+    "vagas": null
+   },
+   {
+    "nome": "GESTÃO DE FARMÁCIA HOSPITALAR",
+    "vagas": null
+   },
+   {
+    "nome": "Inglês Instrumental",
+    "vagas": 1
+   },
+   {
+    "nome": "HARMONIZAÇÃO",
+    "vagas": null
+   },
+   {
+    "nome": "CULTURA GASTRONOMICA",
+    "vagas": null
+   },
+   {
+    "nome": "EXPERIÊNCIA DO USUÁRIO",
+    "vagas": null
+   },
+   {
+    "nome": "INCLUSÃO E ACESSIBILIDADE",
+    "vagas": null
+   },
+   {
+    "nome": "GESTÃO INTERNACIONAL DE NEGÓCIOS",
+    "vagas": null
+   },
+   {
+    "nome": "Projetos de Tecnologia de Informação e Comunicação",
+    "vagas": null
+   },
+   {
+    "nome": "Administração Pública",
+    "vagas": null
+   },
+   {
+    "nome": "Linguagem, Trabalho e Tecnologia",
+    "vagas": null
+   },
+   {
+    "nome": "Química dos Polímeros",
+    "vagas": null
+   },
+   {
+    "nome": "Sistemas Embarcados",
+    "vagas": null
+   },
+   {
+    "nome": "Sistemas de Energia Renovável",
+    "vagas": null
+   },
+   {
+    "nome": "Geografia",
+    "vagas": null
+   }
+  ],
+  "vagas": 1,
+  "prova": null,
+  "metodo": "ia",
+  "em": "2026-12-03T12:14:36.790Z",
+  "tentativas": 2
+ },
+ "https://arquivos-site.institutoaocp.org.br/publicacoes/e4e80604-94fc-47ba-96cf-62248530644a.pdf": {
+  "cargos": [],
+  "vagas": 63,
+  "prova": "2027-03-07",
+  "metodo": "regras",
+  "em": "2026-12-03T12:17:12.342Z",
+  "tentativas": 1
+ },
+ "https://doe.sp.gov.br/executivo/secretaria-de-ciencia-tecnologia-e-inovacao/concurso-n-1301-de-2-de-dezembro-de-2026-202612021314172742330438": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-12-02T07:12:23.590Z",
+  "em": "2026-12-03T12:17:14.598Z",
+  "tentativas": 1
+ },
+ "https://ioes.dio.es.gov.br/portal/visualizacoes/pdf/11701/#e:11701/#p:35": {
+  "erro": "sem texto (PDF escaneado?)",
+  "em": "2026-12-03T12:17:16.771Z",
+  "tentativas": 1
+ },
+ "https://www.municipioonline.com.br/se/prefeitura/capela/cidadao/diariooficial/diario?n=diario.pdf&l=1niT6wkMQF1idnA3pdDebh6E4g2ePPjq2": {
+  "erro": "não baixou",
+  "em": "2026-12-03T12:17:44.654Z",
+  "tentativas": 1
+ },
+ "https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/edital-de-abertura-concurso-n-210-2026-202612011342293672327166": {
+  "cargos": [],
+  "vagas": null,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-12-03T12:17:46.236Z",
+  "tentativas": 1
+ },
+ "https://doe.sp.gov.br/executivo/secretaria-da-saude/edital-n-041-2026-de-12-de-novembro-de-2026-2026111213351411862277938": {
+  "cargos": [],
+  "vagas": null,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-12-03T12:18:06.611Z",
+  "tentativas": 1
+ },
+ "https://doe.sp.gov.br/executivo/secretaria-da-saude/edital-n-040-2026-de-12-de-novembro-de-2026-2026111213351411862277919": {
+  "cargos": [],
+  "vagas": null,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-12-03T12:18:07.592Z",
+  "tentativas": 1
+ },
+ "https://doe.sp.gov.br/executivo/secretaria-da-saude/edital-n-042-2026-de-12-de-novembro-de-2026-2026111213351411862277945": {
+  "cargos": [],
+  "vagas": null,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-12-03T12:18:08.567Z",
+  "tentativas": 1
+ },
+ "https://doe.sp.gov.br/executivo/secretaria-da-saude/edital-n-038-2026-de-12-de-novembro-de-2026-2026111213351411862277804": {
+  "cargos": [],
+  "vagas": null,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-12-03T12:18:09.545Z",
+  "tentativas": 1
+ },
+ "https://doe.sp.gov.br/executivo/secretaria-da-saude/edital-n-039-2026-de-12-de-novembro-de-2026-2026111213351411862277846": {
+  "cargos": [],
+  "vagas": null,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-12-03T12:18:10.523Z",
+  "tentativas": 1
+ },
+ "https://doe.sp.gov.br/executivo/secretaria-da-saude/edital-n-043-2026-de-12-de-novembro-de-2026-2026111213351411862277980": {
+  "cargos": [],
+  "vagas": null,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-12-03T12:18:11.499Z",
+  "tentativas": 1
+ },
+ "https://www.in.gov.br/web/dou/-/edital-n-1/2026-744080230": {
+  "cargos": [],
+  "vagas": 37,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-12-03T12:18:17.462Z",
   "tentativas": 1
  }
 }

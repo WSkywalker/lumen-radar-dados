@@ -1974,79 +1974,6 @@
   "em": "2026-11-30T03:03:40.291Z",
   "tentativas": 3
  },
- "https://arquivos-site.institutoaocp.org.br/publicacoes/79c58cdd-9574-48a5-970a-34bf391ebe78.pdf": {
-  "cargos": [
-   {
-    "nome": "Assistente de Alunos",
-    "vagas": 3
-   },
-   {
-    "nome": "Assistente em Administração",
-    "vagas": 14
-   },
-   {
-    "nome": "Técnico em Agropecuária",
-    "vagas": 1
-   },
-   {
-    "nome": "Técnico em Contabilidade",
-    "vagas": 1
-   },
-   {
-    "nome": "Técnico de Laboratório/Área – Edificações",
-    "vagas": 1
-   },
-   {
-    "nome": "Técnico de Laboratório/Área – Topografia",
-    "vagas": 1
-   },
-   {
-    "nome": "Técnico de Laboratório/Área – Eletrônica",
-    "vagas": 1
-   },
-   {
-    "nome": "Técnico de Laboratório/Área – Informática",
-    "vagas": 1
-   },
-   {
-    "nome": "Técnico de Laboratório/Área – Química",
-    "vagas": 1
-   },
-   {
-    "nome": "Técnico de Laboratório/Área – Mineração",
-    "vagas": 1
-   },
-   {
-    "nome": "Técnico de Tecnologia da Informação",
-    "vagas": 3
-   },
-   {
-    "nome": "Analista de Tecnologia da Informação",
-    "vagas": 2
-   },
-   {
-    "nome": "Auditor",
-    "vagas": 1
-   },
-   {
-    "nome": "Bibliotecário-Documentalista",
-    "vagas": 1
-   },
-   {
-    "nome": "Médico/Clínico Geral",
-    "vagas": 2
-   },
-   {
-    "nome": "Médico/Psiquiatra",
-    "vagas": 2
-   }
-  ],
-  "vagas": 36,
-  "prova": "2027-02-14",
-  "metodo": "ia",
-  "em": "2026-11-29T02:21:16.484Z",
-  "tentativas": 2
- },
  "https://doe.sp.gov.br/executivo/secretaria-da-fazenda-e-planejamento/edital-n-06-2026-de-26-de-novembro-de-2026-2026112613262162315905": {
   "cargos": [
    {
@@ -3218,6 +3145,356 @@
   "prova": null,
   "metodo": "regras",
   "em": "2026-12-03T12:18:17.462Z",
+  "tentativas": 1
+ },
+ "https://doe.sp.gov.br/executivo/secretaria-de-ciencia-tecnologia-e-inovacao/concurso-n-0801-de-3-de-dezembro-de-2026-202612031314172742334141": {
+  "cargos": [
+   {
+    "nome": "Geografia",
+    "vagas": null
+   },
+   {
+    "nome": "Língua Portuguesa",
+    "vagas": null
+   },
+   {
+    "nome": "Comunicação e Expressão Multimodal",
+    "vagas": null
+   },
+   {
+    "nome": "Planejamento e Desenvolvimento do TCC em Química",
+    "vagas": null
+   },
+   {
+    "nome": "Estudos da Administração Pública",
+    "vagas": null
+   },
+   {
+    "nome": "Língua Inglesa",
+    "vagas": null
+   },
+   {
+    "nome": "MATEMÁTICA",
+    "vagas": null
+   },
+   {
+    "nome": "Química",
+    "vagas": null
+   },
+   {
+    "nome": "Arte(s)",
+    "vagas": null
+   },
+   {
+    "nome": "Práticas Cirúrgicas",
+    "vagas": null
+   },
+   {
+    "nome": "Programação de Aplicativos Mobile I",
+    "vagas": null
+   },
+   {
+    "nome": "Física",
+    "vagas": null
+   },
+   {
+    "nome": "Sociologia",
+    "vagas": null
+   },
+   {
+    "nome": "Eletrônica Analógica e Acionamentos Eletroeletrônicos",
+    "vagas": null
+   },
+   {
+    "nome": "Gestão de Serviços Especiais em Alimentação e Nutrição",
+    "vagas": null
+   },
+   {
+    "nome": "Projetos de Tecnologia da Informação e Comunicação",
+    "vagas": null
+   },
+   {
+    "nome": "Planejamento e Organização de Rotinas de Departamento Pessoal",
+    "vagas": null
+   },
+   {
+    "nome": "Gestão Operacional em Serviços de Alimentação",
+    "vagas": null
+   }
+  ],
+  "vagas": null,
+  "prova": "2026-12-16",
+  "metodo": "ia",
+  "em": "2026-12-04T11:19:35.663Z",
+  "tentativas": 1
+ },
+ "https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/edital-fflch-flm-n-012-2026-de-3-de-dezembro-de-2026-20261203134222162334752": {
+  "cargos": [
+   {
+    "nome": "Professor Titular",
+    "vagas": 1
+   }
+  ],
+  "vagas": 1,
+  "prova": null,
+  "metodo": "ia",
+  "em": "2026-12-04T11:21:21.018Z",
+  "tentativas": 1
+ },
+ "https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/edital-ib-dvacad-24-2026-20261203134223562335301": {
+  "cargos": [
+   {
+    "nome": "Professor Titular",
+    "vagas": 1
+   }
+  ],
+  "vagas": 1,
+  "prova": null,
+  "metodo": "ia",
+  "em": "2026-12-04T11:22:16.757Z",
+  "tentativas": 1
+ },
+ "https://doe.sp.gov.br/executivo/secretaria-de-ciencia-tecnologia-e-inovacao/concurso-n-1301-de-3-de-dezembro-de-2026-202612031314172742334403": {
+  "cargos": [
+   {
+    "nome": "Professor de Ensino Médio e Técnico",
+    "vagas": null
+   },
+   {
+    "nome": "Professor de Ensino Superior",
+    "vagas": null
+   }
+  ],
+  "vagas": null,
+  "prova": null,
+  "metodo": "ia",
+  "em": "2026-12-04T11:22:42.543Z",
+  "tentativas": 1
+ },
+ "https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/edital-n-054-de-3-de-dezembro-de-2026-20261203134221262332026": {
+  "cargos": [
+   {
+    "nome": "Professor Titular",
+    "vagas": 1
+   }
+  ],
+  "vagas": 1,
+  "prova": null,
+  "metodo": "ia",
+  "em": "2026-12-04T11:25:54.535Z",
+  "tentativas": 1
+ },
+ "https://diofe.portal.ap.gov.br/portal/visualizacoes/pdf/10191/#e:10191/#p:48": {
+  "erro": "sem texto (PDF escaneado?)",
+  "em": "2026-12-04T11:25:56.460Z",
+  "tentativas": 1
+ },
+ "https://diariooficial.abc.go.gov.br/portal/visualizacoes/pdf/7471/#e:7471/#p:37": {
+  "erro": "sem texto (PDF escaneado?)",
+  "em": "2026-12-04T11:25:58.734Z",
+  "tentativas": 1
+ },
+ "https://doe.sp.gov.br/executivo/secretaria-da-saude/abertura-concurso-n-45-2026-de-10-de-novembro-de-2026-202611101335223672269069": {
+  "cargos": [
+   {
+    "nome": "OFICIAL ADMINISTRATIVO",
+    "vagas": 1
+   }
+  ],
+  "vagas": 1,
+  "prova": null,
+  "metodo": "ia",
+  "em": "2026-12-04T11:27:46.793Z",
+  "tentativas": 1
+ },
+ "https://doe.sp.gov.br/executivo/universidade-estadual-paulista/edital-n-151-2026-stgp-dtad-de-10-de-novembro-de-2026-processo-foa-n-672-2026-202611101344421162269980": {
+  "cargos": [
+   {
+    "nome": "Assistente Administrativo II",
+    "vagas": 1
+   }
+  ],
+  "vagas": 1,
+  "prova": null,
+  "metodo": "ia",
+  "em": "2026-12-04T11:28:20.100Z",
+  "tentativas": 1
+ },
+ "https://doe.sp.gov.br/executivo/secretaria-de-meio-ambiente-infraestrutura-e-logistica/edital-de-9-de-novembro-de-2026-2026110913311662266985": {
+  "cargos": [],
+  "vagas": 84,
+  "prova": null,
+  "metodo": "ia",
+  "em": "2026-12-04T11:29:12.962Z",
+  "tentativas": 1
+ },
+ "https://doe.sp.gov.br/executivo/secretaria-de-meio-ambiente-infraestrutura-e-logistica/edital-n-01-2026-2026110913311162268742": {
+  "cargos": [
+   {
+    "nome": "público de Especialista em Regulação e Fiscalização de Recursos Hídricos I",
+    "vagas": 170
+   },
+   {
+    "nome": "público de Analista de Suporte à Regulação de Recursos Hídricos I",
+    "vagas": 20
+   }
+  ],
+  "vagas": 190,
+  "prova": "2027-01-31",
+  "metodo": "regras",
+  "em": "2026-12-04T11:29:14.675Z",
+  "tentativas": 1
+ },
+ "https://doe.sp.gov.br/executivo/secretaria-de-meio-ambiente-infraestrutura-e-logistica/edital-de-9-de-novembro-de-2026-2026110913311662267028": {
+  "cargos": [],
+  "vagas": 23,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-12-04T11:29:15.748Z",
+  "tentativas": 1
+ },
+ "https://doe.sp.gov.br/executivo/universidade-estadual-paulista/edital-n-279-2026-stgp-feb-abertura-de-inscricoes-2026110613444521662262727": {
+  "cargos": [],
+  "vagas": null,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-12-04T11:29:16.821Z",
+  "tentativas": 1
+ },
+ "https://doe.sp.gov.br/executivo/secretaria-da-saude/edital-n-037-de-6-de-novembro-de-2026-2026110613351411862264299": {
+  "cargos": [],
+  "vagas": null,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-12-04T11:29:17.773Z",
+  "tentativas": 1
+ },
+ "https://doe.sp.gov.br/executivo/secretaria-da-saude/edital-n-035-de-6-de-novembro-de-2026-2026110613351411862264274": {
+  "cargos": [],
+  "vagas": null,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-12-04T11:29:19.224Z",
+  "tentativas": 1
+ },
+ "https://doe.sp.gov.br/executivo/secretaria-da-saude/edital-n-050-2026-2026110613351062264090": {
+  "cargos": [],
+  "vagas": null,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-12-04T11:29:20.844Z",
+  "tentativas": 1
+ },
+ "https://doe.sp.gov.br/executivo/secretaria-da-saude/edital-n-036-de-6-de-novembro-de-2026-2026110613351411862264289": {
+  "cargos": [],
+  "vagas": null,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-12-04T11:29:21.816Z",
+  "tentativas": 1
+ },
+ "https://doe.sp.gov.br/executivo/secretaria-da-saude/abertura-concurso-n-44-2026-de-4-de-novembro-de-2026-202611041335223672256475": {
+  "cargos": [],
+  "vagas": null,
+  "prova": "2026-12-10",
+  "metodo": "regras",
+  "em": "2026-12-04T11:29:23.019Z",
+  "tentativas": 1
+ },
+ "https://doe.sp.gov.br/executivo/secretaria-da-saude/concurso-20261103133512132742252272": {
+  "cargos": [],
+  "vagas": null,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-12-04T11:29:23.967Z",
+  "tentativas": 1
+ },
+ "https://doe.sp.gov.br/executivo/secretaria-da-saude/concurso-de-3-de-novembro-de-2026-20261103133512132742252389": {
+  "cargos": [],
+  "vagas": null,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-12-04T11:29:24.915Z",
+  "tentativas": 1
+ },
+ "https://doe.sp.gov.br/executivo/secretaria-da-saude/concurso-de-3-de-novembro-de-2026-20261103133512132742252439": {
+  "cargos": [],
+  "vagas": null,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-12-04T11:29:25.868Z",
+  "tentativas": 1
+ },
+ "https://doe.sp.gov.br/executivo/secretaria-da-saude/concurso-de-3-de-novembro-de-2026-20261103133512132742252490": {
+  "cargos": [],
+  "vagas": null,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-12-04T11:29:26.817Z",
+  "tentativas": 1
+ },
+ "https://doe.sp.gov.br/executivo/secretaria-da-saude/concurso-de-3-de-novembro-de-2026-20261103133512132742252505": {
+  "cargos": [],
+  "vagas": null,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-12-04T11:29:27.766Z",
+  "tentativas": 1
+ },
+ "https://doe.sp.gov.br/executivo/secretaria-da-saude/concurso-de-3-de-novembro-de-2026-20261103133512132742252456": {
+  "cargos": [],
+  "vagas": null,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-12-04T11:29:29.250Z",
+  "tentativas": 1
+ },
+ "https://doe.sp.gov.br/executivo/secretaria-da-saude/concurso-de-3-de-novembro-de-2026-20261103133512132742252519": {
+  "cargos": [],
+  "vagas": null,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-12-04T11:29:30.203Z",
+  "tentativas": 1
+ },
+ "https://doe.sp.gov.br/executivo/secretaria-da-saude/concurso-de-3-de-novembro-de-2026-20261103133512132742252368": {
+  "cargos": [],
+  "vagas": null,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-12-04T11:29:31.154Z",
+  "tentativas": 1
+ },
+ "https://doe.sp.gov.br/executivo/secretaria-da-saude/abertura-concurso-n-41-2026-de-29-de-outubro-de-2026-202610291335223672245012": {
+  "cargos": [],
+  "vagas": null,
+  "prova": "2026-12-10",
+  "metodo": "regras",
+  "em": "2026-12-04T11:29:32.355Z",
+  "tentativas": 1
+ },
+ "https://doe.sp.gov.br/executivo/secretaria-da-saude/abertura-concurso-n-43-2026-de-29-de-outubro-de-2026-202610291335223672245135": {
+  "cargos": [],
+  "vagas": null,
+  "prova": "2026-12-10",
+  "metodo": "regras",
+  "em": "2026-12-04T11:29:33.679Z",
+  "tentativas": 1
+ },
+ "https://doe.sp.gov.br/executivo/secretaria-da-saude/abertura-concurso-n-42-2026-de-29-de-outubro-de-2026-202610291335223672245046": {
+  "cargos": [],
+  "vagas": null,
+  "prova": "2026-12-10",
+  "metodo": "regras",
+  "em": "2026-12-04T11:29:34.894Z",
+  "tentativas": 1
+ },
+ "https://doe.sp.gov.br/executivo/universidade-estadual-paulista/abertura-concurso-20261028134441323672241215": {
+  "cargos": [],
+  "vagas": null,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-12-04T11:29:36.120Z",
   "tentativas": 1
  }
 }

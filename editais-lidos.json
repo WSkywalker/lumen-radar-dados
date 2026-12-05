@@ -2693,73 +2693,117 @@
   "tentativas": 3
  },
  "https://www.in.gov.br/web/dou/-/edital-n-6-de-19-de-novembro-de-2026-745772027": {
-  "erro": "não baixou",
-  "em": "2026-12-03T12:17:51.854Z",
-  "tentativas": 2
+  "cargos": [
+   {
+    "nome": "Magistério Superior - Inspeção de Produtos de Origem Animal",
+    "vagas": 1
+   },
+   {
+    "nome": "Magistério Superior - Psicologia",
+    "vagas": 2
+   },
+   {
+    "nome": "Magistério Superior - Ciência da Computação/Banco de Dados",
+    "vagas": 1
+   },
+   {
+    "nome": "Magistério Superior - Matemática Aplicada/Matemática Computacional",
+    "vagas": 1
+   },
+   {
+    "nome": "Magistério Superior - Algoritmos, Estruturas de Dados e Fundamentos de Computaçã",
+    "vagas": 1
+   }
+  ],
+  "vagas": 6,
+  "prova": null,
+  "metodo": "ia",
+  "em": "2026-12-05T03:23:45.085Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/executivo/secretaria-da-saude/edital-n-045-2026-de-19-de-novembro-de-2026-2026111913351411862297598": {
-  "cargos": [],
-  "vagas": null,
+  "cargos": [
+   {
+    "nome": "AGENTE TÉCNICO DE ASSISTÊNCIA À SAÚDE (PSICÓLOGO)",
+    "vagas": 1
+   }
+  ],
+  "vagas": 1,
   "prova": null,
-  "metodo": "regras",
-  "em": "2026-12-03T12:17:53.153Z",
-  "tentativas": 2
+  "metodo": "ia",
+  "em": "2026-12-05T03:23:54.832Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/executivo/secretaria-da-saude/edital-n-052-de-19-de-novembro-de-2026-2026111913351062297551": {
-  "cargos": [],
-  "vagas": null,
+  "cargos": [
+   {
+    "nome": "AGENTE TÉCNICO DE ASSISTÊNCIA À SAÚDE (FARMACÊUTICO)",
+    "vagas": 2
+   }
+  ],
+  "vagas": 2,
   "prova": null,
-  "metodo": "regras",
-  "em": "2026-12-03T12:17:54.136Z",
-  "tentativas": 2
+  "metodo": "ia",
+  "em": "2026-12-05T03:24:09.086Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/executivo/secretaria-da-saude/18-de-novembro-de-2026-2026111813351413162294138": {
-  "cargos": [],
-  "vagas": null,
+  "cargos": [
+   {
+    "nome": "OFICIAL DE SAÚDE",
+    "vagas": 4
+   }
+  ],
+  "vagas": 4,
   "prova": null,
-  "metodo": "regras",
-  "em": "2026-12-03T12:17:55.115Z",
-  "tentativas": 2
+  "metodo": "ia",
+  "em": "2026-12-05T03:24:20.324Z",
+  "tentativas": 3
  },
  "https://www.in.gov.br/web/dou/-/edital-n-9-de-16-de-novembro-de-2026-744955605": {
-  "cargos": [],
-  "vagas": null,
+  "cargos": [
+   {
+    "nome": "Professor Titular-Livre do Magistério Superior",
+    "vagas": 2
+   }
+  ],
+  "vagas": 2,
   "prova": "2027-05-16",
-  "metodo": "regras",
-  "em": "2026-12-03T12:18:00.507Z",
-  "tentativas": 2
+  "metodo": "ia",
+  "em": "2026-12-05T03:24:37.034Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/executivo/secretaria-da-saude/edital-n-051-de-16-de-novembro-de-2026-2026111613351062287371": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-12-03T12:18:02.104Z",
-  "tentativas": 2
+  "em": "2026-12-05T03:24:38.634Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/executivo/secretaria-de-meio-ambiente-infraestrutura-e-logistica/edital-de-17-de-novembro-de-2026-20261117133112362291678": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-12-03T12:18:03.654Z",
-  "tentativas": 2
+  "em": "2026-12-05T03:24:40.340Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/executivo/secretaria-da-saude/edital-n-041-de-13-de-novembro-de-2026-2026111313351412262281541": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-12-03T12:18:04.639Z",
-  "tentativas": 2
+  "em": "2026-12-05T03:24:41.366Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/executivo/secretaria-da-saude/edital-n-044-2026-de-13-de-novembro-de-2026-2026111313351411862282481": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-12-03T12:18:05.623Z",
-  "tentativas": 2
+  "em": "2026-12-05T03:24:42.386Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/executivo/universidade-estadual-paulista/comunicado-concurso-n-347-2026-20261130134441911662321417": {
   "cargos": [
@@ -3066,78 +3110,172 @@
   "tentativas": 1
  },
  "https://doe.sp.gov.br/executivo/secretaria-de-ciencia-tecnologia-e-inovacao/concurso-n-1301-de-2-de-dezembro-de-2026-202612021314172742330438": {
-  "cargos": [],
-  "vagas": null,
+  "cargos": [
+   {
+    "nome": "Professor de Ensino Superior",
+    "vagas": null
+   },
+   {
+    "nome": "Professor de Ensino Médio e Técnico - Sanidade e Bem-estar Animal",
+    "vagas": 1
+   },
+   {
+    "nome": "Professor de Ensino Superior - Humanidades",
+    "vagas": null
+   },
+   {
+    "nome": "Professor de Ensino Superior - Estruturas de Dados",
+    "vagas": null
+   },
+   {
+    "nome": "Professor de Ensino Superior - Desenvolvimento Web II",
+    "vagas": null
+   },
+   {
+    "nome": "Professor de Ensino Superior - Computação em Nuvem",
+    "vagas": null
+   },
+   {
+    "nome": "Professor de Ensino Superior - Programação para Jogos Digitais II",
+    "vagas": null
+   },
+   {
+    "nome": "Professor de Ensino Superior - Fundamentos de Cálculo Numérico",
+    "vagas": null
+   },
+   {
+    "nome": "Professor de Ensino Superior - Sala e Bar",
+    "vagas": null
+   },
+   {
+    "nome": "Professor de Ensino Superior - Inglês I",
+    "vagas": null
+   },
+   {
+    "nome": "Professor de Ensino Superior - Estatística Aplicada à Gestão",
+    "vagas": null
+   },
+   {
+    "nome": "Professor de Ensino Superior - Tecnologias Digitais IV",
+    "vagas": null
+   },
+   {
+    "nome": "Professor de Ensino Superior - Importação e Exportação de Alimentos e Bebidas",
+    "vagas": null
+   },
+   {
+    "nome": "Professor de Ensino Superior - Gestão de Compras",
+    "vagas": null
+   },
+   {
+    "nome": "Professor de Ensino Superior - Inglês III",
+    "vagas": null
+   },
+   {
+    "nome": "Professor de Ensino Superior - Técnicas Avançadas de Banco de Dados Relacional e",
+    "vagas": null
+   },
+   {
+    "nome": "Professor de Ensino Superior - Arquitetura Hospitalar",
+    "vagas": null
+   },
+   {
+    "nome": "Professor de Ensino Superior - Projeto do Produto I",
+    "vagas": null
+   },
+   {
+    "nome": "Professor de Ensino Médio e Técnico - Desenvolvimento de Sistemas",
+    "vagas": null
+   },
+   {
+    "nome": "Professor de Ensino Médio e Técnico - Agronegócio Digital",
+    "vagas": null
+   },
+   {
+    "nome": "Professor de Ensino Superior - Segurança do Trabalho",
+    "vagas": null
+   },
+   {
+    "nome": "Professor de Ensino Médio e Técnico - Matemática",
+    "vagas": null
+   }
+  ],
+  "vagas": 1,
   "prova": null,
-  "metodo": "regras",
-  "em": "2026-12-03T12:17:14.598Z",
-  "tentativas": 1
+  "metodo": "ia",
+  "em": "2026-12-05T03:20:51.881Z",
+  "tentativas": 2
  },
  "https://ioes.dio.es.gov.br/portal/visualizacoes/pdf/11701/#e:11701/#p:35": {
   "erro": "sem texto (PDF escaneado?)",
-  "em": "2026-12-03T12:17:16.771Z",
-  "tentativas": 1
+  "em": "2026-12-05T03:20:53.591Z",
+  "tentativas": 2
  },
  "https://www.municipioonline.com.br/se/prefeitura/capela/cidadao/diariooficial/diario?n=diario.pdf&l=1niT6wkMQF1idnA3pdDebh6E4g2ePPjq2": {
   "erro": "não baixou",
-  "em": "2026-12-03T12:17:44.654Z",
-  "tentativas": 1
+  "em": "2026-12-05T03:21:26.170Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/edital-de-abertura-concurso-n-210-2026-202612011342293672327166": {
-  "cargos": [],
-  "vagas": null,
+  "cargos": [
+   {
+    "nome": "Professor Doutor - Elevação e Processos de Produção",
+    "vagas": 1
+   }
+  ],
+  "vagas": 1,
   "prova": null,
-  "metodo": "regras",
-  "em": "2026-12-03T12:17:46.236Z",
-  "tentativas": 1
+  "metodo": "ia",
+  "em": "2026-12-05T03:22:46.128Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/secretaria-da-saude/edital-n-041-2026-de-12-de-novembro-de-2026-2026111213351411862277938": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-12-03T12:18:06.611Z",
-  "tentativas": 1
+  "em": "2026-12-05T03:24:43.410Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/secretaria-da-saude/edital-n-040-2026-de-12-de-novembro-de-2026-2026111213351411862277919": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-12-03T12:18:07.592Z",
-  "tentativas": 1
+  "em": "2026-12-05T03:24:44.436Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/secretaria-da-saude/edital-n-042-2026-de-12-de-novembro-de-2026-2026111213351411862277945": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-12-03T12:18:08.567Z",
-  "tentativas": 1
+  "em": "2026-12-05T03:24:45.456Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/secretaria-da-saude/edital-n-038-2026-de-12-de-novembro-de-2026-2026111213351411862277804": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-12-03T12:18:09.545Z",
-  "tentativas": 1
+  "em": "2026-12-05T03:24:46.475Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/secretaria-da-saude/edital-n-039-2026-de-12-de-novembro-de-2026-2026111213351411862277846": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-12-03T12:18:10.523Z",
-  "tentativas": 1
+  "em": "2026-12-05T03:24:47.515Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/secretaria-da-saude/edital-n-043-2026-de-12-de-novembro-de-2026-2026111213351411862277980": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-12-03T12:18:11.499Z",
-  "tentativas": 1
+  "em": "2026-12-05T03:24:48.539Z",
+  "tentativas": 2
  },
  "https://www.in.gov.br/web/dou/-/edital-n-1/2026-744080230": {
   "cargos": [],
@@ -3495,6 +3633,215 @@
   "prova": null,
   "metodo": "regras",
   "em": "2026-12-04T11:29:36.120Z",
+  "tentativas": 1
+ },
+ "https://doe.sp.gov.br/executivo/secretaria-de-meio-ambiente-infraestrutura-e-logistica/edital-n-03-2026-de-3-de-dezembro-de-2026-20261203133112362335175": {
+  "cargos": [
+   {
+    "nome": "Agroecologia e manejo sustentável: I - Agroecologia",
+    "vagas": 5
+   },
+   {
+    "nome": "Agroecologia e manejo sustentável: II - Sistemas Agroflorestais",
+    "vagas": 1
+   },
+   {
+    "nome": "Algas e cianobactérias de águas continentais",
+    "vagas": 1
+   },
+   {
+    "nome": "Algas marinhas",
+    "vagas": 1
+   },
+   {
+    "nome": "Anatomia e identificação de madeira",
+    "vagas": 2
+   },
+   {
+    "nome": "Anatomia ecológica vegetal",
+    "vagas": 2
+   },
+   {
+    "nome": "Biodiversidade animal",
+    "vagas": 2
+   },
+   {
+    "nome": "Bioeconomia",
+    "vagas": 2
+   },
+   {
+    "nome": "Bioinformática aplicada à biodiversidade",
+    "vagas": 2
+   },
+   {
+    "nome": "Bioprospecção e fitoquímica",
+    "vagas": 2
+   },
+   {
+    "nome": "Biorremediação",
+    "vagas": 3
+   },
+   {
+    "nome": "Biotecnologia vegetal",
+    "vagas": 1
+   },
+   {
+    "nome": "Botânica funcional e mudanças climáticas",
+    "vagas": 2
+   },
+   {
+    "nome": "Climatologia",
+    "vagas": 2
+   },
+   {
+    "nome": "Conservação de sementes nativas brasileiras",
+    "vagas": 2
+   },
+   {
+    "nome": "Conservação e melhoramento genético florestal",
+    "vagas": 2
+   },
+   {
+    "nome": "Ecofisiologia de sementes nativas brasileiras",
+    "vagas": 1
+   },
+   {
+    "nome": "Ecologia aquática",
+    "vagas": 1
+   },
+   {
+    "nome": "Ecologia reprodutiva e produção de sementes de espécies brasileiras",
+    "vagas": 1
+   },
+   {
+    "nome": "Ecologia terrestre",
+    "vagas": 1
+   },
+   {
+    "nome": "Educação ambiental",
+    "vagas": 1
+   },
+   {
+    "nome": "Etnobotânica e sociobiodiversidade",
+    "vagas": 1
+   },
+   {
+    "nome": "Finanças verdes e bioprospecção",
+    "vagas": 2
+   },
+   {
+    "nome": "Fitossociologia e fitogeografia",
+    "vagas": 3
+   },
+   {
+    "nome": "Fungos em ecossistemas aquáticos",
+    "vagas": 1
+   },
+   {
+    "nome": "Fungos terrestres",
+    "vagas": 1
+   },
+   {
+    "nome": "Geologia geral",
+    "vagas": 2
+   },
+   {
+    "nome": "Geomorfologia",
+    "vagas": 1
+   },
+   {
+    "nome": "Geomorfologia e hidrologia de sistemas cársticos",
+    "vagas": 1
+   },
+   {
+    "nome": "Geoprocessamento e geotecnologias",
+    "vagas": 2
+   },
+   {
+    "nome": "Hidrogeologia",
+    "vagas": 3
+   },
+   {
+    "nome": "Hidrologia florestal",
+    "vagas": 1
+   },
+   {
+    "nome": "Paleontologia",
+    "vagas": 1
+   },
+   {
+    "nome": "Palinologia",
+    "vagas": 2
+   },
+   {
+    "nome": "Pedologia",
+    "vagas": 2
+   },
+   {
+    "nome": "Processos geodinâmicos e gestão de risco e desastres",
+    "vagas": 6
+   },
+   {
+    "nome": "Recursos minerais",
+    "vagas": 2
+   },
+   {
+    "nome": "Resiliência e adaptação de ecossistemas às mudanças climáticas e poluentes",
+    "vagas": 2
+   },
+   {
+    "nome": "Restauração de ecossistemas",
+    "vagas": 10
+   },
+   {
+    "nome": "Sustentabilidade energética baseada em biodiversidade",
+    "vagas": 2
+   }
+  ],
+  "vagas": 98,
+  "prova": null,
+  "metodo": "ia",
+  "em": "2026-12-05T03:21:59.524Z",
+  "tentativas": 1
+ },
+ "https://doe.sp.gov.br/executivo/secretaria-da-saude/abertura-concurso-n-39-2026-de-22-de-outubro-de-2026-202610221335223672225195": {
+  "cargos": [],
+  "vagas": null,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-12-05T03:24:49.980Z",
+  "tentativas": 1
+ },
+ "https://doe.sp.gov.br/executivo/secretaria-da-saude/abertura-concurso-n-38-2026-de-20-de-outubro-de-2026-202610201335223672217943": {
+  "cargos": [],
+  "vagas": null,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-12-05T03:24:51.225Z",
+  "tentativas": 1
+ },
+ "https://doe.sp.gov.br/executivo/secretaria-da-saude/abertura-concurso-n-37-2026-de-20-de-outubro-de-2026-202610201335223672217912": {
+  "cargos": [],
+  "vagas": null,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-12-05T03:24:52.648Z",
+  "tentativas": 1
+ },
+ "https://doe.sp.gov.br/executivo/universidade-estadual-paulista/edital-n-270-2026-stgp-feb-abertura-de-inscricoes-2026102013444521662217419": {
+  "cargos": [],
+  "vagas": null,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-12-05T03:24:53.897Z",
+  "tentativas": 1
+ },
+ "https://doe.sp.gov.br/executivo/secretaria-de-meio-ambiente-infraestrutura-e-logistica/edital-cprti-cecp-n-01-2026-de-19-de-outubro-de-2026-20261019133112362214965": {
+  "cargos": [],
+  "vagas": null,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-12-05T03:24:55.585Z",
   "tentativas": 1
  }
 }

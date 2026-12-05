@@ -3424,13 +3424,13 @@
  },
  "https://diofe.portal.ap.gov.br/portal/visualizacoes/pdf/10191/#e:10191/#p:48": {
   "erro": "sem texto (PDF escaneado?)",
-  "em": "2026-12-04T11:25:56.460Z",
-  "tentativas": 1
+  "em": "2026-12-05T18:32:05.229Z",
+  "tentativas": 2
  },
  "https://diariooficial.abc.go.gov.br/portal/visualizacoes/pdf/7471/#e:7471/#p:37": {
   "erro": "sem texto (PDF escaneado?)",
-  "em": "2026-12-04T11:25:58.734Z",
-  "tentativas": 1
+  "em": "2026-12-05T18:32:03.586Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/secretaria-da-saude/abertura-concurso-n-45-2026-de-10-de-novembro-de-2026-202611101335223672269069": {
   "cargos": [
@@ -3492,148 +3492,188 @@
   "tentativas": 1
  },
  "https://doe.sp.gov.br/executivo/universidade-estadual-paulista/edital-n-279-2026-stgp-feb-abertura-de-inscricoes-2026110613444521662262727": {
-  "cargos": [],
+  "cargos": [
+   {
+    "nome": "Docente de Ensino Médio I - Gestão de Negócios",
+    "vagas": null
+   }
+  ],
   "vagas": null,
   "prova": null,
-  "metodo": "regras",
-  "em": "2026-12-04T11:29:16.821Z",
-  "tentativas": 1
+  "metodo": "ia",
+  "em": "2026-12-05T18:32:42.045Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/secretaria-da-saude/edital-n-037-de-6-de-novembro-de-2026-2026110613351411862264299": {
-  "cargos": [],
-  "vagas": null,
+  "cargos": [
+   {
+    "nome": "Agente Técnico de Assistência à Saúde (Psicólogo)",
+    "vagas": 2
+   }
+  ],
+  "vagas": 2,
   "prova": null,
-  "metodo": "regras",
-  "em": "2026-12-04T11:29:17.773Z",
-  "tentativas": 1
+  "metodo": "ia",
+  "em": "2026-12-05T18:33:16.710Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/secretaria-da-saude/edital-n-035-de-6-de-novembro-de-2026-2026110613351411862264274": {
-  "cargos": [],
-  "vagas": null,
+  "cargos": [
+   {
+    "nome": "AGENTE TÉCNICO DE ASSISTÊNCIA À SAÚDE (ASSISTENTE SOCIAL)",
+    "vagas": 11
+   }
+  ],
+  "vagas": 11,
   "prova": null,
-  "metodo": "regras",
-  "em": "2026-12-04T11:29:19.224Z",
-  "tentativas": 1
+  "metodo": "ia",
+  "em": "2026-12-05T18:33:32.466Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/secretaria-da-saude/edital-n-050-2026-2026110613351062264090": {
-  "cargos": [],
-  "vagas": null,
+  "cargos": [
+   {
+    "nome": "Agente Técnico de Assistência à Saúde (Farmacêutico)",
+    "vagas": 2
+   }
+  ],
+  "vagas": 2,
   "prova": null,
-  "metodo": "regras",
-  "em": "2026-12-04T11:29:20.844Z",
-  "tentativas": 1
+  "metodo": "ia",
+  "em": "2026-12-05T18:34:19.624Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/secretaria-da-saude/edital-n-036-de-6-de-novembro-de-2026-2026110613351411862264289": {
-  "cargos": [],
-  "vagas": null,
+  "cargos": [
+   {
+    "nome": "Agente Técnico de Assistência à Saúde (Nutricionista)",
+    "vagas": 7
+   }
+  ],
+  "vagas": 7,
   "prova": null,
-  "metodo": "regras",
-  "em": "2026-12-04T11:29:21.816Z",
-  "tentativas": 1
+  "metodo": "ia",
+  "em": "2026-12-05T18:35:14.607Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/secretaria-da-saude/abertura-concurso-n-44-2026-de-4-de-novembro-de-2026-202611041335223672256475": {
-  "cargos": [],
-  "vagas": null,
+  "cargos": [
+   {
+    "nome": "Médico I – Alergia e Imunologia",
+    "vagas": 1
+   }
+  ],
+  "vagas": 1,
   "prova": "2026-12-10",
-  "metodo": "regras",
-  "em": "2026-12-04T11:29:23.019Z",
-  "tentativas": 1
+  "metodo": "ia",
+  "em": "2026-12-05T18:36:28.868Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/secretaria-da-saude/concurso-20261103133512132742252272": {
-  "cargos": [],
-  "vagas": null,
+  "cargos": [
+   {
+    "nome": "MÉDICO",
+    "vagas": 22
+   }
+  ],
+  "vagas": 22,
   "prova": null,
-  "metodo": "regras",
-  "em": "2026-12-04T11:29:23.967Z",
-  "tentativas": 1
+  "metodo": "ia",
+  "em": "2026-12-05T18:38:15.327Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/secretaria-da-saude/concurso-de-3-de-novembro-de-2026-20261103133512132742252389": {
-  "cargos": [],
-  "vagas": null,
+  "cargos": [
+   {
+    "nome": "Médico I – Polo 3",
+    "vagas": 14
+   }
+  ],
+  "vagas": 14,
   "prova": null,
-  "metodo": "regras",
-  "em": "2026-12-04T11:29:24.915Z",
-  "tentativas": 1
+  "metodo": "ia",
+  "em": "2026-12-05T18:39:17.941Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/secretaria-da-saude/concurso-de-3-de-novembro-de-2026-20261103133512132742252439": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-12-04T11:29:25.868Z",
-  "tentativas": 1
+  "em": "2026-12-05T18:39:20.128Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/secretaria-da-saude/concurso-de-3-de-novembro-de-2026-20261103133512132742252490": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-12-04T11:29:26.817Z",
-  "tentativas": 1
+  "em": "2026-12-05T18:39:21.129Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/secretaria-da-saude/concurso-de-3-de-novembro-de-2026-20261103133512132742252505": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-12-04T11:29:27.766Z",
-  "tentativas": 1
+  "em": "2026-12-05T18:39:22.137Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/secretaria-da-saude/concurso-de-3-de-novembro-de-2026-20261103133512132742252456": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-12-04T11:29:29.250Z",
-  "tentativas": 1
+  "em": "2026-12-05T18:39:23.129Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/secretaria-da-saude/concurso-de-3-de-novembro-de-2026-20261103133512132742252519": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-12-04T11:29:30.203Z",
-  "tentativas": 1
+  "em": "2026-12-05T18:39:24.119Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/secretaria-da-saude/concurso-de-3-de-novembro-de-2026-20261103133512132742252368": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-12-04T11:29:31.154Z",
-  "tentativas": 1
+  "em": "2026-12-05T18:39:25.114Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/secretaria-da-saude/abertura-concurso-n-41-2026-de-29-de-outubro-de-2026-202610291335223672245012": {
   "cargos": [],
   "vagas": null,
   "prova": "2026-12-10",
   "metodo": "regras",
-  "em": "2026-12-04T11:29:32.355Z",
-  "tentativas": 1
+  "em": "2026-12-05T18:39:26.998Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/secretaria-da-saude/abertura-concurso-n-43-2026-de-29-de-outubro-de-2026-202610291335223672245135": {
   "cargos": [],
   "vagas": null,
   "prova": "2026-12-10",
   "metodo": "regras",
-  "em": "2026-12-04T11:29:33.679Z",
-  "tentativas": 1
+  "em": "2026-12-05T18:39:28.325Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/secretaria-da-saude/abertura-concurso-n-42-2026-de-29-de-outubro-de-2026-202610291335223672245046": {
   "cargos": [],
   "vagas": null,
   "prova": "2026-12-10",
   "metodo": "regras",
-  "em": "2026-12-04T11:29:34.894Z",
-  "tentativas": 1
+  "em": "2026-12-05T18:39:29.668Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/universidade-estadual-paulista/abertura-concurso-20261028134441323672241215": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-12-04T11:29:36.120Z",
-  "tentativas": 1
+  "em": "2026-12-05T18:39:31.088Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/secretaria-de-meio-ambiente-infraestrutura-e-logistica/edital-n-03-2026-de-3-de-dezembro-de-2026-20261203133112362335175": {
   "cargos": [

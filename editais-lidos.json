@@ -3208,13 +3208,13 @@
  },
  "https://ioes.dio.es.gov.br/portal/visualizacoes/pdf/11701/#e:11701/#p:35": {
   "erro": "sem texto (PDF escaneado?)",
-  "em": "2026-12-05T03:20:53.591Z",
-  "tentativas": 2
+  "em": "2026-12-06T18:09:44.402Z",
+  "tentativas": 3
  },
  "https://www.municipioonline.com.br/se/prefeitura/capela/cidadao/diariooficial/diario?n=diario.pdf&l=1niT6wkMQF1idnA3pdDebh6E4g2ePPjq2": {
   "erro": "não baixou",
-  "em": "2026-12-05T03:21:26.170Z",
-  "tentativas": 2
+  "em": "2026-12-06T18:10:09.861Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/edital-de-abertura-concurso-n-210-2026-202612011342293672327166": {
   "cargos": [
@@ -3230,52 +3230,82 @@
   "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/secretaria-da-saude/edital-n-041-2026-de-12-de-novembro-de-2026-2026111213351411862277938": {
-  "cargos": [],
-  "vagas": null,
+  "cargos": [
+   {
+    "nome": "Médico I - Patologia",
+    "vagas": 4
+   }
+  ],
+  "vagas": 4,
   "prova": null,
-  "metodo": "regras",
-  "em": "2026-12-05T03:24:43.410Z",
-  "tentativas": 2
+  "metodo": "ia",
+  "em": "2026-12-06T18:13:00.716Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/executivo/secretaria-da-saude/edital-n-040-2026-de-12-de-novembro-de-2026-2026111213351411862277919": {
-  "cargos": [],
-  "vagas": null,
+  "cargos": [
+   {
+    "nome": "Médico I - Medicina Intensiva",
+    "vagas": 12
+   }
+  ],
+  "vagas": 12,
   "prova": null,
-  "metodo": "regras",
-  "em": "2026-12-05T03:24:44.436Z",
-  "tentativas": 2
+  "metodo": "ia",
+  "em": "2026-12-06T18:13:22.351Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/executivo/secretaria-da-saude/edital-n-042-2026-de-12-de-novembro-de-2026-2026111213351411862277945": {
-  "cargos": [],
-  "vagas": null,
+  "cargos": [
+   {
+    "nome": "Médico I - Coloproctologia",
+    "vagas": 6
+   }
+  ],
+  "vagas": 6,
   "prova": null,
-  "metodo": "regras",
-  "em": "2026-12-05T03:24:45.456Z",
-  "tentativas": 2
+  "metodo": "ia",
+  "em": "2026-12-06T18:16:20.140Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/executivo/secretaria-da-saude/edital-n-038-2026-de-12-de-novembro-de-2026-2026111213351411862277804": {
-  "cargos": [],
-  "vagas": null,
+  "cargos": [
+   {
+    "nome": "Médico I - Cardiologia",
+    "vagas": 8
+   }
+  ],
+  "vagas": 8,
   "prova": null,
-  "metodo": "regras",
-  "em": "2026-12-05T03:24:46.475Z",
-  "tentativas": 2
+  "metodo": "ia",
+  "em": "2026-12-06T18:19:05.625Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/executivo/secretaria-da-saude/edital-n-039-2026-de-12-de-novembro-de-2026-2026111213351411862277846": {
-  "cargos": [],
-  "vagas": null,
+  "cargos": [
+   {
+    "nome": "Médico I - Endocrinologia e Metabologia",
+    "vagas": 1
+   }
+  ],
+  "vagas": 1,
   "prova": null,
-  "metodo": "regras",
-  "em": "2026-12-05T03:24:47.515Z",
-  "tentativas": 2
+  "metodo": "ia",
+  "em": "2026-12-06T18:20:43.753Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/executivo/secretaria-da-saude/edital-n-043-2026-de-12-de-novembro-de-2026-2026111213351411862277980": {
-  "cargos": [],
-  "vagas": null,
+  "cargos": [
+   {
+    "nome": "MÉDICO I PARA ATUAR NA ÁREA DE VIGILÂNCIA EM SAÚDE",
+    "vagas": 11
+   }
+  ],
+  "vagas": 11,
   "prova": null,
-  "metodo": "regras",
-  "em": "2026-12-05T03:24:48.539Z",
-  "tentativas": 2
+  "metodo": "ia",
+  "em": "2026-12-06T18:23:52.600Z",
+  "tentativas": 3
  },
  "https://www.in.gov.br/web/dou/-/edital-n-1/2026-744080230": {
   "cargos": [],
@@ -3845,43 +3875,53 @@
   "tentativas": 1
  },
  "https://doe.sp.gov.br/executivo/secretaria-da-saude/abertura-concurso-n-39-2026-de-22-de-outubro-de-2026-202610221335223672225195": {
-  "cargos": [],
-  "vagas": null,
+  "cargos": [
+   {
+    "nome": "AGENTE TÉCNICO DE ASSISTÊNCIA À SAÚDE (FISIOTERAPEUTA)",
+    "vagas": 1
+   }
+  ],
+  "vagas": 1,
   "prova": null,
-  "metodo": "regras",
-  "em": "2026-12-05T03:24:49.980Z",
-  "tentativas": 1
+  "metodo": "ia",
+  "em": "2026-12-06T18:24:11.956Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/secretaria-da-saude/abertura-concurso-n-38-2026-de-20-de-outubro-de-2026-202610201335223672217943": {
-  "cargos": [],
-  "vagas": null,
+  "cargos": [
+   {
+    "nome": "TÉCNICO DE ENFERMAGEM",
+    "vagas": 1
+   }
+  ],
+  "vagas": 1,
   "prova": null,
-  "metodo": "regras",
-  "em": "2026-12-05T03:24:51.225Z",
-  "tentativas": 1
+  "metodo": "ia",
+  "em": "2026-12-06T18:27:20.670Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/secretaria-da-saude/abertura-concurso-n-37-2026-de-20-de-outubro-de-2026-202610201335223672217912": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-12-05T03:24:52.648Z",
-  "tentativas": 1
+  "em": "2026-12-06T18:27:22.239Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/universidade-estadual-paulista/edital-n-270-2026-stgp-feb-abertura-de-inscricoes-2026102013444521662217419": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-12-05T03:24:53.897Z",
-  "tentativas": 1
+  "em": "2026-12-06T18:27:23.326Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/secretaria-de-meio-ambiente-infraestrutura-e-logistica/edital-cprti-cecp-n-01-2026-de-19-de-outubro-de-2026-20261019133112362214965": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-12-05T03:24:55.585Z",
-  "tentativas": 1
+  "em": "2026-12-06T18:27:24.738Z",
+  "tentativas": 2
  }
 }

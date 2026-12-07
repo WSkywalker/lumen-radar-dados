@@ -1,8 +1,8 @@
 {
  "fonte": "Fontes oficiais: Diário Oficial da União (in.gov.br, Seção 3) e PNCP (pncp.gov.br)",
  "aviso": "Resumo automático de publicações oficiais. Confira sempre o edital no link.",
- "gerado_em": "2026-12-06T18:09:43.006Z",
- "total": 403,
+ "gerado_em": "2026-12-07T02:42:18.755Z",
+ "total": 398,
  "itens": [
   {
    "id": "sp:b0784936-5b4b-402e-ffa4-08df2e3e9a56",
@@ -28,7 +28,7 @@
    "observacoes": "CONCURSO Nº 08.01, DE 3 DE DEZEMBRO DE 2026 — Diário Oficial do Estado de São Paulo de 04/12/2026.",
    "publicado_em": "2026-12-04",
    "verificado_em": "2026-12-04T11:13:52.420Z",
-   "visto_em": "2026-12-06T18:05:59.127Z",
+   "visto_em": "2026-12-07T02:38:17.734Z",
    "cargos": [
     {
      "nome": "Geografia",
@@ -132,7 +132,7 @@
    "observacoes": "EDITAL FFLCH/FLM Nº 012/2026, DE 3 DE DEZEMBRO DE 2026 — Diário Oficial do Estado de São Paulo de 04/12/2026.",
    "publicado_em": "2026-12-04",
    "verificado_em": "2026-12-04T11:13:53.476Z",
-   "visto_em": "2026-12-06T18:05:59.127Z",
+   "visto_em": "2026-12-07T02:38:17.734Z",
    "cargos": [
     {
      "nome": "Professor Titular",
@@ -168,7 +168,7 @@
    "observacoes": "EDITAL IB/DVACAD/24/2026 — Diário Oficial do Estado de São Paulo de 04/12/2026.",
    "publicado_em": "2026-12-04",
    "verificado_em": "2026-12-04T11:13:54.648Z",
-   "visto_em": "2026-12-06T18:05:59.127Z",
+   "visto_em": "2026-12-07T02:38:17.734Z",
    "cargos": [
     {
      "nome": "Professor Titular",
@@ -204,7 +204,7 @@
    "observacoes": "CONCURSO Nº 13.01, DE 3 DE DEZEMBRO DE 2026 — Diário Oficial do Estado de São Paulo de 04/12/2026.",
    "publicado_em": "2026-12-04",
    "verificado_em": "2026-12-04T11:13:55.981Z",
-   "visto_em": "2026-12-06T18:05:59.127Z",
+   "visto_em": "2026-12-07T02:38:17.734Z",
    "cargos": [
     {
      "nome": "Professor de Ensino Médio e Técnico",
@@ -244,7 +244,7 @@
    "observacoes": "EDITAL Nº 054, DE 3 DE DEZEMBRO DE 2026 — Diário Oficial do Estado de São Paulo de 04/12/2026.",
    "publicado_em": "2026-12-04",
    "verificado_em": "2026-12-04T11:14:13.543Z",
-   "visto_em": "2026-12-06T18:06:01.225Z",
+   "visto_em": "2026-12-07T02:38:18.784Z",
    "cargos": [
     {
      "nome": "Professor Titular",
@@ -279,7 +279,7 @@
    "observacoes": "Diário Oficial de Goiás de 04/12/2026, pág. 37.",
    "publicado_em": "2026-12-04",
    "verificado_em": "2026-12-04T11:14:48.488Z",
-   "visto_em": "2026-12-06T18:06:39.147Z"
+   "visto_em": "2026-12-07T02:38:52.962Z"
   },
   {
    "id": "pncp:20067146000161-2-000025/2026",
@@ -381,8 +381,8 @@
    "fonte_url": "https://www.institutoaocp.org.br/concursos/730",
    "observacoes": "Concurso Público IFG EBTT (DOCENTE) - Divulgado o Edital de Abertura. — fonte: site do Instituto AOCP.",
    "publicado_em": "2026-12-03",
-   "verificado_em": "2026-12-06T18:05:13.174Z",
-   "visto_em": "2026-12-06T18:05:13.174Z",
+   "verificado_em": "2026-12-07T02:37:32.769Z",
+   "visto_em": "2026-12-07T02:37:32.769Z",
    "edital_lido": {
     "em": "2026-12-03T12:17:12.342Z",
     "metodo": "regras"
@@ -4394,8 +4394,8 @@
    "fonte_url": "https://www.institutoaocp.org.br/concursos/proseleta-3",
    "observacoes": "POLÍCIA MILITAR DE SANTA CATARINA - PMSC - Edital 002/CCP/2026 - CFP — fonte: site do Instituto AOCP.",
    "publicado_em": "2026-11-16",
-   "verificado_em": "2026-12-06T18:05:50.069Z",
-   "visto_em": "2026-12-06T18:05:50.069Z"
+   "verificado_em": "2026-12-07T02:38:09.930Z",
+   "visto_em": "2026-12-07T02:38:09.930Z"
   },
   {
    "id": "aocp:714",
@@ -4419,8 +4419,8 @@
    "fonte_url": "https://www.institutoaocp.org.br/concursos/714",
    "observacoes": "Concurso Público nº 001/2026 - Polícia Militar de Pernambuco (PMPE) - Publicado o Edital de Deferimento das Inscrições - Soldado QPMG, 2º Tenente QOPM e 2º Tenente QOD Dentista. — fonte: site do Instituto AOCP.",
    "publicado_em": "2026-11-16",
-   "verificado_em": "2026-12-06T18:05:15.776Z",
-   "visto_em": "2026-12-06T18:05:15.776Z",
+   "verificado_em": "2026-12-07T02:37:35.378Z",
+   "visto_em": "2026-12-07T02:37:35.378Z",
    "cargos": [
     {
      "nome": "Oficiais Policiais Militares",
@@ -4466,8 +4466,8 @@
    "fonte_url": "https://www.institutoaocp.org.br/concursos/715",
    "observacoes": "Concurso Público nº 002/2026 - Corpo de Bombeiros Militar de Pernambuco (CBMPE) - Publicado o Edital de Deferimento das Inscrições. — fonte: site do Instituto AOCP.",
    "publicado_em": "2026-11-16",
-   "verificado_em": "2026-12-06T18:05:23.680Z",
-   "visto_em": "2026-12-06T18:05:23.680Z",
+   "verificado_em": "2026-12-07T02:37:43.576Z",
+   "visto_em": "2026-12-07T02:37:43.576Z",
    "cargos": [
     {
      "nome": "Oficiais Combatente",
@@ -4505,8 +4505,8 @@
    "fonte_url": "https://www.institutoaocp.org.br/concursos/701",
    "observacoes": "Concurso Público Nº 03/2026 - Corpo de Bombeiros e Polícia Militar do Estado da Bahia - Concurso suspenso, em breve novas atualizações. — fonte: site do Instituto AOCP.",
    "publicado_em": "2026-11-16",
-   "verificado_em": "2026-12-06T18:05:17.040Z",
-   "visto_em": "2026-12-06T18:05:17.040Z",
+   "verificado_em": "2026-12-07T02:37:36.641Z",
+   "visto_em": "2026-12-07T02:37:36.641Z",
    "cargos": [
     {
      "nome": "Oficial Médico",
@@ -4544,8 +4544,8 @@
    "fonte_url": "https://www.institutoaocp.org.br/concursos/720",
    "observacoes": "Concurso Público nº 01/2026 - Divulgação do Edital de Horário e Local de Realização da Prova Objetiva. — fonte: site do Instituto AOCP.",
    "publicado_em": "2026-11-16",
-   "verificado_em": "2026-12-06T18:05:21.141Z",
-   "visto_em": "2026-12-06T18:05:21.141Z",
+   "verificado_em": "2026-12-07T02:37:41.064Z",
+   "visto_em": "2026-12-07T02:37:41.064Z",
    "edital_lido": {
     "em": "2026-11-30T23:00:48.848Z",
     "metodo": "ia"
@@ -4603,8 +4603,8 @@
    "fonte_url": "https://www.institutoaocp.org.br/concursos/717",
    "observacoes": "Concurso Público nº 5/2026 - Cargos de Nível Médio, Técnico e Superior - Divulgado o Edital de deferimento das inscrições. — fonte: site do Instituto AOCP.",
    "publicado_em": "2026-11-16",
-   "verificado_em": "2026-12-06T18:05:22.416Z",
-   "visto_em": "2026-12-06T18:05:22.416Z"
+   "verificado_em": "2026-12-07T02:37:42.327Z",
+   "visto_em": "2026-12-07T02:37:42.327Z"
   },
   {
    "id": "aocp:713",
@@ -4628,8 +4628,8 @@
    "fonte_url": "https://www.institutoaocp.org.br/concursos/713",
    "observacoes": "Edital de Abertura n° 001/2026. Divulgado o edital de deferimento das inscrições. — fonte: site do Instituto AOCP.",
    "publicado_em": "2026-11-16",
-   "verificado_em": "2026-12-06T18:05:24.923Z",
-   "visto_em": "2026-12-06T18:05:24.923Z"
+   "verificado_em": "2026-12-07T02:37:44.835Z",
+   "visto_em": "2026-12-07T02:37:44.835Z"
   },
   {
    "id": "aocp:712",
@@ -4653,8 +4653,8 @@
    "fonte_url": "https://www.institutoaocp.org.br/concursos/712",
    "observacoes": "Concurso Público Nº 002/2026 - Cargos de Nível Técnico - Divulgados o Gabarito Preliminar e o Caderno de Questões da Prova Objetiva. — fonte: site do Instituto AOCP.",
    "publicado_em": "2026-11-16",
-   "verificado_em": "2026-12-06T18:05:26.183Z",
-   "visto_em": "2026-12-06T18:05:26.183Z"
+   "verificado_em": "2026-12-07T02:37:46.101Z",
+   "visto_em": "2026-12-07T02:37:46.101Z"
   },
   {
    "id": "aocp:711",
@@ -4678,8 +4678,8 @@
    "fonte_url": "https://www.institutoaocp.org.br/concursos/711",
    "observacoes": "Concurso Público Nº 003/2026 - Cargos de Nível Superior - Divulgados o Gabarito Preliminar e o Caderno de Questões da Prova Objetiva. — fonte: site do Instituto AOCP.",
    "publicado_em": "2026-11-16",
-   "verificado_em": "2026-12-06T18:05:27.447Z",
-   "visto_em": "2026-12-06T18:05:27.447Z"
+   "verificado_em": "2026-12-07T02:37:47.363Z",
+   "visto_em": "2026-12-07T02:37:47.363Z"
   },
   {
    "id": "aocp:709",
@@ -4703,8 +4703,8 @@
    "fonte_url": "https://www.institutoaocp.org.br/concursos/709",
    "observacoes": "Concurso Público Nº 001/2026 - Cargos de Nível Médio - Divulgados o Gabarito Preliminar e o Caderno de Questões da Prova Objetiva. — fonte: site do Instituto AOCP.",
    "publicado_em": "2026-11-16",
-   "verificado_em": "2026-12-06T18:05:28.717Z",
-   "visto_em": "2026-12-06T18:05:28.717Z"
+   "verificado_em": "2026-12-07T02:37:48.611Z",
+   "visto_em": "2026-12-07T02:37:48.611Z"
   },
   {
    "id": "aocp:706",
@@ -4728,8 +4728,8 @@
    "fonte_url": "https://www.institutoaocp.org.br/concursos/706",
    "observacoes": "Concurso Público Nº 02/2026 - Polícia Civil do Estado da Bahia - Divulgado o Edital de Horário e Local de Realização da Prova Objetiva e Discursiva. — fonte: site do Instituto AOCP.",
    "publicado_em": "2026-11-16",
-   "verificado_em": "2026-12-06T18:05:29.981Z",
-   "visto_em": "2026-12-06T18:05:29.981Z"
+   "verificado_em": "2026-12-07T02:37:49.897Z",
+   "visto_em": "2026-12-07T02:37:49.897Z"
   },
   {
    "id": "aocp:690",
@@ -4753,8 +4753,8 @@
    "fonte_url": "https://www.institutoaocp.org.br/concursos/690",
    "observacoes": "Edital de Abertura n° 001/2026. Divulgado o Edital de Resultado da Prova Prática - Pós-Recursos. — fonte: site do Instituto AOCP.",
    "publicado_em": "2026-11-16",
-   "verificado_em": "2026-12-06T18:05:31.245Z",
-   "visto_em": "2026-12-06T18:05:31.245Z",
+   "verificado_em": "2026-12-07T02:37:51.147Z",
+   "visto_em": "2026-12-07T02:37:51.147Z",
    "cargos": [
     {
      "nome": "AGENTE DE SANEAMENTO - ASSISTENTE ADMINISTRATIVO",
@@ -4824,8 +4824,8 @@
    "fonte_url": "https://www.institutoaocp.org.br/concursos/672",
    "observacoes": "Concurso Público Nº 01/2025. Curso de Formação Técnico-Profissional em andamento. — fonte: site do Instituto AOCP.",
    "publicado_em": "2026-11-16",
-   "verificado_em": "2026-12-06T18:05:32.529Z",
-   "visto_em": "2026-12-06T18:05:32.529Z",
+   "verificado_em": "2026-12-07T02:37:52.413Z",
+   "visto_em": "2026-12-07T02:37:52.413Z",
    "cargos": [
     {
      "nome": "Policial Penal",
@@ -4859,8 +4859,8 @@
    "fonte_url": "https://www.institutoaocp.org.br/concursos/669",
    "observacoes": "Edital de Abertura nº 2/2025. Divulgado o Edital de Convocação para a Avaliação Psicológica. — fonte: site do Instituto AOCP.",
    "publicado_em": "2026-11-16",
-   "verificado_em": "2026-12-06T18:05:33.796Z",
-   "visto_em": "2026-12-06T18:05:33.796Z",
+   "verificado_em": "2026-12-07T02:37:53.678Z",
+   "visto_em": "2026-12-07T02:37:53.678Z",
    "cargos": [
     {
      "nome": "GUARDA MUNICIPAL",
@@ -4894,8 +4894,8 @@
    "fonte_url": "https://www.institutoaocp.org.br/concursos/664",
    "observacoes": "Concurso Público nº 004/2025 – Breve, divulgação do Procedimento de Heteroidenticação dos Candidatos Pretos e Pardos. — fonte: site do Instituto AOCP.",
    "publicado_em": "2026-11-16",
-   "verificado_em": "2026-12-06T18:05:35.059Z",
-   "visto_em": "2026-12-06T18:05:35.059Z",
+   "verificado_em": "2026-12-07T02:37:54.924Z",
+   "visto_em": "2026-12-07T02:37:54.924Z",
    "cargos": [
     {
      "nome": "Policial Penal",
@@ -4929,8 +4929,8 @@
    "fonte_url": "https://www.institutoaocp.org.br/concursos/635",
    "observacoes": "Edital de Abertura nº 001/2025 – Divulgado o Edital de Convocação para o procedimento de Heteroidentificação - Candidatos Negros e Indígenas. — fonte: site do Instituto AOCP.",
    "publicado_em": "2026-11-16",
-   "verificado_em": "2026-12-06T18:05:36.308Z",
-   "visto_em": "2026-12-06T18:05:36.308Z",
+   "verificado_em": "2026-12-07T02:37:56.172Z",
+   "visto_em": "2026-12-07T02:37:56.172Z",
    "cargos": [
     {
      "nome": "Especialista em Orizicultura",
@@ -4968,8 +4968,8 @@
    "fonte_url": "https://www.institutoaocp.org.br/concursos/632",
    "observacoes": "Edital de Abertura TJPA nº 01/2025 - Divulgado o Gabarito pós-recursos e o Edital de resultado da Prova Objetiva. — fonte: site do Instituto AOCP.",
    "publicado_em": "2026-11-16",
-   "verificado_em": "2026-12-06T18:05:37.556Z",
-   "visto_em": "2026-12-06T18:05:37.556Z"
+   "verificado_em": "2026-12-07T02:37:57.417Z",
+   "visto_em": "2026-12-07T02:37:57.417Z"
   },
   {
    "id": "aocp:628",
@@ -4993,8 +4993,8 @@
    "fonte_url": "https://www.institutoaocp.org.br/concursos/628",
    "observacoes": "Edital de Abertura nº 001/2025 - Publicados o Gabarito Preliminar e o Caderno de Questões da Prova Objetiva - Recurso contra o Gabarito Preliminar: das 0h00 de 14/10/2026 às 23h59 de 20/10/2026. — fonte: site do Instituto AOCP.",
    "publicado_em": "2026-11-16",
-   "verificado_em": "2026-12-06T18:05:38.798Z",
-   "visto_em": "2026-12-06T18:05:38.798Z"
+   "verificado_em": "2026-12-07T02:37:58.663Z",
+   "visto_em": "2026-12-07T02:37:58.663Z"
   },
   {
    "id": "aocp:620",
@@ -5018,8 +5018,8 @@
    "fonte_url": "https://www.institutoaocp.org.br/concursos/620",
    "observacoes": "Edital de Abertura nº01/2024 – Divulgado o Edital de Homologação do Resultado Final e Classificação. — fonte: site do Instituto AOCP.",
    "publicado_em": "2026-11-16",
-   "verificado_em": "2026-12-06T18:05:40.045Z",
-   "visto_em": "2026-12-06T18:05:40.045Z"
+   "verificado_em": "2026-12-07T02:37:59.909Z",
+   "visto_em": "2026-12-07T02:37:59.909Z"
   },
   {
    "id": "aocp:604",
@@ -5043,8 +5043,8 @@
    "fonte_url": "https://www.institutoaocp.org.br/concursos/604",
    "observacoes": "Edital de Abertura nº 001/2024 - Divulgado o Resultado e Classificação. — fonte: site do Instituto AOCP.",
    "publicado_em": "2026-11-16",
-   "verificado_em": "2026-12-06T18:05:41.299Z",
-   "visto_em": "2026-12-06T18:05:41.299Z",
+   "verificado_em": "2026-12-07T02:38:01.162Z",
+   "visto_em": "2026-12-07T02:38:01.162Z",
    "cargos": [
     {
      "nome": "Policial Penal",
@@ -5078,8 +5078,8 @@
    "fonte_url": "https://www.institutoaocp.org.br/concursos/425",
    "observacoes": "Edital de Abertura n°004/2022 - Cargo de Soldado Combatente - Divulgado o Edital de Homologação do Resultado Final do Concurso. — fonte: site do Instituto AOCP.",
    "publicado_em": "2026-11-16",
-   "verificado_em": "2026-12-06T18:05:42.556Z",
-   "visto_em": "2026-12-06T18:05:42.556Z"
+   "verificado_em": "2026-12-07T02:38:02.411Z",
+   "visto_em": "2026-12-07T02:38:02.411Z"
   },
   {
    "id": "aocp:418",
@@ -5103,8 +5103,8 @@
    "fonte_url": "https://www.institutoaocp.org.br/concursos/418",
    "observacoes": "Edital de Abertura n°004/2022 - Cargo de Cadete - Divulgado o Edital de Homologação do Resultado Final do Concurso. — fonte: site do Instituto AOCP.",
    "publicado_em": "2026-11-16",
-   "verificado_em": "2026-12-06T18:05:43.809Z",
-   "visto_em": "2026-12-06T18:05:43.809Z"
+   "verificado_em": "2026-12-07T02:38:03.663Z",
+   "visto_em": "2026-12-07T02:38:03.663Z"
   },
   {
    "id": "aocp:400",
@@ -5128,8 +5128,8 @@
    "fonte_url": "https://www.institutoaocp.org.br/concursos/400",
    "observacoes": "Edital de Abertura 003/2022 - Cargo: Cadete e 2º Tenente QOS - Divulgado o Edital de Resultado e Classificação dos Candidatos. — fonte: site do Instituto AOCP.",
    "publicado_em": "2026-11-16",
-   "verificado_em": "2026-12-06T18:05:45.072Z",
-   "visto_em": "2026-12-06T18:05:45.072Z"
+   "verificado_em": "2026-12-07T02:38:04.913Z",
+   "visto_em": "2026-12-07T02:38:04.913Z"
   },
   {
    "id": "aocp:396",
@@ -5153,8 +5153,8 @@
    "fonte_url": "https://www.institutoaocp.org.br/concursos/396",
    "observacoes": "Edital de Abertura 002/2022 - Cargo: Soldado 2º Classe Combatente e Músico - Divulgado o Resultado Final e Classificação. — fonte: site do Instituto AOCP.",
    "publicado_em": "2026-11-16",
-   "verificado_em": "2026-12-06T18:05:46.332Z",
-   "visto_em": "2026-12-06T18:05:46.332Z"
+   "verificado_em": "2026-12-07T02:38:06.165Z",
+   "visto_em": "2026-12-07T02:38:06.165Z"
   },
   {
    "id": "aocp:259",
@@ -5178,8 +5178,8 @@
    "fonte_url": "https://www.institutoaocp.org.br/concursos/259",
    "observacoes": "Edital de Abertura nº 001/2020. — fonte: site do Instituto AOCP.",
    "publicado_em": "2026-11-16",
-   "verificado_em": "2026-12-06T18:05:47.586Z",
-   "visto_em": "2026-12-06T18:05:47.586Z"
+   "verificado_em": "2026-12-07T02:38:07.420Z",
+   "visto_em": "2026-12-07T02:38:07.420Z"
   },
   {
    "id": "aocp:26",
@@ -5203,8 +5203,8 @@
    "fonte_url": "https://www.institutoaocp.org.br/concursos/26",
    "observacoes": "Edital de Abertura nº 198/2013 - Divulgado o Edital Nº 100/2022 - CONVOCAÇÃO PARA AVALIAÇÃO PSICOLÓGICA SUB JUDICE. — fonte: site do Instituto AOCP.",
    "publicado_em": "2026-11-16",
-   "verificado_em": "2026-12-06T18:05:48.835Z",
-   "visto_em": "2026-12-06T18:05:48.835Z"
+   "verificado_em": "2026-12-07T02:38:08.697Z",
+   "visto_em": "2026-12-07T02:38:08.697Z"
   },
   {
    "id": "sp:6c318941-6e32-49e5-df65-08df2e3e9a56",
@@ -5436,8 +5436,8 @@
    "fonte_url": "https://www.institutoaocp.org.br/concursos/724",
    "observacoes": "Concurso Público IFG TAE – Divulgado o Edital de deferimento das solicitações de isenção da taxa de inscrição. INSCRIÇÕES ABERTAS. — fonte: site do Instituto AOCP.",
    "publicado_em": "2026-11-16",
-   "verificado_em": "2026-12-06T18:05:18.323Z",
-   "visto_em": "2026-12-06T18:05:18.323Z",
+   "verificado_em": "2026-12-07T02:37:37.911Z",
+   "visto_em": "2026-12-07T02:37:37.911Z",
    "edital_lido": {
     "em": "2026-11-29T02:21:16.484Z",
     "metodo": "ia"
@@ -8348,7 +8348,17 @@
    "observacoes": "CONCURSO, DE 3 DE NOVEMBRO DE 2026 — Diário Oficial do Estado de São Paulo de 04/11/2026.",
    "publicado_em": "2026-11-04",
    "verificado_em": "2026-11-16T10:28:36.640Z",
-   "visto_em": "2026-11-16T10:28:36.640Z"
+   "visto_em": "2026-11-16T10:28:36.640Z",
+   "cargos": [
+    {
+     "nome": "Médico I",
+     "vagas": 8
+    }
+   ],
+   "edital_lido": {
+    "em": "2026-12-07T02:42:51.333Z",
+    "metodo": "ia"
+   }
   },
   {
    "id": "sp:c1a531a1-ed9d-4055-386f-08df2e3de7b6",
@@ -8374,7 +8384,17 @@
    "observacoes": "CONCURSO, DE 3 DE NOVEMBRO DE 2026 — Diário Oficial do Estado de São Paulo de 04/11/2026.",
    "publicado_em": "2026-11-04",
    "verificado_em": "2026-11-16T10:28:37.760Z",
-   "visto_em": "2026-11-16T10:28:37.760Z"
+   "visto_em": "2026-11-16T10:28:37.760Z",
+   "cargos": [
+    {
+     "nome": "ENFERMEIRO – POLO 2",
+     "vagas": 19
+    }
+   ],
+   "edital_lido": {
+    "em": "2026-12-07T02:46:00.094Z",
+    "metodo": "ia"
+   }
   },
   {
    "id": "sp:b8a3969a-1a2a-406e-3875-08df2e3de7b6",
@@ -8400,7 +8420,17 @@
    "observacoes": "CONCURSO, DE 3 DE NOVEMBRO DE 2026 — Diário Oficial do Estado de São Paulo de 04/11/2026.",
    "publicado_em": "2026-11-04",
    "verificado_em": "2026-11-16T10:28:39.003Z",
-   "visto_em": "2026-11-16T10:28:39.003Z"
+   "visto_em": "2026-11-16T10:28:39.003Z",
+   "cargos": [
+    {
+     "nome": "Enfermeiro",
+     "vagas": 12
+    }
+   ],
+   "edital_lido": {
+    "em": "2026-12-07T02:46:08.201Z",
+    "metodo": "ia"
+   }
   },
   {
    "id": "sp:53a2d20f-6225-47cb-d697-08df2e3eca24",
@@ -8462,7 +8492,17 @@
    "observacoes": "CONCURSO, DE 3 DE NOVEMBRO DE 2026 — Diário Oficial do Estado de São Paulo de 04/11/2026.",
    "publicado_em": "2026-11-04",
    "verificado_em": "2026-11-16T10:28:44.094Z",
-   "visto_em": "2026-11-16T10:28:44.094Z"
+   "visto_em": "2026-11-16T10:28:44.094Z",
+   "cargos": [
+    {
+     "nome": "ENFERMEIRO – POLO 1",
+     "vagas": 32
+    }
+   ],
+   "edital_lido": {
+    "em": "2026-12-07T02:47:44.258Z",
+    "metodo": "ia"
+   }
   },
   {
    "id": "sp:bf0b8918-7017-499f-6724-08df2e916917",
@@ -8488,7 +8528,17 @@
    "observacoes": "CONCURSO, DE 3 DE NOVEMBRO DE 2026 — Diário Oficial do Estado de São Paulo de 04/11/2026.",
    "publicado_em": "2026-11-04",
    "verificado_em": "2026-11-16T10:28:45.277Z",
-   "visto_em": "2026-11-16T10:28:45.277Z"
+   "visto_em": "2026-11-16T10:28:45.277Z",
+   "cargos": [
+    {
+     "nome": "ENFERMEIRO",
+     "vagas": 21
+    }
+   ],
+   "edital_lido": {
+    "em": "2026-12-07T02:47:46.444Z",
+    "metodo": "ia"
+   }
   },
   {
    "id": "sp:e5890581-4cbd-4fe9-5cfe-08df39925e37",
@@ -8550,7 +8600,17 @@
    "observacoes": "CONCURSO, DE 3 DE NOVEMBRO DE 2026 — Diário Oficial do Estado de São Paulo de 04/11/2026.",
    "publicado_em": "2026-11-04",
    "verificado_em": "2026-11-16T10:28:49.975Z",
-   "visto_em": "2026-11-16T10:28:49.975Z"
+   "visto_em": "2026-11-16T10:28:49.975Z",
+   "cargos": [
+    {
+     "nome": "MÉDICO I – POLO 2",
+     "vagas": 12
+    }
+   ],
+   "edital_lido": {
+    "em": "2026-12-07T02:47:48.299Z",
+    "metodo": "ia"
+   }
   },
   {
    "id": "sp:f7abd0a1-b331-4f74-393f-08df2e3dc023",
@@ -8576,7 +8636,17 @@
    "observacoes": "ABERTURA - CONCURSO Nº 41/2026, DE 29 DE OUTUBRO DE 2026 — Diário Oficial do Estado de São Paulo de 03/11/2026.",
    "publicado_em": "2026-11-03",
    "verificado_em": "2026-11-16T10:26:15.086Z",
-   "visto_em": "2026-11-16T10:26:15.086Z"
+   "visto_em": "2026-11-16T10:26:15.086Z",
+   "cargos": [
+    {
+     "nome": "MÉDICO I",
+     "vagas": 1
+    }
+   ],
+   "edital_lido": {
+    "em": "2026-12-07T02:47:50.669Z",
+    "metodo": "ia"
+   }
   },
   {
    "id": "sp:418e7d7e-c196-4860-39a5-08df2e3dc023",
@@ -8602,7 +8672,17 @@
    "observacoes": "ABERTURA - CONCURSO Nº 43/2026, DE 29 DE OUTUBRO DE 2026 — Diário Oficial do Estado de São Paulo de 03/11/2026.",
    "publicado_em": "2026-11-03",
    "verificado_em": "2026-11-16T10:26:16.605Z",
-   "visto_em": "2026-11-16T10:26:16.605Z"
+   "visto_em": "2026-11-16T10:26:16.605Z",
+   "cargos": [
+    {
+     "nome": "MÉDICO I – CIRURGIA DE CABEÇA E PESCOÇO",
+     "vagas": 1
+    }
+   ],
+   "edital_lido": {
+    "em": "2026-12-07T02:47:52.745Z",
+    "metodo": "ia"
+   }
   },
   {
    "id": "sp:28f8cd4d-6939-470d-3527-08df2e3de7b6",
@@ -13141,136 +13221,6 @@
    "publicado_em": "2026-06-10",
    "verificado_em": "2026-11-16T03:40:00.438Z",
    "visto_em": "2026-11-16T03:40:00.438Z"
-  },
-  {
-   "id": "pncp:07811304000188-2-000001/2026",
-   "fonte_chave": "pncp:07811304000188-2-000001/2026",
-   "origem": "robo",
-   "orgao": "Procuradoria Geral do Município - Manaus",
-   "cargo": "Procurador",
-   "area": "tribunais",
-   "objeto": "Contratação de empresa especializada na prestação de serviços técnicos especializados de organização e aplicação das provas do Concurso Publico para provimento de vagas para o cargo de Procurador do Município de 3a Classe do quadro de pessoal efetivo da Procuradoria-Geral do Município de Manaus",
-   "abrangencia": "municipal",
-   "uf": "AM",
-   "cidade": "Manaus",
-   "latitude": -3.119,
-   "longitude": -60.021,
-   "situacao": "banca_contratada",
-   "vagas": null,
-   "banca": "FCC",
-   "inscricoes_inicio": null,
-   "inscricoes_fim": null,
-   "prova_data": null,
-   "edital_url": null,
-   "fonte_url": "https://pncp.gov.br/app/contratos/07811304000188/2026/1",
-   "observacoes": "Contrato com a banca publicado no PNCP em 2026-06-09. Objeto: Contratação de empresa especializada na prestação de serviços técnicos especializados de organização e aplicação das provas do Concurso Publico para provimento de vagas para o cargo de Procurador do Município de 3a Classe do quadro de pessoal efetivo da Procuradoria-Geral do Município de Manaus",
-   "publicado_em": "2026-06-09",
-   "verificado_em": "2026-11-16T03:37:34.366Z",
-   "visto_em": "2026-11-16T03:37:34.367Z"
-  },
-  {
-   "id": "pncp:56089790000188-2-000255/2026",
-   "fonte_chave": "pncp:56089790000188-2-000255/2026",
-   "origem": "robo",
-   "orgao": "Secretaria de Infraestrutura e Meio Ambiente",
-   "cargo": "Cargos a definir (banca contratada)",
-   "area": "administrativa",
-   "objeto": "SERVIÇOS TÉCNICOS ESPECIALIZADOS DE ORGANIZAÇÃO E APLICAÇÃO DAS PROVAS DO CONCURSO PÚBLICO PARA PROVIMENTO DE CARGOS E FORMAÇÃO DE CADASTRO RESERVA.",
-   "abrangencia": "estadual",
-   "uf": "SP",
-   "cidade": null,
-   "latitude": null,
-   "longitude": null,
-   "situacao": "banca_contratada",
-   "vagas": null,
-   "banca": "FCC",
-   "inscricoes_inicio": null,
-   "inscricoes_fim": null,
-   "prova_data": null,
-   "edital_url": null,
-   "fonte_url": "https://pncp.gov.br/app/contratos/56089790000188/2026/255",
-   "observacoes": "Contrato com a banca publicado no PNCP em 2026-06-09. Objeto: SERVIÇOS TÉCNICOS ESPECIALIZADOS DE ORGANIZAÇÃO E APLICAÇÃO DAS PROVAS DO CONCURSO PÚBLICO PARA PROVIMENTO DE CARGOS E FORMAÇÃO DE CADASTRO RESERVA.",
-   "publicado_em": "2026-06-09",
-   "verificado_em": "2026-11-16T03:37:44.945Z",
-   "visto_em": "2026-11-16T03:37:44.945Z"
-  },
-  {
-   "id": "pncp:01671721000196-2-000002/2026",
-   "fonte_chave": "pncp:01671721000196-2-000002/2026",
-   "origem": "robo",
-   "orgao": "Instituto de Previdência Municipal de São Manuel",
-   "cargo": "Cargos a definir (banca contratada)",
-   "area": "previdenciaria",
-   "objeto": "Prestação de serviços técnicos de planejamento, organização, elaboração, execução e acompanhamento de concurso público para provimento de cargo efetivo de Contador do RPPS, conforme condições, quantidade e exigência estabelecidas nesta Dispensa de Licitação Eletrônica - Contratação nº 930867 - 3/2026 e seus Anexos, em especial Termo de Referência – Anexo I, que passa a ser parte integrante do CONTRATO.",
-   "abrangencia": "municipal",
-   "uf": "SP",
-   "cidade": "São Manuel",
-   "latitude": -22.732,
-   "longitude": -48.572,
-   "situacao": "banca_contratada",
-   "vagas": null,
-   "banca": "Gl - Consultoria em Desenvolvimento Social e Acao Educativa S/S LTDA",
-   "inscricoes_inicio": null,
-   "inscricoes_fim": null,
-   "prova_data": null,
-   "edital_url": null,
-   "fonte_url": "https://pncp.gov.br/app/contratos/01671721000196/2026/2",
-   "observacoes": "Contrato com a banca publicado no PNCP em 2026-06-09. Objeto: Prestação de serviços técnicos de planejamento, organização, elaboração, execução e acompanhamento de concurso público para provimento de cargo efetivo de Contador do RPPS, conforme condições, quantidade e exigência estabelecidas nesta Dispensa de Licitação Eletrônica - Contratação nº 930867 - 3/202",
-   "publicado_em": "2026-06-09",
-   "verificado_em": "2026-11-16T03:38:40.102Z",
-   "visto_em": "2026-11-16T03:38:40.102Z"
-  },
-  {
-   "id": "pncp:02291730000114-2-000044/2026",
-   "fonte_chave": "pncp:02291730000114-2-000044/2026",
-   "origem": "robo",
-   "orgao": "Goias Tribunal de Contas",
-   "cargo": "Técnico de controle externo do tribunal de contas do estado de goiás",
-   "area": "fiscal",
-   "objeto": "Contratação da Fundação Carlos Chagas (FCC) para a realização de Concurso Público para provimento de 16 (dezesseis) vagas para o cargo de Técnico de Controle Externo do Tribunal de Contas do Estado de Goiás.",
-   "abrangencia": "estadual",
-   "uf": "GO",
-   "cidade": null,
-   "latitude": null,
-   "longitude": null,
-   "situacao": "banca_contratada",
-   "vagas": null,
-   "banca": "FCC",
-   "inscricoes_inicio": null,
-   "inscricoes_fim": null,
-   "prova_data": null,
-   "edital_url": null,
-   "fonte_url": "https://pncp.gov.br/app/contratos/02291730000114/2026/44",
-   "observacoes": "Contrato com a banca publicado no PNCP em 2026-06-09. Objeto: Contratação da Fundação Carlos Chagas (FCC) para a realização de Concurso Público para provimento de 16 (dezesseis) vagas para o cargo de Técnico de Controle Externo do Tribunal de Contas do Estado de Goiás.",
-   "publicado_em": "2026-06-09",
-   "verificado_em": "2026-11-16T03:39:02.720Z",
-   "visto_em": "2026-11-16T03:39:02.720Z"
-  },
-  {
-   "id": "pncp:46694121000181-2-000027/2026",
-   "fonte_chave": "pncp:46694121000181-2-000027/2026",
-   "origem": "robo",
-   "orgao": "Prefeitura de Santa Branca",
-   "cargo": "Cargos a definir (banca contratada)",
-   "area": "administrativa",
-   "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NA PRESTAÇÃO DE SERVIÇOS TÉCNICOS PROFISSIONAIS PARA O PLANEJAMENTO, ORGANIZAÇÃO, EXECUÇÃO E REALIZAÇÃO DE CONCURSO PÚBLICO.",
-   "abrangencia": "municipal",
-   "uf": "SP",
-   "cidade": "Santa Branca",
-   "latitude": -23.393,
-   "longitude": -45.888,
-   "situacao": "banca_contratada",
-   "vagas": null,
-   "banca": "Instituto Nacional de Desenvolvimento Educacional e Capacitacao - Indec",
-   "inscricoes_inicio": null,
-   "inscricoes_fim": null,
-   "prova_data": null,
-   "edital_url": null,
-   "fonte_url": "https://pncp.gov.br/app/contratos/46694121000181/2026/27",
-   "observacoes": "Contrato com a banca publicado no PNCP em 2026-06-09. Objeto: CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NA PRESTAÇÃO DE SERVIÇOS TÉCNICOS PROFISSIONAIS PARA O PLANEJAMENTO, ORGANIZAÇÃO, EXECUÇÃO E REALIZAÇÃO DE CONCURSO PÚBLICO.",
-   "publicado_em": "2026-06-09",
-   "verificado_em": "2026-11-16T03:39:02.722Z",
-   "visto_em": "2026-11-16T03:39:02.722Z"
   }
  ]
 }

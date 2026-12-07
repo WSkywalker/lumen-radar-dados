@@ -3454,13 +3454,13 @@
  },
  "https://diofe.portal.ap.gov.br/portal/visualizacoes/pdf/10191/#e:10191/#p:48": {
   "erro": "sem texto (PDF escaneado?)",
-  "em": "2026-12-05T18:32:05.229Z",
-  "tentativas": 2
+  "em": "2026-12-07T02:42:21.726Z",
+  "tentativas": 3
  },
  "https://diariooficial.abc.go.gov.br/portal/visualizacoes/pdf/7471/#e:7471/#p:37": {
   "erro": "sem texto (PDF escaneado?)",
-  "em": "2026-12-05T18:32:03.586Z",
-  "tentativas": 2
+  "em": "2026-12-07T02:42:20.197Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/executivo/secretaria-da-saude/abertura-concurso-n-45-2026-de-10-de-novembro-de-2026-202611101335223672269069": {
   "cargos": [
@@ -3626,84 +3626,124 @@
   "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/secretaria-da-saude/concurso-de-3-de-novembro-de-2026-20261103133512132742252439": {
-  "cargos": [],
-  "vagas": null,
+  "cargos": [
+   {
+    "nome": "Médico I",
+    "vagas": 8
+   }
+  ],
+  "vagas": 8,
   "prova": null,
-  "metodo": "regras",
-  "em": "2026-12-05T18:39:20.128Z",
-  "tentativas": 2
+  "metodo": "ia",
+  "em": "2026-12-07T02:42:51.333Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/executivo/secretaria-da-saude/concurso-de-3-de-novembro-de-2026-20261103133512132742252490": {
-  "cargos": [],
-  "vagas": null,
+  "cargos": [
+   {
+    "nome": "ENFERMEIRO – POLO 2",
+    "vagas": 19
+   }
+  ],
+  "vagas": 19,
   "prova": null,
-  "metodo": "regras",
-  "em": "2026-12-05T18:39:21.129Z",
-  "tentativas": 2
+  "metodo": "ia",
+  "em": "2026-12-07T02:46:00.094Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/executivo/secretaria-da-saude/concurso-de-3-de-novembro-de-2026-20261103133512132742252505": {
-  "cargos": [],
-  "vagas": null,
+  "cargos": [
+   {
+    "nome": "Enfermeiro",
+    "vagas": 12
+   }
+  ],
+  "vagas": 12,
   "prova": null,
-  "metodo": "regras",
-  "em": "2026-12-05T18:39:22.137Z",
-  "tentativas": 2
+  "metodo": "ia",
+  "em": "2026-12-07T02:46:08.201Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/executivo/secretaria-da-saude/concurso-de-3-de-novembro-de-2026-20261103133512132742252456": {
-  "cargos": [],
-  "vagas": null,
+  "cargos": [
+   {
+    "nome": "ENFERMEIRO – POLO 1",
+    "vagas": 32
+   }
+  ],
+  "vagas": 32,
   "prova": null,
-  "metodo": "regras",
-  "em": "2026-12-05T18:39:23.129Z",
-  "tentativas": 2
+  "metodo": "ia",
+  "em": "2026-12-07T02:47:44.258Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/executivo/secretaria-da-saude/concurso-de-3-de-novembro-de-2026-20261103133512132742252519": {
-  "cargos": [],
-  "vagas": null,
+  "cargos": [
+   {
+    "nome": "ENFERMEIRO",
+    "vagas": 21
+   }
+  ],
+  "vagas": 21,
   "prova": null,
-  "metodo": "regras",
-  "em": "2026-12-05T18:39:24.119Z",
-  "tentativas": 2
+  "metodo": "ia",
+  "em": "2026-12-07T02:47:46.444Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/executivo/secretaria-da-saude/concurso-de-3-de-novembro-de-2026-20261103133512132742252368": {
-  "cargos": [],
-  "vagas": null,
+  "cargos": [
+   {
+    "nome": "MÉDICO I – POLO 2",
+    "vagas": 12
+   }
+  ],
+  "vagas": 12,
   "prova": null,
-  "metodo": "regras",
-  "em": "2026-12-05T18:39:25.114Z",
-  "tentativas": 2
+  "metodo": "ia",
+  "em": "2026-12-07T02:47:48.299Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/executivo/secretaria-da-saude/abertura-concurso-n-41-2026-de-29-de-outubro-de-2026-202610291335223672245012": {
-  "cargos": [],
-  "vagas": null,
+  "cargos": [
+   {
+    "nome": "MÉDICO I",
+    "vagas": 1
+   }
+  ],
+  "vagas": 1,
   "prova": "2026-12-10",
-  "metodo": "regras",
-  "em": "2026-12-05T18:39:26.998Z",
-  "tentativas": 2
+  "metodo": "ia",
+  "em": "2026-12-07T02:47:50.669Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/executivo/secretaria-da-saude/abertura-concurso-n-43-2026-de-29-de-outubro-de-2026-202610291335223672245135": {
-  "cargos": [],
-  "vagas": null,
+  "cargos": [
+   {
+    "nome": "MÉDICO I – CIRURGIA DE CABEÇA E PESCOÇO",
+    "vagas": 1
+   }
+  ],
+  "vagas": 1,
   "prova": "2026-12-10",
-  "metodo": "regras",
-  "em": "2026-12-05T18:39:28.325Z",
-  "tentativas": 2
+  "metodo": "ia",
+  "em": "2026-12-07T02:47:52.745Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/executivo/secretaria-da-saude/abertura-concurso-n-42-2026-de-29-de-outubro-de-2026-202610291335223672245046": {
   "cargos": [],
   "vagas": null,
   "prova": "2026-12-10",
   "metodo": "regras",
-  "em": "2026-12-05T18:39:29.668Z",
-  "tentativas": 2
+  "em": "2026-12-07T02:47:53.967Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/executivo/universidade-estadual-paulista/abertura-concurso-20261028134441323672241215": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-12-05T18:39:31.088Z",
-  "tentativas": 2
+  "em": "2026-12-07T02:47:55.204Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/executivo/secretaria-de-meio-ambiente-infraestrutura-e-logistica/edital-n-03-2026-de-3-de-dezembro-de-2026-20261203133112362335175": {
   "cargos": [

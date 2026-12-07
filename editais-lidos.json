@@ -3941,27 +3941,252 @@
   "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/secretaria-da-saude/abertura-concurso-n-37-2026-de-20-de-outubro-de-2026-202610201335223672217912": {
-  "cargos": [],
-  "vagas": null,
+  "cargos": [
+   {
+    "nome": "AGENTE TÉCNICO DE ASSISTÊNCIA À SAÚDE (BIOLOGISTA)",
+    "vagas": 1
+   }
+  ],
+  "vagas": 1,
   "prova": null,
-  "metodo": "regras",
-  "em": "2026-12-06T18:27:22.239Z",
-  "tentativas": 2
+  "metodo": "ia",
+  "em": "2026-12-07T23:18:15.315Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/executivo/universidade-estadual-paulista/edital-n-270-2026-stgp-feb-abertura-de-inscricoes-2026102013444521662217419": {
-  "cargos": [],
+  "cargos": [
+   {
+    "nome": "Docente de Ensino Médio I - DEM-I",
+    "vagas": null
+   }
+  ],
   "vagas": null,
   "prova": null,
-  "metodo": "regras",
-  "em": "2026-12-06T18:27:23.326Z",
-  "tentativas": 2
+  "metodo": "ia",
+  "em": "2026-12-07T23:20:04.832Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/executivo/secretaria-de-meio-ambiente-infraestrutura-e-logistica/edital-cprti-cecp-n-01-2026-de-19-de-outubro-de-2026-20261019133112362214965": {
-  "cargos": [],
+  "cargos": [
+   {
+    "nome": "Agroecologia e manejo sustentável: I - Agroecologia",
+    "vagas": 5
+   },
+   {
+    "nome": "Agroecologia e manejo sustentável: II - Sistemas Agroflorestais",
+    "vagas": 1
+   },
+   {
+    "nome": "Algas e cianobactérias de águas continentais",
+    "vagas": 1
+   },
+   {
+    "nome": "Algas marinhas",
+    "vagas": 1
+   },
+   {
+    "nome": "Anatomia e identificação de madeira",
+    "vagas": 2
+   },
+   {
+    "nome": "Anatomia ecológica vegetal",
+    "vagas": 2
+   },
+   {
+    "nome": "Biodiversidade animal",
+    "vagas": 2
+   },
+   {
+    "nome": "Bioeconomia",
+    "vagas": 2
+   },
+   {
+    "nome": "Bioinformática aplicada à biodiversidade",
+    "vagas": 2
+   },
+   {
+    "nome": "Bioprospecção e fitoquímica",
+    "vagas": 2
+   },
+   {
+    "nome": "Biorremediação",
+    "vagas": 3
+   },
+   {
+    "nome": "Biotecnologia vegetal",
+    "vagas": 1
+   },
+   {
+    "nome": "Botânica funcional e mudanças climáticas",
+    "vagas": 2
+   },
+   {
+    "nome": "Climatologia",
+    "vagas": 2
+   },
+   {
+    "nome": "Conservação de sementes nativas brasileiras",
+    "vagas": 2
+   },
+   {
+    "nome": "Conservação e melhoramento genético florestal",
+    "vagas": 2
+   },
+   {
+    "nome": "Ecofisiologia de sementes nativas brasileiras",
+    "vagas": 1
+   },
+   {
+    "nome": "Ecologia aquática",
+    "vagas": 1
+   },
+   {
+    "nome": "Ecologia reprodutiva e produção de sementes de espécies brasileiras",
+    "vagas": 1
+   },
+   {
+    "nome": "Ecologia terrestre",
+    "vagas": 1
+   },
+   {
+    "nome": "Educação ambiental",
+    "vagas": 1
+   },
+   {
+    "nome": "Etnobotânica e sociobiodiversidade",
+    "vagas": 1
+   },
+   {
+    "nome": "Finanças verdes e bioprospecção",
+    "vagas": 2
+   },
+   {
+    "nome": "Fitossociologia e fitogeografia",
+    "vagas": 3
+   },
+   {
+    "nome": "Fungos em ecossistemas aquáticos",
+    "vagas": 1
+   },
+   {
+    "nome": "Fungos terrestres",
+    "vagas": 1
+   },
+   {
+    "nome": "Geologia geral",
+    "vagas": 2
+   },
+   {
+    "nome": "Geomorfologia",
+    "vagas": 1
+   },
+   {
+    "nome": "Geomorfologia e hidrologia de sistemas cársticos",
+    "vagas": 1
+   },
+   {
+    "nome": "Geoprocessamento e geotecnologias",
+    "vagas": 2
+   },
+   {
+    "nome": "Hidrogeologia",
+    "vagas": 3
+   },
+   {
+    "nome": "Hidrologia florestal",
+    "vagas": 1
+   },
+   {
+    "nome": "Paleontologia",
+    "vagas": 1
+   },
+   {
+    "nome": "Palinologia",
+    "vagas": 2
+   },
+   {
+    "nome": "Pedologia",
+    "vagas": 2
+   },
+   {
+    "nome": "Processos geodinâmicos e gestão de risco e desastres",
+    "vagas": 6
+   },
+   {
+    "nome": "Recursos minerais",
+    "vagas": 2
+   },
+   {
+    "nome": "Resiliência e adaptação de ecossistemas às mudanças climáticas e poluentes",
+    "vagas": 2
+   },
+   {
+    "nome": "Restauração de ecossistemas",
+    "vagas": 10
+   },
+   {
+    "nome": "Sustentabilidade energética baseada em biodiversidade",
+    "vagas": 2
+   }
+  ],
+  "vagas": 98,
+  "prova": null,
+  "metodo": "ia",
+  "em": "2026-12-07T23:23:15.988Z",
+  "tentativas": 3
+ },
+ "https://doe.sp.gov.br/executivo/universidade-estadual-paulista/edital-n-517-2026-de-4-de-dezembro-de-2026-202612041344416162338307": {
+  "cargos": [
+   {
+    "nome": "PROFESSOR SUBSTITUTO",
+    "vagas": 1
+   }
+  ],
+  "vagas": 1,
+  "prova": null,
+  "metodo": "ia",
+  "em": "2026-12-07T23:11:32.046Z",
+  "tentativas": 1
+ },
+ "https://doe.sp.gov.br/executivo/secretaria-de-ciencia-tecnologia-e-inovacao/concurso-n-1301-de-4-de-dezembro-de-2026-202612041314172742337497": {
+  "cargos": [
+   {
+    "nome": "Professor de Ensino Superior",
+    "vagas": null
+   }
+  ],
   "vagas": null,
   "prova": null,
-  "metodo": "regras",
-  "em": "2026-12-06T18:27:24.738Z",
-  "tentativas": 2
+  "metodo": "ia",
+  "em": "2026-12-07T23:13:17.244Z",
+  "tentativas": 1
+ },
+ "https://doe.sp.gov.br/executivo/universidade-estadual-paulista/edital-n-518-2026-de-4-de-dezembro-de-2026-202612041344416162336792": {
+  "cargos": [
+   {
+    "nome": "PROFESSOR TITULAR",
+    "vagas": 1
+   }
+  ],
+  "vagas": 1,
+  "prova": null,
+  "metodo": "ia",
+  "em": "2026-12-07T23:15:01.732Z",
+  "tentativas": 1
+ },
+ "https://diariooficial.abc.go.gov.br/portal/visualizacoes/pdf/7473/#e:7473/#p:60": {
+  "erro": "sem texto (PDF escaneado?)",
+  "em": "2026-12-07T23:15:03.407Z",
+  "tentativas": 1
+ },
+ "https://www.iomat.mt.gov.br/portal/visualizacoes/pdf/19470/#e:19470/#p:196": {
+  "erro": "sem texto (PDF escaneado?)",
+  "em": "2026-12-07T23:15:05.086Z",
+  "tentativas": 1
+ },
+ "https://diariooficial.abc.go.gov.br/portal/visualizacoes/pdf/7473/#e:7473/#p:3": {
+  "erro": "sem texto (PDF escaneado?)",
+  "em": "2026-12-07T23:23:17.645Z",
+  "tentativas": 1
  }
 }

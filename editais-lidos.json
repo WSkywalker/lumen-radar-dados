@@ -719,22 +719,6 @@
   "em": "2026-11-26T19:54:37.173Z",
   "tentativas": 3
  },
- "https://arquivos-site.institutoaocp.org.br/publicacoes/a225ec70-1b52-4471-95e7-9d3fb5d03592.pdf": {
-  "cargos": [],
-  "vagas": null,
-  "prova": null,
-  "metodo": "regras",
-  "em": "2026-11-26T19:54:41.307Z",
-  "tentativas": 3
- },
- "https://arquivos-site.institutoaocp.org.br/publicacoes/415023ed-d21f-410a-978c-49ae1708992f.pdf": {
-  "cargos": [],
-  "vagas": null,
-  "prova": null,
-  "metodo": "regras",
-  "em": "2026-11-26T19:54:42.665Z",
-  "tentativas": 3
- },
  "https://arquivos-site.institutoaocp.org.br/publicacoes/e7cdba77-5d90-4345-be36-adb3fdb86bad.html": {
   "cargos": [],
   "vagas": null,
@@ -4187,6 +4171,325 @@
  "https://diariooficial.abc.go.gov.br/portal/visualizacoes/pdf/7473/#e:7473/#p:3": {
   "erro": "sem texto (PDF escaneado?)",
   "em": "2026-12-07T23:23:17.645Z",
+  "tentativas": 1
+ },
+ "https://arquivos-site.institutoaocp.org.br/publicacoes/65bf5426-eef8-484e-83c2-13d4a1d49050.pdf": {
+  "cargos": [
+   {
+    "nome": "Assistente de Aluno",
+    "vagas": null
+   },
+   {
+    "nome": "Assistente em Administração",
+    "vagas": null
+   },
+   {
+    "nome": "Técnico de Laboratório/Área: Ciências",
+    "vagas": null
+   },
+   {
+    "nome": "Técnico de Tecnologia da Informação",
+    "vagas": null
+   },
+   {
+    "nome": "Técnico em Agropecuária",
+    "vagas": null
+   },
+   {
+    "nome": "Técnico em Contabilidade",
+    "vagas": null
+   },
+   {
+    "nome": "Técnico em Enfermagem",
+    "vagas": null
+   },
+   {
+    "nome": "Administrador",
+    "vagas": null
+   },
+   {
+    "nome": "Analista de Tecnologia da Informação",
+    "vagas": null
+   },
+   {
+    "nome": "Arquiteto e Urbanista",
+    "vagas": null
+   },
+   {
+    "nome": "Assistente Social",
+    "vagas": null
+   },
+   {
+    "nome": "Auditor",
+    "vagas": null
+   },
+   {
+    "nome": "Bibliotecário - Documentalista",
+    "vagas": null
+   },
+   {
+    "nome": "Contador",
+    "vagas": null
+   },
+   {
+    "nome": "Engenheiro Civil",
+    "vagas": null
+   },
+   {
+    "nome": "Engenheiro Eletricista",
+    "vagas": null
+   },
+   {
+    "nome": "Nutricionista",
+    "vagas": null
+   },
+   {
+    "nome": "Psicólogo",
+    "vagas": null
+   },
+   {
+    "nome": "Técnico em Assuntos Educacionais",
+    "vagas": null
+   },
+   {
+    "nome": "Tecnólogo Formação/Área: Gestão Pública",
+    "vagas": null
+   }
+  ],
+  "vagas": null,
+  "prova": "2026-12-20",
+  "metodo": "ia",
+  "em": "2026-12-08T21:40:34.692Z",
+  "tentativas": 1
+ },
+ "https://arquivos-site.institutoaocp.org.br/publicacoes/a0848f2b-42ae-4d9b-a257-badd44d2c5ee.pdf": {
+  "cargos": [
+   {
+    "nome": "Auxiliar de Regulação Médica",
+    "vagas": null
+   },
+   {
+    "nome": "Condutor de Veículo de Urgência/Emergência Terrestre",
+    "vagas": null
+   },
+   {
+    "nome": "Condutor de Veículo de Urgência Marítimo",
+    "vagas": null
+   },
+   {
+    "nome": "Rádio Operador de Central de Regulação em Saúde",
+    "vagas": null
+   },
+   {
+    "nome": "Técnico de Regulação em Saúde",
+    "vagas": null
+   },
+   {
+    "nome": "Técnico em Enfermagem",
+    "vagas": null
+   },
+   {
+    "nome": "Técnico em Farmácia",
+    "vagas": null
+   },
+   {
+    "nome": "Auxiliar em Apoio Diagnóstico - Técnico em Laboratório",
+    "vagas": null
+   },
+   {
+    "nome": "Auxiliar em Apoio Diagnóstico - Técnico em Patologia Clínica",
+    "vagas": null
+   },
+   {
+    "nome": "Auxiliar em Apoio Diagnóstico - Técnico em Radiologia",
+    "vagas": null
+   },
+   {
+    "nome": "Técnico em Massoterapia",
+    "vagas": null
+   },
+   {
+    "nome": "Técnico em Nutrição e Dietética",
+    "vagas": null
+   },
+   {
+    "nome": "Técnico em Órtese e Prótese Ortopédica",
+    "vagas": null
+   },
+   {
+    "nome": "Técnico em Prótese Dentária",
+    "vagas": null
+   },
+   {
+    "nome": "Técnico em Saúde Bucal",
+    "vagas": null
+   },
+   {
+    "nome": "Analista em Análises Clínicas",
+    "vagas": null
+   },
+   {
+    "nome": "Analista em Imaginologia",
+    "vagas": null
+   },
+   {
+    "nome": "Analista em Apoio Diagnóstico - Analista Químico e Ambiental",
+    "vagas": null
+   },
+   {
+    "nome": "Analista em Apoio Diagnóstico - Biólogo",
+    "vagas": null
+   },
+   {
+    "nome": "Analista em Apoio Diagnóstico - Biomédico",
+    "vagas": null
+   },
+   {
+    "nome": "Analista em Apoio Diagnóstico - Farmacêutico - Bioquímico",
+    "vagas": null
+   },
+   {
+    "nome": "Analista em Apoio Diagnóstico - Tecnólogo em Radiologia",
+    "vagas": null
+   },
+   {
+    "nome": "Assistente Social",
+    "vagas": null
+   },
+   {
+    "nome": "Cirurgião - Dentista - Endodontia",
+    "vagas": null
+   },
+   {
+    "nome": "Cirurgião - Dentista - Periodontia",
+    "vagas": null
+   },
+   {
+    "nome": "Cirurgião - Dentista - Odontopediatria",
+    "vagas": null
+   },
+   {
+    "nome": "Cirurgião - Dentista - Ortodontia",
+    "vagas": null
+   },
+   {
+    "nome": "Cirurgião - Dentista – Radiologia Odontológica e Imaginologia",
+    "vagas": null
+   },
+   {
+    "nome": "Cirurgião - Dentista – Ortopedia Funcional dos Maxilares",
+    "vagas": null
+   },
+   {
+    "nome": "Cirurgião - Dentista - Cirurgia e Traumatologia Buco - Maxilo - Facial",
+    "vagas": null
+   },
+   {
+    "nome": "Cirurgião - Dentista - Estomatologia",
+    "vagas": null
+   },
+   {
+    "nome": "Cirurgião - Dentista - Odontologia para Pacientes com Necessidades Especiais",
+    "vagas": null
+   },
+   {
+    "nome": "Educador Físico",
+    "vagas": null
+   },
+   {
+    "nome": "Enfermeiro",
+    "vagas": null
+   },
+   {
+    "nome": "Farmacêutico",
+    "vagas": null
+   },
+   {
+    "nome": "Fisioterapeuta",
+    "vagas": null
+   },
+   {
+    "nome": "Fonoaudiólogo",
+    "vagas": null
+   },
+   {
+    "nome": "Médico I – Clínica Médica/Clínico Geral",
+    "vagas": null
+   },
+   {
+    "nome": "Médico II – Ginecologia e Obstetrícia",
+    "vagas": null
+   },
+   {
+    "nome": "Médico II – Pediatria",
+    "vagas": null
+   }
+  ],
+  "vagas": null,
+  "prova": "2026-12-20",
+  "metodo": "ia",
+  "em": "2026-12-08T21:42:04.157Z",
+  "tentativas": 1
+ },
+ "https://doe.sp.gov.br/executivo/secretaria-de-ciencia-tecnologia-e-inovacao/concurso-n-1301-de-7-de-dezembro-de-2026-202612071314172742340774": {
+  "cargos": [
+   {
+    "nome": "Professor de Ensino Superior",
+    "vagas": null
+   },
+   {
+    "nome": "Professor de Ensino Médio e Técnico",
+    "vagas": null
+   }
+  ],
+  "vagas": null,
+  "prova": "2026-12-16",
+  "metodo": "ia",
+  "em": "2026-12-08T21:43:35.561Z",
+  "tentativas": 1
+ },
+ "https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/abertura-concurso-fflch-flc-n-009-2026-2026120713422213672340021": {
+  "cargos": [
+   {
+    "nome": "Professor Titular - Filologia e Língua Portuguesa",
+    "vagas": 1
+   }
+  ],
+  "vagas": 1,
+  "prova": null,
+  "metodo": "ia",
+  "em": "2026-12-08T21:45:56.093Z",
+  "tentativas": 1
+ },
+ "https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/abertura-concurso-fflch-flc-n-011-2026-2026120713422213672340076": {
+  "cargos": [
+   {
+    "nome": "Professor Titular",
+    "vagas": 1
+   }
+  ],
+  "vagas": 1,
+  "prova": null,
+  "metodo": "ia",
+  "em": "2026-12-08T21:46:13.559Z",
+  "tentativas": 1
+ },
+ "https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/abertura-concurso-fflch-flc-n-010-2026-2026120713422213672340061": {
+  "cargos": [
+   {
+    "nome": "Professor Titular - Língua e Literatura Grega",
+    "vagas": 2
+   }
+  ],
+  "vagas": 2,
+  "prova": null,
+  "metodo": "ia",
+  "em": "2026-12-08T21:46:55.276Z",
+  "tentativas": 1
+ },
+ "https://diofe.portal.ap.gov.br/portal/visualizacoes/pdf/10193/#e:10193/#p:17": {
+  "erro": "sem texto (PDF escaneado?)",
+  "em": "2026-12-08T21:46:56.812Z",
   "tentativas": 1
  }
 }

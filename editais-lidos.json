@@ -2668,14 +2668,6 @@
   "em": "2026-11-30T23:00:48.848Z",
   "tentativas": 1
  },
- "https://arquivos-site.institutoaocp.org.br/publicacoes/4a8dae01-d4cb-448c-a8f8-60e634aac30f.pdf": {
-  "cargos": [],
-  "vagas": null,
-  "prova": null,
-  "metodo": "regras",
-  "em": "2026-12-03T12:17:09.977Z",
-  "tentativas": 3
- },
  "https://www.in.gov.br/web/dou/-/edital-n-6-de-19-de-novembro-de-2026-745772027": {
   "cargos": [
    {
@@ -4160,18 +4152,18 @@
  },
  "https://diariooficial.abc.go.gov.br/portal/visualizacoes/pdf/7473/#e:7473/#p:60": {
   "erro": "sem texto (PDF escaneado?)",
-  "em": "2026-12-07T23:15:03.407Z",
-  "tentativas": 1
+  "em": "2026-12-10T00:24:05.877Z",
+  "tentativas": 2
  },
  "https://www.iomat.mt.gov.br/portal/visualizacoes/pdf/19470/#e:19470/#p:196": {
   "erro": "sem texto (PDF escaneado?)",
-  "em": "2026-12-07T23:15:05.086Z",
-  "tentativas": 1
+  "em": "2026-12-10T00:24:07.539Z",
+  "tentativas": 2
  },
  "https://diariooficial.abc.go.gov.br/portal/visualizacoes/pdf/7473/#e:7473/#p:3": {
   "erro": "sem texto (PDF escaneado?)",
-  "em": "2026-12-07T23:23:17.645Z",
-  "tentativas": 1
+  "em": "2026-12-10T00:28:52.693Z",
+  "tentativas": 2
  },
  "https://arquivos-site.institutoaocp.org.br/publicacoes/65bf5426-eef8-484e-83c2-13d4a1d49050.pdf": {
   "cargos": [
@@ -4489,7 +4481,195 @@
  },
  "https://diofe.portal.ap.gov.br/portal/visualizacoes/pdf/10193/#e:10193/#p:17": {
   "erro": "sem texto (PDF escaneado?)",
-  "em": "2026-12-08T21:46:56.812Z",
+  "em": "2026-12-10T00:24:09.105Z",
+  "tentativas": 2
+ },
+ "https://arquivos-site.institutoaocp.org.br/publicacoes/1745371b-b4e3-4399-8b39-3ab669b70fa6.pdf": {
+  "cargos": [
+   {
+    "nome": "Agente de Saneamento - Auxiliar Técnico",
+    "vagas": null
+   },
+   {
+    "nome": "Agente de Saneamento - Oficial de Serviços e Obras",
+    "vagas": null
+   },
+   {
+    "nome": "Analista de Saneamento - Contador",
+    "vagas": null
+   },
+   {
+    "nome": "Agente de Saneamento - Operador de Estação",
+    "vagas": null
+   },
+   {
+    "nome": "Analista de Saneamento - Engenheiro (Elétrica)",
+    "vagas": null
+   },
+   {
+    "nome": "Agente de Saneamento - Assistente Administrativo",
+    "vagas": null
+   },
+   {
+    "nome": "Analista de Saneamento - Biólogo",
+    "vagas": null
+   },
+   {
+    "nome": "Analista de Saneamento - Advogado",
+    "vagas": null
+   },
+   {
+    "nome": "Técnico em Saneamento - Técnico em Manutenção",
+    "vagas": null
+   },
+   {
+    "nome": "Técnico em Saneamento - Técnico em Edificações",
+    "vagas": null
+   }
+  ],
+  "vagas": null,
+  "prova": null,
+  "metodo": "ia",
+  "em": "2026-12-10T00:25:07.071Z",
+  "tentativas": 1
+ },
+ "https://doe.sp.gov.br/executivo/defensoria-publica-do-estado/x-concurso-publico-de-provas-e-titulos-para-ingresso-na-carreira-de-defensora-ou-defensor-publico-do-estado-de-sao-paulo-202612091341662348697": {
+  "cargos": [
+   {
+    "nome": "Defensora ou Defensor Público",
+    "vagas": null
+   }
+  ],
+  "vagas": null,
+  "prova": "2027-01-10",
+  "metodo": "ia",
+  "em": "2026-12-10T00:26:02.122Z",
+  "tentativas": 1
+ },
+ "https://doe.sp.gov.br/executivo/secretaria-de-ciencia-tecnologia-e-inovacao/concurso-n-0301-de-8-de-dezembro-de-2026-202612081314172742343173": {
+  "cargos": [
+   {
+    "nome": "Professor de Ensino Médio e Técnico - Sociologia",
+    "vagas": null
+   },
+   {
+    "nome": "Professor de Ensino Médio e Técnico - Educação Física",
+    "vagas": null
+   },
+   {
+    "nome": "Professor de Ensino Superior - Disciplina Pesquisa e Inteligencia de Mercado (Ge",
+    "vagas": null
+   },
+   {
+    "nome": "Professor de Ensino Médio e Técnico - Língua Espanhola",
+    "vagas": null
+   },
+   {
+    "nome": "Professor de Ensino Médio e Técnico - Matemática",
+    "vagas": null
+   },
+   {
+    "nome": "Professor de Ensino Médio e Técnico - Contabilidade Tributária",
+    "vagas": null
+   },
+   {
+    "nome": "Professor de Ensino Médio e Técnico - Programação Web III",
+    "vagas": null
+   },
+   {
+    "nome": "Professor de Ensino Médio e Técnico - Química",
+    "vagas": null
+   },
+   {
+    "nome": "Professor de Ensino Médio e Técnico - Vigilância em Saúde",
+    "vagas": null
+   },
+   {
+    "nome": "Professor de Ensino Médio e Técnico - Química dos Polímeros",
+    "vagas": null
+   },
+   {
+    "nome": "Professor de Ensino Médio e Técnico - Projetos de Tecnologia de Informação e Com",
+    "vagas": null
+   }
+  ],
+  "vagas": null,
+  "prova": "2026-12-17",
+  "metodo": "ia",
+  "em": "2026-12-10T00:26:33.584Z",
+  "tentativas": 1
+ },
+ "https://doe.sp.gov.br/executivo/secretaria-de-ciencia-tecnologia-e-inovacao/concurso-n-0801-de-8-de-dezembro-de-2026-202612081314172742341704": {
+  "cargos": [
+   {
+    "nome": "Projetos de Tecnologia da Informação e Comunicação",
+    "vagas": null
+   },
+   {
+    "nome": "Automação Industrial I",
+    "vagas": null
+   },
+   {
+    "nome": "Língua Inglesa",
+    "vagas": null
+   },
+   {
+    "nome": "Robótica e Manufatura Flexível",
+    "vagas": null
+   },
+   {
+    "nome": "Sonoridades da Cena",
+    "vagas": null
+   },
+   {
+    "nome": "Matemática",
+    "vagas": null
+   },
+   {
+    "nome": "Geografia",
+    "vagas": null
+   },
+   {
+    "nome": "Física",
+    "vagas": null
+   },
+   {
+    "nome": "Formas Expressivas Bidimensionais",
+    "vagas": null
+   },
+   {
+    "nome": "Estágio Supervisionado em Assistência de Enfermagem à Saúde do Indivíduo",
+    "vagas": null
+   },
+   {
+    "nome": "Técnica Dietética I",
+    "vagas": null
+   },
+   {
+    "nome": "Tecnologia de Alimentos e Rotulagem Nutricional",
+    "vagas": null
+   },
+   {
+    "nome": "Projeto Integrador",
+    "vagas": null
+   },
+   {
+    "nome": "Legislação de Comércio Exterior",
+    "vagas": null
+   },
+   {
+    "nome": "Computação em Nuvem e Mídias Sociais",
+    "vagas": null
+   },
+   {
+    "nome": "Química",
+    "vagas": null
+   }
+  ],
+  "vagas": null,
+  "prova": "2026-12-16",
+  "metodo": "ia",
+  "em": "2026-12-10T00:28:51.029Z",
   "tentativas": 1
  }
 }

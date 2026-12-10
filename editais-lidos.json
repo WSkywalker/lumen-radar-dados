@@ -67,9 +67,9 @@
   ],
   "vagas": null,
   "prova": null,
-  "metodo": "ia",
-  "em": "2026-11-23T19:01:22.519Z",
-  "tentativas": 1
+  "metodo": "regras",
+  "em": "2026-12-10T19:00:33.672Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/universidade-estadual-paulista/despacho-n-67-2026-sta-ibb-de-18-de-novembro-de-2026-20261119134446562297928": {
   "cargos": [
@@ -137,9 +137,9 @@
   ],
   "vagas": null,
   "prova": null,
-  "metodo": "ia",
-  "em": "2026-11-23T19:03:00.634Z",
-  "tentativas": 1
+  "metodo": "regras",
+  "em": "2026-12-10T19:00:36.080Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/edital-n-05-2026-de-18-de-novembro-de-2026-20261118134222362293576": {
   "cargos": [
@@ -163,9 +163,9 @@
   ],
   "vagas": null,
   "prova": null,
-  "metodo": "ia",
-  "em": "2026-11-23T19:03:38.133Z",
-  "tentativas": 1
+  "metodo": "regras",
+  "em": "2026-12-10T19:00:38.111Z",
+  "tentativas": 2
  },
  "https://arquivos-site.institutoaocp.org.br/publicacoes/1f13e593-b986-45f1-a2fc-4c73eb7b756d.pdf": {
   "cargos": [
@@ -201,9 +201,9 @@
   ],
   "vagas": null,
   "prova": null,
-  "metodo": "ia",
-  "em": "2026-11-24T03:41:56.850Z",
-  "tentativas": 1
+  "metodo": "regras",
+  "em": "2026-12-10T19:00:30.637Z",
+  "tentativas": 2
  },
  "https://www.in.gov.br/web/dou/-/edital-745782980": {
   "cargos": [
@@ -226,9 +226,9 @@
   ],
   "vagas": null,
   "prova": null,
-  "metodo": "ia",
-  "em": "2026-11-24T03:41:59.346Z",
-  "tentativas": 1
+  "metodo": "regras",
+  "em": "2026-12-10T19:00:32.291Z",
+  "tentativas": 2
  },
  "https://www.in.gov.br/web/dou/-/edital-n-67-de-19-de-novembro-de-2026-745760784": {
   "cargos": [
@@ -321,9 +321,9 @@
   ],
   "vagas": null,
   "prova": null,
-  "metodo": "ia",
-  "em": "2026-11-24T03:42:06.101Z",
-  "tentativas": 1
+  "metodo": "regras",
+  "em": "2026-12-10T19:00:34.759Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/secretaria-de-ciencia-tecnologia-e-inovacao/concurso-n-0801-de-19-de-novembro-de-2026-202611191314172742298813": {
   "cargos": [
@@ -445,9 +445,9 @@
   ],
   "vagas": null,
   "prova": null,
-  "metodo": "ia",
-  "em": "2026-11-25T04:38:26.131Z",
-  "tentativas": 2
+  "metodo": "regras",
+  "em": "2026-12-10T19:00:39.064Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/edital-n-06-2026-de-18-de-novembro-de-2026-20261118134222362293689": {
   "cargos": [
@@ -773,9 +773,9 @@
   ],
   "vagas": null,
   "prova": null,
-  "metodo": "ia",
-  "em": "2026-11-24T20:25:09.114Z",
-  "tentativas": 1
+  "metodo": "regras",
+  "em": "2026-12-10T19:00:40.356Z",
+  "tentativas": 2
  },
  "https://arquivos-site.institutoaocp.org.br/publicacoes/faabd2c4-cc73-4eee-9b55-55822fa04cc9.pdf": {
   "cargos": [
@@ -803,9 +803,9 @@
   ],
   "vagas": null,
   "prova": null,
-  "metodo": "ia",
-  "em": "2026-11-26T04:22:53.505Z",
-  "tentativas": 2
+  "metodo": "regras",
+  "em": "2026-12-10T19:00:41.384Z",
+  "tentativas": 3
  },
  "https://arquivos-site.institutoaocp.org.br/publicacoes/5cebfed6-decf-4988-ad2e-df0c2b91bda1.pdf": {
   "cargos": [],
@@ -997,9 +997,9 @@
   ],
   "vagas": null,
   "prova": null,
-  "metodo": "ia",
-  "em": "2026-11-25T04:33:02.201Z",
-  "tentativas": 1
+  "metodo": "regras",
+  "em": "2026-12-10T19:00:27.937Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/secretaria-de-ciencia-tecnologia-e-inovacao/concurso-n-1301-de-23-de-novembro-de-2026-202611231314172742302301": {
   "cargos": [
@@ -1250,9 +1250,9 @@
   ],
   "vagas": null,
   "prova": null,
-  "metodo": "ia",
-  "em": "2026-11-25T19:48:39.062Z",
-  "tentativas": 1
+  "metodo": "regras",
+  "em": "2026-12-10T19:00:42.395Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/secretaria-de-ciencia-tecnologia-e-inovacao/concurso-n-0801-de-10-de-novembro-de-2026-202611101314172742271674": {
   "cargos": [
@@ -1385,9 +1385,9 @@
   ],
   "vagas": null,
   "prova": null,
-  "metodo": "ia",
-  "em": "2026-11-27T04:06:12.185Z",
-  "tentativas": 2
+  "metodo": "regras",
+  "em": "2026-12-10T19:00:43.345Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/executivo/secretaria-de-ciencia-tecnologia-e-inovacao/concurso-n-0901-de-9-de-novembro-de-2026-202611091314172742267011": {
   "cargos": [
@@ -1418,9 +1418,9 @@
   ],
   "vagas": null,
   "prova": null,
-  "metodo": "ia",
-  "em": "2026-11-27T04:06:14.335Z",
-  "tentativas": 2
+  "metodo": "regras",
+  "em": "2026-12-10T19:00:44.762Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/executivo/secretaria-de-ciencia-tecnologia-e-inovacao/concurso-n-0802-de-9-de-novembro-de-2026-202611091314172742267693": {
   "cargos": [
@@ -1727,9 +1727,9 @@
   ],
   "vagas": null,
   "prova": null,
-  "metodo": "ia",
-  "em": "2026-11-26T19:39:38.616Z",
-  "tentativas": 1
+  "metodo": "regras",
+  "em": "2026-12-10T19:00:26.809Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/secretaria-de-ciencia-tecnologia-e-inovacao/concurso-n-1301-de-25-de-novembro-de-2026-202611251314172742309059": {
   "cargos": [
@@ -1967,9 +1967,9 @@
   ],
   "vagas": null,
   "prova": null,
-  "metodo": "ia",
-  "em": "2026-11-28T03:37:01.566Z",
-  "tentativas": 1
+  "metodo": "regras",
+  "em": "2026-12-10T19:00:24.716Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/secretaria-da-saude/concurso-de-26-de-novembro-de-2026-20261126133512132742313205": {
   "cargos": [
@@ -1992,9 +1992,9 @@
   ],
   "vagas": null,
   "prova": null,
-  "metodo": "ia",
-  "em": "2026-11-28T03:38:32.775Z",
-  "tentativas": 1
+  "metodo": "regras",
+  "em": "2026-12-10T19:00:25.719Z",
+  "tentativas": 2
  },
  "https://diariooficial.abc.go.gov.br/portal/visualizacoes/pdf/7461/#e:7461/#p:85": {
   "erro": "sem texto (PDF escaneado?)",
@@ -2260,9 +2260,9 @@
   ],
   "vagas": null,
   "prova": null,
-  "metodo": "ia",
-  "em": "2026-11-30T03:10:15.805Z",
-  "tentativas": 2
+  "metodo": "regras",
+  "em": "2026-12-10T19:00:46.072Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/executivo/secretaria-da-administracao-penitenciaria/edital-n-ccp-n-031-2026-de-23-de-outubro-de-2026-202610231312103462231447": {
   "cargos": [
@@ -2273,9 +2273,9 @@
   ],
   "vagas": null,
   "prova": null,
-  "metodo": "ia",
-  "em": "2026-11-30T03:10:18.301Z",
-  "tentativas": 2
+  "metodo": "regras",
+  "em": "2026-12-10T19:00:47.050Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/executivo/secretaria-de-ciencia-tecnologia-e-inovacao/concurso-n-0801-de-23-de-outubro-de-2026-202610231314172742231215": {
   "cargos": [
@@ -2342,9 +2342,9 @@
   ],
   "vagas": null,
   "prova": null,
-  "metodo": "ia",
-  "em": "2026-11-30T03:10:21.557Z",
-  "tentativas": 2
+  "metodo": "regras",
+  "em": "2026-12-10T19:00:48.326Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/executivo/ministerio-publico/edital-n-107-2026-de-22-de-outubro-de-2026-202610231340662231473": {
   "cargos": [
@@ -2355,9 +2355,9 @@
   ],
   "vagas": null,
   "prova": null,
-  "metodo": "ia",
-  "em": "2026-11-30T03:10:23.832Z",
-  "tentativas": 2
+  "metodo": "regras",
+  "em": "2026-12-10T19:00:50.163Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/executivo/secretaria-de-ciencia-tecnologia-e-inovacao/concurso-n-1301-de-23-de-outubro-de-2026-202610231314172742230476": {
   "cargos": [
@@ -2412,9 +2412,9 @@
   ],
   "vagas": null,
   "prova": null,
-  "metodo": "ia",
-  "em": "2026-11-30T03:10:26.895Z",
-  "tentativas": 2
+  "metodo": "regras",
+  "em": "2026-12-10T19:00:51.267Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/executivo/universidade-estadual-paulista/edital-n-477-2026-de-23-de-outubro-de-2026-202610231344416162231163": {
   "cargos": [
@@ -2438,9 +2438,9 @@
   ],
   "vagas": null,
   "prova": null,
-  "metodo": "ia",
-  "em": "2026-11-29T02:26:08.840Z",
-  "tentativas": 1
+  "metodo": "regras",
+  "em": "2026-12-10T19:00:52.563Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/municipios/monteiro-lobato/edital-de-abertura-concurso-publico-n-01-2026-20261023313601222229976": {
   "cargos": [],
@@ -3411,9 +3411,9 @@
   ],
   "vagas": null,
   "prova": null,
-  "metodo": "ia",
-  "em": "2026-12-04T11:22:42.543Z",
-  "tentativas": 1
+  "metodo": "regras",
+  "em": "2026-12-10T19:00:23.680Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/edital-n-054-de-3-de-dezembro-de-2026-20261203134221262332026": {
   "cargos": [
@@ -4133,9 +4133,9 @@
   ],
   "vagas": null,
   "prova": null,
-  "metodo": "ia",
-  "em": "2026-12-07T23:13:17.244Z",
-  "tentativas": 1
+  "metodo": "regras",
+  "em": "2026-12-10T19:00:22.204Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/universidade-estadual-paulista/edital-n-518-2026-de-4-de-dezembro-de-2026-202612041344416162336792": {
   "cargos": [
@@ -4792,6 +4792,134 @@
   "prova": "2026-12-13",
   "metodo": "regras",
   "em": "2026-12-10T18:26:17.297Z",
+  "tentativas": 1
+ },
+ "https://cdn.cebraspe.org.br/concursos/AGSUS_26_SESMT/arquivos/2D513CDE14D1DC5D653F57D295691C4AD6B3500326262516328286F8BBA35012.pdf": {
+  "cargos": [
+   {
+    "nome": "Analista de Gestão: Enfermeiro do Trabalho",
+    "vagas": null
+   },
+   {
+    "nome": "Analista de Gestão: Engenharia do Trabalho",
+    "vagas": null
+   },
+   {
+    "nome": "Analista de Gestão: Médico do Trabalho",
+    "vagas": null
+   },
+   {
+    "nome": "Técnico de Enfermagem do Trabalho",
+    "vagas": null
+   },
+   {
+    "nome": "Técnico de Segurança do Trabalho",
+    "vagas": null
+   }
+  ],
+  "vagas": null,
+  "prova": null,
+  "metodo": "ia",
+  "em": "2026-12-10T18:58:18.795Z",
+  "tentativas": 1
+ },
+ "https://cdn.cebraspe.org.br/concursos/MRE_23/arquivos/MRE_23_REL_SUB_6.4.1.1_ABT.PDF": {
+  "cargos": [
+   {
+    "nome": "Oficial de Chanceleria",
+    "vagas": null
+   }
+  ],
+  "vagas": null,
+  "prova": null,
+  "metodo": "ia",
+  "em": "2026-12-10T19:00:07.819Z",
+  "tentativas": 1
+ },
+ "https://cdn.cebraspe.org.br/concursos/PC_ES_22_DELEGADO/arquivos/ED_1_PCES_DELEGADO_22_ABERTURA.PDF": {
+  "cargos": [
+   {
+    "nome": "Delegado de Polícia",
+    "vagas": 40
+   }
+  ],
+  "vagas": 40,
+  "prova": "2022-11-06",
+  "metodo": "ia",
+  "em": "2026-12-10T19:00:10.825Z",
+  "tentativas": 1
+ },
+ "https://cdn.cebraspe.org.br/concursos/UDESC_26/arquivos/54FC7C7FC6A3253781B43D0B706F458CD35EC1C5C26B8ED1F950C4B2CA9C15E6.pdf": {
+  "cargos": [
+   {
+    "nome": "Administrador",
+    "vagas": 5
+   },
+   {
+    "nome": "Analista de Suporte",
+    "vagas": 3
+   },
+   {
+    "nome": "Engenheiro Civil",
+    "vagas": 4
+   },
+   {
+    "nome": "Engenheiro Eletricista",
+    "vagas": 1
+   },
+   {
+    "nome": "Engenheiro Mecânico",
+    "vagas": 1
+   },
+   {
+    "nome": "Jornalista",
+    "vagas": null
+   },
+   {
+    "nome": "Médico Veterinário",
+    "vagas": 1
+   },
+   {
+    "nome": "Pedagogo",
+    "vagas": 1
+   },
+   {
+    "nome": "Químico",
+    "vagas": 1
+   },
+   {
+    "nome": "Técnico em Educação",
+    "vagas": 3
+   },
+   {
+    "nome": "Assistente Administrativo",
+    "vagas": 16
+   },
+   {
+    "nome": "Técnico de Segurança do Trabalho",
+    "vagas": 1
+   }
+  ],
+  "vagas": 37,
+  "prova": "2026-03-29",
+  "metodo": "ia",
+  "em": "2026-12-10T19:00:20.306Z",
+  "tentativas": 1
+ },
+ "https://cdn.cebraspe.org.br/concursos/DPE_RN_26_DEFENSOR/arquivos/38FE6508788FC50DFC8352AB35FB0F0D8F64F6B5114E7A3CB3F00AEFA4C6A92F.pdf": {
+  "cargos": [],
+  "vagas": null,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-12-10T19:00:53.955Z",
+  "tentativas": 1
+ },
+ "https://cdn.cebraspe.org.br/concursos/TJ_CE_25_NOTARIOS/arquivos/Ed_1_2025_TJ_CE_Notários_Abertura_Atualizado_ret_5.pdf": {
+  "cargos": [],
+  "vagas": null,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-12-10T19:00:55.170Z",
   "tentativas": 1
  }
 }

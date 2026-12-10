@@ -46,11 +46,13 @@ jobs:
         env:
           SP_DIAS: ${{ github.event.inputs.dias || '3' }}
         run: node coletor/sp.mjs
-      - name: Diários estaduais (AP, AM, ES, GO, MT)
+      - name: Diários estaduais (AP, AM, ES, GO, MT, SE, AL)
         continue-on-error: true
         env:
           DIARIOS_DIAS: ${{ github.event.inputs.dias || '3' }}
-        run: node coletor/diarios-estaduais.mjs
+        run: |
+          npm install --no-save --no-audit --no-fund pdfjs-dist@4 >/dev/null
+          node coletor/diarios-estaduais.mjs
       - name: Diários municipais de Sergipe (Município Online)
         continue-on-error: true
         env:
@@ -79,7 +81,7 @@ jobs:
           for i in 1 2 3; do
             git fetch -q origin main
             git reset -q --hard origin/main
-            node ferramentas/mesclar.mjs /tmp/nosso.json concursos.json "dou:,pncp:,aocp:,cebraspe:,sp:,es:,ap:,am:,go:,mt:,mo:"
+            node ferramentas/mesclar.mjs /tmp/nosso.json concursos.json "dou:,pncp:,aocp:,cebraspe:,sp:,es:,ap:,am:,go:,mt:,al:,se:,mo:"
             node coletor/consolidar.mjs || true
             cp /tmp/status-querido.json status-querido.json 2>/dev/null || true
             cp /tmp/editais-lidos.json editais-lidos.json 2>/dev/null || true

@@ -4671,5 +4671,278 @@
   "metodo": "ia",
   "em": "2026-12-10T00:28:51.029Z",
   "tentativas": 1
+ },
+ "https://cdn.cebraspe.org.br/concursos/AGSUS_26_SESMT/arquivos/2D513CDE14D1DC5D653F57D295691C4AD6B3500326262516328286F8BBA35012.pdf": {
+  "cargos": [
+   {
+    "nome": "Analista de Gestão: Enfermeiro do Trabalho",
+    "vagas": null
+   },
+   {
+    "nome": "Analista de Gestão: Engenharia do Trabalho",
+    "vagas": null
+   },
+   {
+    "nome": "Analista de Gestão: Médico do Trabalho",
+    "vagas": null
+   },
+   {
+    "nome": "Técnico de Enfermagem do Trabalho",
+    "vagas": null
+   },
+   {
+    "nome": "Técnico de Segurança do Trabalho",
+    "vagas": null
+   }
+  ],
+  "vagas": null,
+  "prova": null,
+  "metodo": "ia",
+  "em": "2026-12-10T18:20:42.315Z",
+  "tentativas": 1
+ },
+ "https://cdn.cebraspe.org.br/concursos/ANTAQ_25_CF/arquivos/ANTAQ_INFORMAES_GERAIS_SOBRE_O_CURSO_DE_FORMAO.PDF": {
+  "cargos": [
+   {
+    "nome": "Especialista em Regulação de Serviços de Transportes Aquaviários",
+    "vagas": 30
+   }
+  ],
+  "vagas": 30,
+  "prova": "2025-04-17",
+  "metodo": "ia",
+  "em": "2026-12-10T18:21:16.018Z",
+  "tentativas": 1
+ },
+ "https://cdn.cebraspe.org.br/concursos/CD_26_PL/arquivos/EA9E436B64767041FBBD398FF021C99C2C586A438CAC4805BBE85A1501844230.pdf": {
+  "cargos": [
+   {
+    "nome": "Técnico Legislativo - Policial Legislativo Federal",
+    "vagas": 40
+   }
+  ],
+  "vagas": 40,
+  "prova": null,
+  "metodo": "ia",
+  "em": "2026-12-10T18:22:52.021Z",
+  "tentativas": 1
+ },
+ "https://cdn.cebraspe.org.br/concursos/MRE_23/arquivos/MRE_23_REL_SUB_6.4.1.1_ABT.PDF": {
+  "cargos": [
+   {
+    "nome": "Oficial de Chancelaria",
+    "vagas": null
+   }
+  ],
+  "vagas": null,
+  "prova": null,
+  "metodo": "ia",
+  "em": "2026-12-10T18:25:51.743Z",
+  "tentativas": 1
+ },
+ "https://cdn.cebraspe.org.br/concursos/PC_ES_22_DELEGADO/arquivos/ED_1_PCES_DELEGADO_22_ABERTURA.PDF": {
+  "cargos": [],
+  "vagas": null,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-12-10T18:25:53.347Z",
+  "tentativas": 1
+ },
+ "https://cdn.cebraspe.org.br/concursos/UDESC_26/arquivos/54FC7C7FC6A3253781B43D0B706F458CD35EC1C5C26B8ED1F950C4B2CA9C15E6.pdf": {
+  "cargos": [],
+  "vagas": null,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-12-10T18:25:54.625Z",
+  "tentativas": 1
+ },
+ "https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/abertura-concurso-n-37-2026-de-9-de-dezembro-de-2026-202612091342223672343958": {
+  "cargos": [],
+  "vagas": null,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-12-10T18:25:56.015Z",
+  "tentativas": 1
+ },
+ "https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/abertura-concurso-n-38-2026-de-9-de-dezembro-de-2026-202612091342223672343972": {
+  "cargos": [],
+  "vagas": null,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-12-10T18:25:57.090Z",
+  "tentativas": 1
+ },
+ "https://doe.sp.gov.br/executivo/universidade-estadual-paulista/edital-de-abertura-de-inscricoes-concurso-publico-n-218-2026-202612091344418162345797": {
+  "cargos": [],
+  "vagas": null,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-12-10T18:25:58.323Z",
+  "tentativas": 1
+ },
+ "https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/abertura-concurso-n-39-2026-202612091342223672343987": {
+  "cargos": [],
+  "vagas": null,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-12-10T18:25:59.398Z",
+  "tentativas": 1
+ },
+ "https://doe.sp.gov.br/executivo/universidade-estadual-paulista/edital-n-543-2026-de-9-de-dezembro-de-2026-abertura-de-inscricoes-20261209134445362345328": {
+  "cargos": [],
+  "vagas": null,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-12-10T18:26:00.620Z",
+  "tentativas": 1
+ },
+ "https://doe.sp.gov.br/executivo/universidade-estadual-paulista/edital-112-2026-dtad-fcat-de-abertura-de-inscricoes-concurso-06-2026-2026120913444713672346012": {
+  "cargos": [],
+  "vagas": null,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-12-10T18:26:01.910Z",
+  "tentativas": 1
+ },
+ "https://doe.sp.gov.br/executivo/secretaria-de-ciencia-tecnologia-e-inovacao/concurso-n-0901-de-9-de-dezembro-de-2026-202612091314172742347096": {
+  "cargos": [],
+  "vagas": null,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-12-10T18:26:02.857Z",
+  "tentativas": 1
+ },
+ "https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/rebublicando-comunicado-concurso-n-12-2026-2026120913422471662345418": {
+  "cargos": [],
+  "vagas": null,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-12-10T18:26:03.821Z",
+  "tentativas": 1
+ },
+ "https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/edital-dvacad-eesc-n-39-2026-de-9-de-dezembro-de-2026-202612091342283672345477": {
+  "cargos": [],
+  "vagas": null,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-12-10T18:26:04.898Z",
+  "tentativas": 1
+ },
+ "https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/abertura-concurso-n-40-2026-de-9-de-dezembro-de-2026-202612091342223672346974": {
+  "cargos": [],
+  "vagas": null,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-12-10T18:26:05.986Z",
+  "tentativas": 1
+ },
+ "https://doe.sp.gov.br/executivo/secretaria-de-ciencia-tecnologia-e-inovacao/concurso-n-0801-de-9-de-dezembro-de-2026-202612091314172742348007": {
+  "cargos": [],
+  "vagas": null,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-12-10T18:26:07.063Z",
+  "tentativas": 1
+ },
+ "https://doe.sp.gov.br/executivo/secretaria-de-ciencia-tecnologia-e-inovacao/concurso-n-0301-de-9-de-dezembro-de-2026-202612091314172742348457": {
+  "cargos": [],
+  "vagas": null,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-12-10T18:26:08.154Z",
+  "tentativas": 1
+ },
+ "https://diofe.portal.ap.gov.br/portal/visualizacoes/pdf/10196/#e:10196/#p:14": {
+  "erro": "sem texto (PDF escaneado?)",
+  "em": "2026-12-10T18:26:10.110Z",
+  "tentativas": 1
+ },
+ "https://cdn.cebraspe.org.br/concursos/DPE_RN_26_DEFENSOR/arquivos/38FE6508788FC50DFC8352AB35FB0F0D8F64F6B5114E7A3CB3F00AEFA4C6A92F.pdf": {
+  "cargos": [],
+  "vagas": null,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-12-10T18:26:11.789Z",
+  "tentativas": 1
+ },
+ "https://cdn.cebraspe.org.br/concursos/TJ_CE_25_NOTARIOS/arquivos/Ed_1_2025_TJ_CE_Notários_Abertura_Atualizado_ret_5.pdf": {
+  "cargos": [],
+  "vagas": null,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-12-10T18:26:13.206Z",
+  "tentativas": 1
+ },
+ "https://cdn.cebraspe.org.br/concursos/PC_PE_26/arquivos/19E649EFD47D414D072E0EBB585FDBE3E315F1A3D8F6C94626FB29E70ECB66FB.pdf": {
+  "cargos": [],
+  "vagas": null,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-12-10T18:26:14.743Z",
+  "tentativas": 1
+ },
+ "https://cdn.cebraspe.org.br/concursos/SEAP_PE_26/arquivos/2327822CE642EE75B289D1FEF1BD0A9FCD699F971AC65A85CA07D3786DCF7AC4.pdf": {
+  "cargos": [],
+  "vagas": null,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-12-10T18:26:16.105Z",
+  "tentativas": 1
+ },
+ "https://cdn.cebraspe.org.br/concursos/ADEAL_26/arquivos/B77102106228ED45E12CC18C9A22A1E3B2230241E995BF594F69AE88A34D1AF1.pdf": {
+  "cargos": [],
+  "vagas": null,
+  "prova": "2026-12-13",
+  "metodo": "regras",
+  "em": "2026-12-10T18:26:17.297Z",
+  "tentativas": 1
+ },
+ "https://cdn.cebraspe.org.br/concursos/AGEPAR_PR_26/arquivos/79237F8A83290089572B0198A952D6F92A6D27F1056B157098AC43955A07FB82.pdf": {
+  "cargos": [],
+  "vagas": null,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-12-10T18:26:18.117Z",
+  "tentativas": 1
+ },
+ "https://cdn.cebraspe.org.br/concursos/ALPREV_26/arquivos/CBC0FE3C3F4F6C734CB23EB931B3F70A960B9D4C74BD29BEA4527F58297049EF.pdf": {
+  "cargos": [],
+  "vagas": null,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-12-10T18:26:19.519Z",
+  "tentativas": 1
+ },
+ "https://cdn.cebraspe.org.br/concursos/ANSA_26/arquivos/CBA546FB37EC50D7AAD16AA3F0BB6AE77C1E17B287118FF7A8D27230DD1A261D.pdf": {
+  "cargos": [],
+  "vagas": null,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-12-10T18:26:20.841Z",
+  "tentativas": 1
+ },
+ "https://cdn.cebraspe.org.br/concursos/CD_26_ANALISTA/arquivos/560D92CE673D575FC9D1F95DF564F68524BC7CA9146A6E113C2F0C04313D67EB.pdf": {
+  "cargos": [],
+  "vagas": null,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-12-10T18:26:22.277Z",
+  "tentativas": 1
+ },
+ "https://cdn.cebraspe.org.br/concursos/CAMARA_MUNICIPAL_PONTAPORA_MS_26/arquivos/5115382467E9F426500EEC52E307C26C5BA8A83486C39C1154AC3F30AC893E4F.pdf": {
+  "cargos": [],
+  "vagas": null,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-12-10T18:26:23.658Z",
+  "tentativas": 1
+ },
+ "https://cdn.cebraspe.org.br/concursos/CBM_AL_26/arquivos/4ACB52AF3CF32C7145F3F02FA50B9A5DF520BE7CABC37D98774476DBDDE781E5.pdf": {
+  "cargos": [],
+  "vagas": null,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-12-10T18:26:24.641Z",
+  "tentativas": 1
  }
 }

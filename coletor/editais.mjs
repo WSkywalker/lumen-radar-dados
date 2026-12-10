@@ -173,8 +173,11 @@ export function regrasEdital(texto) {
 
 /** Data da prova: cronograma ("Aplicação das provas objetivas 06/12/2026") ou texto corrido. */
 function provaDoEdital(t) {
-  const n = norm(t);
-  const crono = n.match(/aplicacao d[ao]s? provas?(?: objetivas?| escritas?)?[^0-9]{0,60}(\d{2})\/(\d{2})\/(\d{4})/);
+  // PDFs que separam os dígitos ("17 /1/2027", "2 4 /1 1 /2026"): junta antes de procurar
+  const n = norm(t)
+    .replace(/(\d) +(?=\d)/g, "$1")
+    .replace(/(\d) *\/ *(?=\d)/g, "$1/");
+  const crono = n.match(/aplicacao d[ao]s? provas?(?: objetivas?| escritas?)?[^0-9]{0,60}(\d{1,2})\/(\d{1,2})\/(\d{4})/);
   if (crono) return iso(Number(crono[1]), Number(crono[2]), Number(crono[3]));
   const extenso = n.match(
     new RegExp(
@@ -376,8 +379,9 @@ async function main() {
           if (!c) return true;
           // releitura: só se nada foi achado, no máx. 3 tentativas
           const vazio = !c.vagas && !c.cargos?.length;
+          const semProva = !c.prova && !i.prova_data;
           const espera = 1; // nada achado (ou falha/cota da IA): tenta de novo no dia seguinte
-          return vazio && (c.tentativas ?? 1) < 3 && Date.now() - new Date(c.em).getTime() > espera * DIA;
+          return (vazio || semProva) && (c.tentativas ?? 1) < 3 && Date.now() - new Date(c.em).getTime() > espera * DIA;
         })
         .sort((a, b) => Number(!!a.vagas) - Number(!!b.vagas))
         .slice(0, MAX_LEITURAS);
@@ -413,6 +417,15 @@ async function main() {
           }
         }
       } else r = { erro: texto.length > 300 ? "texto ilegível" : "sem texto (PDF escaneado?)" };
+    }
+    // releitura não apaga o que já tinha sido achado antes
+    if (anterior && !anterior.erro && !r.erro) {
+      r = {
+        ...r,
+        cargos: r.cargos?.length ? r.cargos : anterior.cargos,
+        vagas: r.vagas ?? anterior.vagas,
+        prova: r.prova ?? anterior.prova,
+      };
     }
     cache[url] = { ...r, em: new Date().toISOString(), tentativas: (anterior?.tentativas ?? 0) + 1 };
     lidos++;

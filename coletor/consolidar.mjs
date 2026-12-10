@@ -1,7 +1,7 @@
 // Junta as fontes: quando um concurso já tem edital (DOU ou banca), o aviso
 // "banca contratada" do PNCP para o mesmo órgão deixa de aparecer.
 import { readFile, writeFile } from "node:fs/promises";
-import { cargoValido, limpaOrgao } from "./limpeza.mjs";
+import { areaDe, cargoValido, limpaOrgao, orgaoDoObjeto, orgaoOrganizador } from "./limpeza.mjs";
 
 const ARQUIVO = new URL("../concursos.json", import.meta.url);
 const norm = (t) =>
@@ -14,7 +14,7 @@ const norm = (t) =>
     .trim();
 const PALAVRAS_FRACAS = new Set(["de", "do", "da", "dos", "das", "e", "estado", "municipal", "prefeitura", "camara", "secretaria", "o", "a"]);
 const chave = (orgao) =>
-  norm(orgao)
+  norm(String(orgao ?? "").replace(/\([^)]*\)/g, " ")) // sem a sigla entre parênteses
     .split(" ")
     .filter((w) => w.length > 2 && !PALAVRAS_FRACAS.has(w))
     .sort()
@@ -26,7 +26,15 @@ const base = JSON.parse(await readFile(ARQUIVO, "utf8"));
 let limpos = 0;
 for (const i of base.itens) {
   if (!i.id.startsWith("pncp:")) continue;
-  const o = limpaOrgao(i.orgao);
+  let o = limpaOrgao(i.orgao);
+  // contrato assinado por secretaria de planejamento/administração: o órgão de verdade está no objeto
+  if (orgaoOrganizador(o)) {
+    const real = orgaoDoObjeto(i.observacoes);
+    if (real) {
+      o = real;
+      i.area = areaDe(real);
+    }
+  }
   const c = cargoValido(i.cargo) ? i.cargo : "Cargos a definir (banca contratada)";
   if (o !== i.orgao || c !== i.cargo) limpos++;
   i.orgao = o;

@@ -49,3 +49,48 @@ export function cargoValido(cargo) {
   if (/\s(e|de|do|da|a|o)\s*[a-z]?$/.test(n)) return false; // termina cortado: "… e á"
   return true;
 }
+
+const normal = (t) =>
+  String(t ?? "")
+    .normalize("NFD")
+    .replace(/[̀-ͯ]/g, "")
+    .toLowerCase();
+
+// áreas (mesma regra dos outros coletores)
+const AREAS = [
+  ["militar", /bombeiro|exercito|marinha|aeronautica/],
+  ["policial", /policia|policial|penal|penitenciar|seguranca publica|guarda (civil )?municipal|perito|detran|defesa social/],
+  ["previdenciaria", /previdencia|\binss\b|\bipsm\b|\bipm\b/],
+  ["fiscal", /fazenda|tribut|fiscal|auditor|receita|controladoria|tribunal de contas/],
+  ["tribunais", /tribunal|justica|ministerio publico|defensoria|procuradoria/],
+  ["diplomatica", /relacoes exteriores|itamaraty|diplomat/],
+];
+export const areaDe = (t) => AREAS.find(([, re]) => re.test(normal(t)))?.[0] ?? "administrativa";
+
+/** Secretarias que só organizam concursos de outros órgãos (SEPLAG, SAEB, SEAD, SEGES…). */
+export function orgaoOrganizador(nome) {
+  return /secretaria (de estado )?(da |de |do )?(planejamento|administracao|gestao)|\bseplag\b|\bsaeb\b|\bsead\b|\bseges\b|\bseger\b|\bsegov\b/.test(
+    normal(nome),
+  );
+}
+
+const ALVO =
+  "(?:Pol[ií]cia (?:Militar|Civil|Penal|Cient[ií]fica|Rodovi[aá]ria)|Corpo de Bombeiros(?: Militar)?|Secretaria (?:de Estado )?d[aoe] [A-ZÀ-Ú][\\p{L}]+(?: (?:d[aoe]s?|e) [\\p{L}]+| [A-ZÀ-Ú][\\p{L}]+){0,4}|Procuradoria(?: (?:d[aoe]s?|e) [\\p{L}]+| [A-ZÀ-Ú][\\p{L}]+){1,5}|Defensoria P[uú]blica|Departamento (?:Estadual )?de Tr[aâ]nsito|Detran|Ag[eê]ncia(?: (?:d[aoe]s?|e) [\\p{L}]+| [A-ZÀ-Ú][\\p{L}]+){1,5}|Instituto(?: (?:d[aoe]s?|e) [\\p{L}]+| [A-ZÀ-Ú][\\p{L}]+){1,5}|Universidade(?: (?:d[aoe]s?|e) [\\p{L}]+| [A-ZÀ-Ú][\\p{L}]+){1,5}|Tribunal(?: (?:d[aoe]s?|e) [\\p{L}]+| [A-ZÀ-Ú][\\p{L}]+){1,5}|Assembleia Legislativa|Controladoria(?: (?:d[aoe]s?|e) [\\p{L}]+| [A-ZÀ-Ú][\\p{L}]+){1,5}|Fundação(?: (?:d[aoe]s?|e) [\\p{L}]+| [A-ZÀ-Ú][\\p{L}]+){1,5}|Junta Comercial|Perícia Oficial)";
+
+/**
+ * Órgão de verdade no objeto do contrato:
+ * "…realização de concurso público do Corpo de Bombeiros Militar do Estado de Alagoas (CBM/AL)"
+ * "…nos cargos de Soldado e Oficial Combatente da Polícia Militar do Estado de Alagoas (PM/AL)".
+ */
+export function orgaoDoObjeto(objeto) {
+  const t = String(objeto ?? "").replace(/\s+/g, " ");
+  const re = new RegExp(
+    `(${ALVO})((?: d[oae]s?| de) (?:Estado (?:d[oae] )?)?[A-ZÀ-Ú][\\p{L}]+(?: d[oae]s? [A-ZÀ-Ú][\\p{L}]+| [A-ZÀ-Ú][\\p{L}]+){0,3})?(?:\\s*\\(([A-Z][A-Za-z]{1,10}(?:\\s*[/-]\\s*[A-Z]{2})?)\\))?`,
+    "u",
+  );
+  const m = t.match(re);
+  if (!m) return null;
+  const nome = `${m[1]}${m[2] ?? ""}`.replace(/\s+/g, " ").trim();
+  if (orgaoOrganizador(nome)) return null;
+  return m[3] ? `${nome} (${m[3].replace(/\s+/g, "")})` : nome;
+}

@@ -38,6 +38,9 @@ jobs:
       - name: Instituto AOCP
         continue-on-error: true
         run: node coletor/aocp.mjs
+      - name: Cebraspe
+        continue-on-error: true
+        run: node coletor/cebraspe.mjs
       - name: Diário Oficial de São Paulo
         continue-on-error: true
         env:
@@ -76,7 +79,7 @@ jobs:
           for i in 1 2 3; do
             git fetch -q origin main
             git reset -q --hard origin/main
-            node ferramentas/mesclar.mjs /tmp/nosso.json concursos.json "dou:,pncp:,aocp:,sp:,es:,ap:,am:,go:,mt:,mo:"
+            node ferramentas/mesclar.mjs /tmp/nosso.json concursos.json "dou:,pncp:,aocp:,cebraspe:,sp:,es:,ap:,am:,go:,mt:,mo:"
             node coletor/consolidar.mjs || true
             cp /tmp/status-querido.json status-querido.json 2>/dev/null || true
             cp /tmp/editais-lidos.json editais-lidos.json 2>/dev/null || true

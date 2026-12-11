@@ -4152,13 +4152,13 @@
  },
  "https://diariooficial.abc.go.gov.br/portal/visualizacoes/pdf/7473/#e:7473/#p:60": {
   "erro": "sem texto (PDF escaneado?)",
-  "em": "2026-12-10T00:24:05.877Z",
-  "tentativas": 2
+  "em": "2026-12-11T02:53:31.279Z",
+  "tentativas": 3
  },
  "https://www.iomat.mt.gov.br/portal/visualizacoes/pdf/19470/#e:19470/#p:196": {
   "erro": "sem texto (PDF escaneado?)",
-  "em": "2026-12-10T00:24:07.539Z",
-  "tentativas": 2
+  "em": "2026-12-11T02:53:33.501Z",
+  "tentativas": 3
  },
  "https://diariooficial.abc.go.gov.br/portal/visualizacoes/pdf/7473/#e:7473/#p:3": {
   "erro": "sem texto (PDF escaneado?)",
@@ -4481,8 +4481,8 @@
  },
  "https://diofe.portal.ap.gov.br/portal/visualizacoes/pdf/10193/#e:10193/#p:17": {
   "erro": "sem texto (PDF escaneado?)",
-  "em": "2026-12-10T00:24:09.105Z",
-  "tentativas": 2
+  "em": "2026-12-11T02:53:35.263Z",
+  "tentativas": 3
  },
  "https://arquivos-site.institutoaocp.org.br/publicacoes/1745371b-b4e3-4399-8b39-3ab669b70fa6.pdf": {
   "cargos": [
@@ -4530,8 +4530,8 @@
   "vagas": null,
   "prova": null,
   "metodo": "ia",
-  "em": "2026-12-10T00:25:07.071Z",
-  "tentativas": 1
+  "em": "2026-12-11T02:54:02.656Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/defensoria-publica-do-estado/x-concurso-publico-de-provas-e-titulos-para-ingresso-na-carreira-de-defensora-ou-defensor-publico-do-estado-de-sao-paulo-202612091341662348697": {
   "cargos": [
@@ -4920,6 +4920,237 @@
   "prova": null,
   "metodo": "regras",
   "em": "2026-12-10T19:00:55.170Z",
+  "tentativas": 1
+ },
+ "https://cdn.cebraspe.org.br/concursos/PC_PE_26/arquivos/19E649EFD47D414D072E0EBB585FDBE3E315F1A3D8F6C94626FB29E70ECB66FB.pdf": {
+  "cargos": [
+   {
+    "nome": "Agente de Polícia",
+    "vagas": 1200
+   },
+   {
+    "nome": "Delegado de Polícia",
+    "vagas": 45
+   },
+   {
+    "nome": "Escrivão de Polícia",
+    "vagas": 70
+   }
+  ],
+  "vagas": 1315,
+  "prova": null,
+  "metodo": "ia",
+  "em": "2026-12-11T02:54:45.390Z",
+  "tentativas": 1
+ },
+ "https://cdn.cebraspe.org.br/concursos/SEAP_PE_26/arquivos/2327822CE642EE75B289D1FEF1BD0A9FCD699F971AC65A85CA07D3786DCF7AC4.pdf": {
+  "cargos": [
+   {
+    "nome": "Policial Penal",
+    "vagas": 700
+   }
+  ],
+  "vagas": 700,
+  "prova": null,
+  "metodo": "ia",
+  "em": "2026-12-11T02:54:53.679Z",
+  "tentativas": 1
+ },
+ "https://cdn.cebraspe.org.br/concursos/AGEPAR_PR_26/arquivos/79237F8A83290089572B0198A952D6F92A6D27F1056B157098AC43955A07FB82.pdf": {
+  "cargos": [
+   {
+    "nome": "Especialista em Regulação",
+    "vagas": null
+   }
+  ],
+  "vagas": null,
+  "prova": null,
+  "metodo": "ia",
+  "em": "2026-12-11T02:55:00.278Z",
+  "tentativas": 1
+ },
+ "https://cdn.cebraspe.org.br/concursos/ALPREV_26/arquivos/CBC0FE3C3F4F6C734CB23EB931B3F70A960B9D4C74BD29BEA4527F58297049EF.pdf": {
+  "cargos": [],
+  "vagas": null,
+  "prova": "2026-09-27",
+  "metodo": "regras",
+  "em": "2026-12-11T02:55:01.850Z",
+  "tentativas": 1
+ },
+ "https://cdn.cebraspe.org.br/concursos/ANSA_26/arquivos/CBA546FB37EC50D7AAD16AA3F0BB6AE77C1E17B287118FF7A8D27230DD1A261D.pdf": {
+  "cargos": [],
+  "vagas": null,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-12-11T02:55:03.475Z",
+  "tentativas": 1
+ },
+ "https://cdn.cebraspe.org.br/concursos/CD_26_ANALISTA/arquivos/560D92CE673D575FC9D1F95DF564F68524BC7CA9146A6E113C2F0C04313D67EB.pdf": {
+  "cargos": [],
+  "vagas": null,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-12-11T02:55:04.801Z",
+  "tentativas": 1
+ },
+ "https://cdn.cebraspe.org.br/concursos/CD_26_PL/arquivos/EA9E436B64767041FBBD398FF021C99C2C586A438CAC4805BBE85A1501844230.pdf": {
+  "cargos": [],
+  "vagas": null,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-12-11T02:55:06.083Z",
+  "tentativas": 1
+ },
+ "https://cdn.cebraspe.org.br/concursos/CAMARA_MUNICIPAL_PONTAPORA_MS_26/arquivos/5115382467E9F426500EEC52E307C26C5BA8A83486C39C1154AC3F30AC893E4F.pdf": {
+  "cargos": [],
+  "vagas": null,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-12-11T02:55:07.360Z",
+  "tentativas": 1
+ },
+ "https://cdn.cebraspe.org.br/concursos/CBM_AL_26/arquivos/4ACB52AF3CF32C7145F3F02FA50B9A5DF520BE7CABC37D98774476DBDDE781E5.pdf": {
+  "cargos": [],
+  "vagas": null,
+  "prova": "2027-01-24",
+  "metodo": "regras",
+  "em": "2026-12-11T02:55:08.866Z",
+  "tentativas": 1
+ },
+ "https://cdn.cebraspe.org.br/concursos/CBM_MA_26/arquivos/6C8B9F1873E2AF8B2B9295199685141E0A46B16E14D3233AA03DDE1031F5B9B0.pdf": {
+  "cargos": [],
+  "vagas": null,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-12-11T02:55:09.727Z",
+  "tentativas": 1
+ },
+ "https://cdn.cebraspe.org.br/concursos/CGU_26_AFFC/arquivos/41192B02866ED9B1554EDD62CD891996C8B532B2F5F37C8EC30B391371C7F8BF.pdf": {
+  "cargos": [],
+  "vagas": null,
+  "prova": "2026-12-13",
+  "metodo": "regras",
+  "em": "2026-12-11T02:55:10.992Z",
+  "tentativas": 1
+ },
+ "https://cdn.cebraspe.org.br/concursos/DER_AL_26/arquivos/70334522B35467B6E6F92620E42F36C276A6D22A5FC85ED168761C24A0F49C41.pdf": {
+  "cargos": [],
+  "vagas": null,
+  "prova": "2026-09-13",
+  "metodo": "regras",
+  "em": "2026-12-11T02:55:11.952Z",
+  "tentativas": 1
+ },
+ "https://cdn.cebraspe.org.br/concursos/DETRAN_AL_26/arquivos/39AD847BD35A3D41EF3760A80E2025FE02C1285A3F6BD7E14B0F6B501D4F27E9.pdf": {
+  "cargos": [],
+  "vagas": null,
+  "prova": "2026-09-20",
+  "metodo": "regras",
+  "em": "2026-12-11T02:55:12.946Z",
+  "tentativas": 1
+ },
+ "https://cdn.cebraspe.org.br/concursos/FAPEAL_26/arquivos/AD038DE0CF9BCBEB7A977CD69A81AE7933E4B089560CF13BB12D6451E461B3A8.pdf": {
+  "cargos": [],
+  "vagas": null,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-12-11T02:55:13.822Z",
+  "tentativas": 1
+ },
+ "https://cdn.cebraspe.org.br/concursos/PC_AL_26/arquivos/5D5AD5B60F3E7BDD8865B1E3FB9965D652ADB351313D202E409B68BE1CEEFCC5.pdf": {
+  "cargos": [],
+  "vagas": null,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-12-11T02:55:15.047Z",
+  "tentativas": 1
+ },
+ "https://cdn.cebraspe.org.br/concursos/PC_DF_26_DELEGADO/arquivos/0D616074EFE30F97B69C0B62003B1A66CA3330166AC50F786225B864E24A5443.pdf": {
+  "cargos": [],
+  "vagas": null,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-12-11T02:55:16.366Z",
+  "tentativas": 1
+ },
+ "https://cdn.cebraspe.org.br/concursos/PC_MA_26_DELEGADO/arquivos/EFDB82F2BC4D85E2890C408FAC97465CE87CEF1B7F0808613C328BCE48FE8782.pdf": {
+  "cargos": [],
+  "vagas": null,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-12-11T02:55:17.629Z",
+  "tentativas": 1
+ },
+ "https://cdn.cebraspe.org.br/concursos/PC_MA_26_INVESTIGADOR/arquivos/AAED06B47981545300F40651E70CBB8BE7667FB9484DF6A09CC437F80DBEC4AB.pdf": {
+  "cargos": [],
+  "vagas": null,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-12-11T02:55:18.933Z",
+  "tentativas": 1
+ },
+ "https://cdn.cebraspe.org.br/concursos/PC_RO_22/arquivos/ED_1_PCRO_2023_RES_FINAL_BIO_CONV_TAF.PDF": {
+  "cargos": [],
+  "vagas": null,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-12-11T02:55:20.024Z",
+  "tentativas": 1
+ },
+ "https://cdn.cebraspe.org.br/concursos/PERICIA_OFICIAL_MA_26/arquivos/F257D3CCABAA4570C81B7CE65B0E80D2F9D9D1FCFE634D6B7C1E3BBC54B42BE9.pdf": {
+  "cargos": [],
+  "vagas": null,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-12-11T02:55:21.326Z",
+  "tentativas": 1
+ },
+ "https://cdn.cebraspe.org.br/concursos/PF_25/arquivos/16B4BE4B74E9AAF75C64A2059B12669319FBF3A9273C06C79C6072F7AC069454.pdf": {
+  "cargos": [],
+  "vagas": null,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-12-11T02:55:22.502Z",
+  "tentativas": 1
+ },
+ "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/A030F3A507A49DFF6D9DBC1DAB08A2976A6A61D3E0715CA90A1EBCC35FBEDD61.pdf": {
+  "cargos": [],
+  "vagas": null,
+  "prova": "2026-09-05",
+  "metodo": "regras",
+  "em": "2026-12-11T02:55:23.471Z",
+  "tentativas": 1
+ },
+ "https://cdn.cebraspe.org.br/concursos/PM_AL_26/arquivos/0C936C22C10E1FFA24889E80DBEDC85FB06BA86F3DD3B645A767CB80D9E17A7F.pdf": {
+  "cargos": [],
+  "vagas": null,
+  "prova": "2027-01-17",
+  "metodo": "regras",
+  "em": "2026-12-11T02:55:24.412Z",
+  "tentativas": 1
+ },
+ "https://cdn.cebraspe.org.br/concursos/PM_DF_25_CFO/arquivos/21FF04D81485CF546709D5D4F8B057B5032AC70FEC8B8E6A4D90C4B2A5B66647.pdf": {
+  "cargos": [],
+  "vagas": null,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-12-11T02:55:25.262Z",
+  "tentativas": 1
+ },
+ "https://cdn.cebraspe.org.br/concursos/PM_MA_26/arquivos/55ED07E38D2C967F87CE0B0A96BD0B63C11503459AC788C401A25D534AF98A38.pdf": {
+  "cargos": [],
+  "vagas": null,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-12-11T02:55:26.402Z",
+  "tentativas": 1
+ },
+ "https://cdn.cebraspe.org.br/concursos/PREF_PORTO_VELHO_26_PROCURADOR/arquivos/321B9EAB7B1F260D994CA944E5ED0BAEC1370FAC10770B613330265BE5A264D3.pdf": {
+  "cargos": [],
+  "vagas": null,
+  "prova": "2026-06-21",
+  "metodo": "regras",
+  "em": "2026-12-11T02:55:27.832Z",
   "tentativas": 1
  }
 }

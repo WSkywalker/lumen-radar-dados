@@ -4569,73 +4569,97 @@
   "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/universidade-estadual-paulista/edital-n-543-2026-de-9-de-dezembro-de-2026-abertura-de-inscricoes-20261209134445362345328": {
-  "cargos": [],
-  "vagas": null,
+  "cargos": [
+   {
+    "nome": "Assistente Administrativo II (Área de atuação: Acadêmica)",
+    "vagas": 1
+   }
+  ],
+  "vagas": 1,
   "prova": null,
-  "metodo": "regras",
-  "em": "2026-12-12T02:42:36.291Z",
-  "tentativas": 2
+  "metodo": "ia",
+  "em": "2026-12-14T01:05:03.094Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/executivo/universidade-estadual-paulista/edital-112-2026-dtad-fcat-de-abertura-de-inscricoes-concurso-06-2026-2026120913444713672346012": {
-  "cargos": [],
-  "vagas": null,
+  "cargos": [
+   {
+    "nome": "Assistente Administrativo II (Área de atuação: Administrativa)",
+    "vagas": 1
+   }
+  ],
+  "vagas": 1,
   "prova": null,
-  "metodo": "regras",
-  "em": "2026-12-12T02:42:37.616Z",
-  "tentativas": 2
+  "metodo": "ia",
+  "em": "2026-12-14T01:05:26.720Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/executivo/secretaria-de-ciencia-tecnologia-e-inovacao/concurso-n-0901-de-9-de-dezembro-de-2026-202612091314172742347096": {
-  "cargos": [],
+  "cargos": [
+   {
+    "nome": "Professor de Ensino Superior",
+    "vagas": null
+   },
+   {
+    "nome": "Professor de Ensino Médio e Técnico",
+    "vagas": null
+   }
+  ],
   "vagas": null,
   "prova": null,
-  "metodo": "regras",
-  "em": "2026-12-12T02:42:38.591Z",
-  "tentativas": 2
+  "metodo": "ia",
+  "em": "2026-12-14T01:05:48.212Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/rebublicando-comunicado-concurso-n-12-2026-2026120913422471662345418": {
-  "cargos": [],
-  "vagas": null,
+  "cargos": [
+   {
+    "nome": "Professor Titular - Psicologia Experimental",
+    "vagas": 1
+   }
+  ],
+  "vagas": 1,
   "prova": null,
-  "metodo": "regras",
-  "em": "2026-12-12T02:42:39.575Z",
-  "tentativas": 2
+  "metodo": "ia",
+  "em": "2026-12-14T01:06:09.261Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/edital-dvacad-eesc-n-39-2026-de-9-de-dezembro-de-2026-202612091342283672345477": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-12-12T02:42:40.696Z",
-  "tentativas": 2
+  "em": "2026-12-14T01:06:10.734Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/abertura-concurso-n-40-2026-de-9-de-dezembro-de-2026-202612091342223672346974": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-12-12T02:42:41.807Z",
-  "tentativas": 2
+  "em": "2026-12-14T01:06:11.826Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/executivo/secretaria-de-ciencia-tecnologia-e-inovacao/concurso-n-0801-de-9-de-dezembro-de-2026-202612091314172742348007": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-12-12T02:42:42.930Z",
-  "tentativas": 2
+  "em": "2026-12-14T01:06:12.919Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/executivo/secretaria-de-ciencia-tecnologia-e-inovacao/concurso-n-0301-de-9-de-dezembro-de-2026-202612091314172742348457": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-12-12T02:42:44.060Z",
-  "tentativas": 2
+  "em": "2026-12-14T01:06:14.028Z",
+  "tentativas": 3
  },
  "https://diofe.portal.ap.gov.br/portal/visualizacoes/pdf/10196/#e:10196/#p:14": {
   "erro": "sem texto (PDF escaneado?)",
-  "em": "2026-12-12T02:42:46.006Z",
-  "tentativas": 2
+  "em": "2026-12-14T01:06:15.575Z",
+  "tentativas": 3
  },
  "https://cdn.cebraspe.org.br/concursos/ADEAL_26/arquivos/B77102106228ED45E12CC18C9A22A1E3B2230241E995BF594F69AE88A34D1AF1.pdf": {
   "cargos": [],
@@ -4648,15 +4672,15 @@
  "https://cdn.cebraspe.org.br/concursos/AGSUS_26_SESMT/arquivos/2D513CDE14D1DC5D653F57D295691C4AD6B3500326262516328286F8BBA35012.pdf": {
   "cargos": [
    {
-    "nome": "Analista de Gestão: Enfermeiro do Trabalho",
+    "nome": "Analista de Gestão - Enfermeiro do Trabalho",
     "vagas": null
    },
    {
-    "nome": "Analista de Gestão: Engenharia do Trabalho",
+    "nome": "Analista de Gestão - Engenharia do Trabalho",
     "vagas": null
    },
    {
-    "nome": "Analista de Gestão: Médico do Trabalho",
+    "nome": "Analista de Gestão - Médico do Trabalho",
     "vagas": null
    },
    {
@@ -4671,8 +4695,8 @@
   "vagas": null,
   "prova": null,
   "metodo": "ia",
-  "em": "2026-12-12T02:40:42.384Z",
-  "tentativas": 2
+  "em": "2026-12-14T01:03:54.004Z",
+  "tentativas": 3
  },
  "https://cdn.cebraspe.org.br/concursos/MRE_23/arquivos/MRE_23_REL_SUB_6.4.1.1_ABT.PDF": {
   "cargos": [
@@ -4684,8 +4708,8 @@
   "vagas": null,
   "prova": null,
   "metodo": "ia",
-  "em": "2026-12-12T02:40:58.633Z",
-  "tentativas": 2
+  "em": "2026-12-14T01:04:29.051Z",
+  "tentativas": 3
  },
  "https://cdn.cebraspe.org.br/concursos/PC_ES_22_DELEGADO/arquivos/ED_1_PCES_DELEGADO_22_ABERTURA.PDF": {
   "cargos": [
@@ -4945,32 +4969,32 @@
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-12-11T02:55:20.024Z",
-  "tentativas": 1
+  "em": "2026-12-14T01:06:17.771Z",
+  "tentativas": 2
  },
  "https://cdn.cebraspe.org.br/concursos/PERICIA_OFICIAL_MA_26/arquivos/F257D3CCABAA4570C81B7CE65B0E80D2F9D9D1FCFE634D6B7C1E3BBC54B42BE9.pdf": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-12-11T02:55:21.326Z",
-  "tentativas": 1
+  "em": "2026-12-14T01:06:19.146Z",
+  "tentativas": 2
  },
  "https://cdn.cebraspe.org.br/concursos/PF_25/arquivos/16B4BE4B74E9AAF75C64A2059B12669319FBF3A9273C06C79C6072F7AC069454.pdf": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-12-11T02:55:22.502Z",
-  "tentativas": 1
+  "em": "2026-12-14T01:06:20.359Z",
+  "tentativas": 2
  },
  "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/A030F3A507A49DFF6D9DBC1DAB08A2976A6A61D3E0715CA90A1EBCC35FBEDD61.pdf": {
   "cargos": [],
   "vagas": null,
   "prova": "2026-09-05",
   "metodo": "regras",
-  "em": "2026-12-11T02:55:23.471Z",
-  "tentativas": 1
+  "em": "2026-12-14T01:06:21.251Z",
+  "tentativas": 2
  },
  "https://cdn.cebraspe.org.br/concursos/PM_AL_26/arquivos/0C936C22C10E1FFA24889E80DBEDC85FB06BA86F3DD3B645A767CB80D9E17A7F.pdf": {
   "cargos": [],
@@ -4985,32 +5009,32 @@
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-12-11T02:55:25.262Z",
-  "tentativas": 1
+  "em": "2026-12-14T01:06:22.123Z",
+  "tentativas": 2
  },
  "https://cdn.cebraspe.org.br/concursos/PM_MA_26/arquivos/55ED07E38D2C967F87CE0B0A96BD0B63C11503459AC788C401A25D534AF98A38.pdf": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-12-11T02:55:26.402Z",
-  "tentativas": 1
+  "em": "2026-12-14T01:06:23.272Z",
+  "tentativas": 2
  },
  "https://cdn.cebraspe.org.br/concursos/PREF_PORTO_VELHO_26_PROCURADOR/arquivos/321B9EAB7B1F260D994CA944E5ED0BAEC1370FAC10770B613330265BE5A264D3.pdf": {
   "cargos": [],
   "vagas": null,
   "prova": "2026-06-21",
   "metodo": "regras",
-  "em": "2026-12-11T02:55:27.832Z",
-  "tentativas": 1
+  "em": "2026-12-14T01:06:24.546Z",
+  "tentativas": 2
  },
  "https://arquivos-site.institutoaocp.org.br/publicacoes/344b6d68-22ee-440d-9eab-240755309c64.pdf": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-12-12T02:43:02.762Z",
-  "tentativas": 1
+  "em": "2026-12-14T01:06:16.603Z",
+  "tentativas": 2
  },
  "https://www.institutoaocp.org.br/concursos/725": {
   "cargos": [],
@@ -5198,6 +5222,94 @@
  "https://diariooficial.abc.go.gov.br/portal/visualizacoes/pdf/7481/#e:7481/#p:34": {
   "erro": "sem texto (PDF escaneado?)",
   "em": "2026-12-13T01:22:48.520Z",
+  "tentativas": 1
+ },
+ "https://cdn.cebraspe.org.br/concursos/SEPLAG_AL_26_PROCON/arquivos/51EAF11F4EB58DBC644707FBC0A7DD43633179B6D5B5FAC04730521ACBA88B31.pdf": {
+  "cargos": [],
+  "vagas": null,
+  "prova": "2026-11-29",
+  "metodo": "regras",
+  "em": "2026-12-14T01:06:25.692Z",
+  "tentativas": 1
+ },
+ "https://cdn.cebraspe.org.br/concursos/SEAP_MA_26_ESPECIALISTA_ASSISTENTE/arquivos/2AD9FF6E260C6445CF3D832A7DE4E5609F4E8E685A47BEE53AED429DF3BD9DFF.pdf": {
+  "cargos": [],
+  "vagas": null,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-12-14T01:06:26.956Z",
+  "tentativas": 1
+ },
+ "https://cdn.cebraspe.org.br/concursos/SEAP_MA_26_INSPETOR_MONITOR/arquivos/F4128FEF48467ECD44F454AF1C39E7723829034486E0BE2BF1D1B803914B8742.pdf": {
+  "cargos": [],
+  "vagas": null,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-12-14T01:06:28.199Z",
+  "tentativas": 1
+ },
+ "https://cdn.cebraspe.org.br/concursos/SEDUC_AL_26/arquivos/4B33A8CFC5170B6860383DF65BD7FD2C00D698CB457BADA8F7A05083D64FBACF.pdf": {
+  "cargos": [],
+  "vagas": null,
+  "prova": "2026-10-18",
+  "metodo": "regras",
+  "em": "2026-12-14T01:06:29.670Z",
+  "tentativas": 1
+ },
+ "https://cdn.cebraspe.org.br/concursos/SEFAZ_AL_26/arquivos/2B5730DDD358C0CDBDC1FB3C376F3E90E50A11D503FA6742A63289214E9CD983.pdf": {
+  "cargos": [],
+  "vagas": null,
+  "prova": "2026-12-20",
+  "metodo": "regras",
+  "em": "2026-12-14T01:06:31.266Z",
+  "tentativas": 1
+ },
+ "https://cdn.cebraspe.org.br/concursos/SESAU_AL_26/arquivos/E0F26EFBC243DAC27B0CDF7B060047024D957AAD3F8925658A01BB1F234CE470.pdf": {
+  "cargos": [],
+  "vagas": null,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-12-14T01:06:32.127Z",
+  "tentativas": 1
+ },
+ "https://cdn.cebraspe.org.br/concursos/TC_DF_26_ANALISTA/arquivos/132841120D1767C91430042A81063E012CD5EDDBC11169982C8B711A9A932EBB.pdf": {
+  "cargos": [],
+  "vagas": null,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-12-14T01:06:33.329Z",
+  "tentativas": 1
+ },
+ "https://cdn.cebraspe.org.br/concursos/TCE_AC_26/arquivos/8384D11A6845FEBC73B179E59BEBB764046E268FD6FA7E51349F6B7BABED6943.pdf": {
+  "cargos": [],
+  "vagas": null,
+  "prova": "2027-01-17",
+  "metodo": "regras",
+  "em": "2026-12-14T01:06:34.535Z",
+  "tentativas": 1
+ },
+ "https://cdn.cebraspe.org.br/concursos/TCE_MA_26/arquivos/71AEBEE5B5D4995433879FDD3A0E67CC7E5691BE2DFD07FE63D9AE46F164B09F.pdf": {
+  "cargos": [],
+  "vagas": null,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-12-14T01:06:35.783Z",
+  "tentativas": 1
+ },
+ "https://cdn.cebraspe.org.br/concursos/TCE_MS_25_CONSELHEIRO/arquivos/EA704310C3F62E24772926ADA0972466413CFEF3E5B0CF796B5BE77087FFFC67.pdf": {
+  "cargos": [],
+  "vagas": null,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-12-14T01:06:36.614Z",
+  "tentativas": 1
+ },
+ "https://cdn.cebraspe.org.br/concursos/TCU_25_AUFC/arquivos/1572BF109C591F19D954D227F600F6AC7C60709549C697A75A9624D3C1489E97.pdf": {
+  "cargos": [],
+  "vagas": null,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-12-14T01:06:37.486Z",
   "tentativas": 1
  }
 }

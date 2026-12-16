@@ -3077,14 +3077,6 @@
   "em": "2026-12-03T12:14:36.790Z",
   "tentativas": 2
  },
- "https://arquivos-site.institutoaocp.org.br/publicacoes/e4e80604-94fc-47ba-96cf-62248530644a.pdf": {
-  "cargos": [],
-  "vagas": 63,
-  "prova": "2027-03-07",
-  "metodo": "regras",
-  "em": "2026-12-03T12:17:12.342Z",
-  "tentativas": 1
- },
  "https://doe.sp.gov.br/executivo/secretaria-de-ciencia-tecnologia-e-inovacao/concurso-n-1301-de-2-de-dezembro-de-2026-202612021314172742330438": {
   "cargos": [
    {
@@ -5028,21 +5020,13 @@
   "em": "2026-12-14T01:06:24.546Z",
   "tentativas": 2
  },
- "https://arquivos-site.institutoaocp.org.br/publicacoes/344b6d68-22ee-440d-9eab-240755309c64.pdf": {
-  "cargos": [],
-  "vagas": null,
-  "prova": null,
-  "metodo": "regras",
-  "em": "2026-12-15T06:56:07.745Z",
-  "tentativas": 3
- },
  "https://www.institutoaocp.org.br/concursos/725": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-12-15T06:53:39.810Z",
-  "tentativas": 2
+  "em": "2026-12-16T19:44:54.920Z",
+  "tentativas": 3
  },
  "https://cdn.cebraspe.org.br/concursos/ANM_24/arquivos/Ed_1_ANM_24_Concurso_Abertura_Atualizado_Ret_16.pdf": {
   "cargos": [
@@ -5201,28 +5185,28 @@
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-12-15T06:53:58.997Z",
-  "tentativas": 2
+  "em": "2026-12-16T19:44:55.879Z",
+  "tentativas": 3
  },
  "https://diofe.portal.ap.gov.br/portal/visualizacoes/pdf/10200/#e:10200/#p:46": {
   "erro": "sem texto (PDF escaneado?)",
-  "em": "2026-12-15T06:54:01.127Z",
-  "tentativas": 2
+  "em": "2026-12-16T19:44:57.426Z",
+  "tentativas": 3
  },
  "https://diofe.portal.ap.gov.br/portal/visualizacoes/pdf/10200/#e:10200/#p:45": {
   "erro": "sem texto (PDF escaneado?)",
-  "em": "2026-12-15T06:54:02.434Z",
-  "tentativas": 2
+  "em": "2026-12-16T19:44:58.591Z",
+  "tentativas": 3
  },
  "https://diofe.portal.ap.gov.br/portal/visualizacoes/pdf/10200/#e:10200/#p:44": {
   "erro": "sem texto (PDF escaneado?)",
-  "em": "2026-12-15T06:54:03.675Z",
-  "tentativas": 2
+  "em": "2026-12-16T19:44:59.755Z",
+  "tentativas": 3
  },
  "https://diariooficial.abc.go.gov.br/portal/visualizacoes/pdf/7481/#e:7481/#p:34": {
   "erro": "sem texto (PDF escaneado?)",
-  "em": "2026-12-15T06:54:07.106Z",
-  "tentativas": 2
+  "em": "2026-12-16T19:45:01.490Z",
+  "tentativas": 3
  },
  "https://cdn.cebraspe.org.br/concursos/SEPLAG_AL_26_PROCON/arquivos/51EAF11F4EB58DBC644707FBC0A7DD43633179B6D5B5FAC04730521ACBA88B31.pdf": {
   "cargos": [],
@@ -5381,9 +5365,9 @@
   ],
   "vagas": 91,
   "prova": null,
-  "metodo": "ia",
-  "em": "2026-12-15T06:56:29.090Z",
-  "tentativas": 1
+  "metodo": "regras",
+  "em": "2026-12-16T19:45:05.305Z",
+  "tentativas": 2
  },
  "https://arquivos-site.institutoaocp.org.br/publicacoes/f3490dd0-e410-42f6-b896-579e42cbe369.pdf": {
   "cargos": [
@@ -5483,172 +5467,237 @@
   "tentativas": 1
  },
  "https://cdn.cebraspe.org.br/concursos/AGSUS_26_SNF/arquivos/50B3F5258C111C1D240FC4E750F4A72B6392970FD8A3513790DEB533691BCFA9.pdf": {
-  "cargos": [],
-  "vagas": null,
+  "cargos": [
+   {
+    "nome": "Assistente de Gestão",
+    "vagas": null
+   },
+   {
+    "nome": "Assistente Social",
+    "vagas": null
+   },
+   {
+    "nome": "Enfermeiro",
+    "vagas": null
+   },
+   {
+    "nome": "Mediador Intercultural",
+    "vagas": null
+   },
+   {
+    "nome": "Médico",
+    "vagas": null
+   },
+   {
+    "nome": "Nutricionista",
+    "vagas": null
+   },
+   {
+    "nome": "Psicólogo",
+    "vagas": null
+   },
+   {
+    "nome": "Técnico de Enfermagem",
+    "vagas": null
+   },
+   {
+    "nome": "Técnico de Enfermagem – Vacinação",
+    "vagas": 12
+   },
+   {
+    "nome": "Auxiliar Administrativo",
+    "vagas": null
+   },
+   {
+    "nome": "Motorista",
+    "vagas": null
+   }
+  ],
+  "vagas": 12,
   "prova": null,
-  "metodo": "regras",
-  "em": "2026-12-15T06:59:54.771Z",
-  "tentativas": 1
+  "metodo": "ia",
+  "em": "2026-12-16T19:43:23.354Z",
+  "tentativas": 2
  },
  "https://cdn.cebraspe.org.br/concursos/ANEEL_25_CF/arquivos/ED_1_2024_ANEEL_INFO_GERAIS_CF.PDF": {
-  "cargos": [],
-  "vagas": null,
+  "cargos": [
+   {
+    "nome": "Especialista em Regulação de Serviços Públicos de Energia",
+    "vagas": 40
+   }
+  ],
+  "vagas": 40,
   "prova": "2025-04-17",
-  "metodo": "regras",
-  "em": "2026-12-15T06:59:55.889Z",
-  "tentativas": 1
+  "metodo": "ia",
+  "em": "2026-12-16T19:43:49.677Z",
+  "tentativas": 2
  },
  "https://cdn.cebraspe.org.br/concursos/ANS_25_CF/arquivos/ED_1_2024_ANS_INFO_GERAIS_CF.PDF": {
-  "cargos": [],
-  "vagas": null,
+  "cargos": [
+   {
+    "nome": "Especialista em Regulação de Saúde Suplementar",
+    "vagas": 35
+   }
+  ],
+  "vagas": 35,
   "prova": "2025-04-17",
-  "metodo": "regras",
-  "em": "2026-12-15T06:59:56.861Z",
-  "tentativas": 1
+  "metodo": "ia",
+  "em": "2026-12-16T19:43:59.297Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/abertura-concurso-edital-dvacad-ifsc-39-2026-de-11-de-dezembro-de-2026-2026121113422423672353484": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-12-15T06:59:58.636Z",
-  "tentativas": 1
+  "em": "2026-12-16T19:44:46.518Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/republicacao-comunicado-concurso-n-11-2026-2026121113422471662353649": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-12-15T06:59:59.874Z",
-  "tentativas": 1
+  "em": "2026-12-16T19:44:47.604Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/concurso-n-41-2026-de-11-de-dezembro-de-2026-202612111342222742354971": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-12-15T07:00:00.896Z",
-  "tentativas": 1
+  "em": "2026-12-16T19:44:48.551Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/abertura-concurso-n-41-2026-de-11-de-dezembro-de-2026-202612111342223672355024": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-12-15T07:00:02.141Z",
-  "tentativas": 1
+  "em": "2026-12-16T19:44:49.637Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/edital-dvacad-fzea-27-2026-de-11-de-dezembro-de-2026-20261212134223062356563": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-12-15T07:00:04.207Z",
-  "tentativas": 1
+  "em": "2026-12-16T19:44:50.713Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/edital-dvacad-fzea-25-2026-de-11-de-dezembro-de-2026-20261212134223062356561": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-12-15T07:00:05.435Z",
-  "tentativas": 1
+  "em": "2026-12-16T19:44:51.799Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/edital-n-edital-dvacad-fzea-26-2026-de-11-de-dezembro-de-2026-20261212134223062356562": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-12-15T07:00:06.676Z",
-  "tentativas": 1
+  "em": "2026-12-16T19:44:52.880Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/municipios/taboao-da-serra/edital-de-abertura-de-inscricoes-para-concurso-publico-camara-municipal-de-taboao-da-serra-sp-concurso-publico-01-2026-20261211315932142353996": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-12-15T07:00:07.703Z",
-  "tentativas": 1
+  "em": "2026-12-16T19:44:53.875Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/edital-atac-eel-usp-69-2026-2026121413422762358680": {
-  "cargos": [],
-  "vagas": null,
+  "cargos": [
+   {
+    "nome": "Professor Doutor - Materiais e Dispositivos Eletrônicos",
+    "vagas": 1
+   }
+  ],
+  "vagas": 1,
   "prova": null,
-  "metodo": "regras",
-  "em": "2026-12-15T07:00:08.931Z",
-  "tentativas": 1
+  "metodo": "ia",
+  "em": "2026-12-16T19:44:11.711Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/abertura-concurso-n-071-2026-202612141342213672358043": {
-  "cargos": [],
-  "vagas": null,
+  "cargos": [
+   {
+    "nome": "Professor Titular - Ciências Sociais Aplicadas",
+    "vagas": 1
+   }
+  ],
+  "vagas": 1,
   "prova": null,
-  "metodo": "regras",
-  "em": "2026-12-15T07:00:09.957Z",
-  "tentativas": 1
+  "metodo": "ia",
+  "em": "2026-12-16T19:44:36.405Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/abertura-concurso-n-075-2026-202612141342213672358150": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-12-15T07:00:10.986Z",
-  "tentativas": 1
+  "em": "2026-12-16T19:44:37.850Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/edital-fo-71-2026-concurso-de-professor-titular-20261214134222662358926": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-12-15T07:00:12.017Z",
-  "tentativas": 1
+  "em": "2026-12-16T19:44:38.810Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/abertura-concurso-n-45-2026-de-14-de-dezembro-de-2026-2026121413422193672358055": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-12-15T07:00:13.246Z",
-  "tentativas": 1
+  "em": "2026-12-16T19:44:39.895Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/abertura-concurso-n-076-2026-202612141342213672358179": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-12-15T07:00:14.277Z",
-  "tentativas": 1
+  "em": "2026-12-16T19:44:40.851Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/abertura-concurso-n-073-2026-202612141342213672358096": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-12-15T07:00:15.311Z",
-  "tentativas": 1
+  "em": "2026-12-16T19:44:41.850Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/abertura-concurso-n-074-2026-202612141342213672358131": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-12-15T07:00:16.344Z",
-  "tentativas": 1
+  "em": "2026-12-16T19:44:42.811Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/abertura-concurso-n-072-2026-202612141342213672358059": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-12-15T07:00:17.376Z",
-  "tentativas": 1
+  "em": "2026-12-16T19:44:43.766Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/edital-fo-72-2026-concurso-de-professor-titular-20261214134222662358941": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-12-15T07:00:18.406Z",
-  "tentativas": 1
+  "em": "2026-12-16T19:44:45.438Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/abertura-concurso-n-iqsc-usp-025-2026-de-14-de-dezembro-de-2026-2026121413422493672357800": {
   "cargos": [
@@ -5860,6 +5909,19 @@
   "prova": null,
   "metodo": "ia",
   "em": "2026-12-16T04:36:29.978Z",
+  "tentativas": 1
+ },
+ "https://arquivos-site.institutoaocp.org.br/publicacoes/90d9a9d7-e034-413c-828d-abe4d82489fb.pdf": {
+  "cargos": [],
+  "vagas": null,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-12-16T19:45:02.691Z",
+  "tentativas": 1
+ },
+ "https://diariooficial.abc.go.gov.br/portal/visualizacoes/pdf/7488/#e:7488/#p:54": {
+  "erro": "sem texto (PDF escaneado?)",
+  "em": "2026-12-16T19:45:03.840Z",
   "tentativas": 1
  }
 }

@@ -1,9 +1,9 @@
 [
  {
-  "testado_em": "2026-12-16T04:21:51.224Z",
+  "testado_em": "2026-12-16T19:29:06.894Z",
   "url": "https://api.queridodiario.org.br/gazettes?querystring=%22concurso%20p%C3%BAblico%22&published_since=2026-11-01&size=3&excerpt_size=300&number_of_excerpts=1",
   "status": 200,
-  "total": 1205,
+  "total": 1220,
   "exemplos": [
    {
     "cidade": "Adolfo",
@@ -29,10 +29,10 @@
   ]
  },
  {
-  "testado_em": "2026-12-16T04:21:58.350Z",
+  "testado_em": "2026-12-16T19:30:16.844Z",
   "url": "https://queridodiario.org.br/api/gazettes?querystring=%22concurso%20p%C3%BAblico%22&published_since=2026-11-01&size=3&excerpt_size=300&number_of_excerpts=1",
   "status": 200,
-  "total": 1205,
+  "total": 1220,
   "exemplos": [
    {
     "cidade": "Adolfo",
@@ -58,15 +58,15 @@
   ]
  },
  {
-  "testado_em": "2026-12-16T04:21:59.207Z",
+  "testado_em": "2026-12-16T19:30:56.691Z",
   "url": "https://api.queridodiario.ok.org.br/gazettes?querystring=%22concurso%20p%C3%BAblico%22&published_since=2026-11-01&size=3&excerpt_size=300&number_of_excerpts=1",
   "erro": "ERR_SSL_SSLV3_ALERT_HANDSHAKE_FAILURE"
  },
  {
-  "testado_em": "2026-12-16T04:21:59.389Z",
+  "testado_em": "2026-12-16T19:30:56.834Z",
   "url": "https://queridodiario.ok.org.br/api/gazettes?querystring=%22concurso%20p%C3%BAblico%22&published_since=2026-11-01&size=3&excerpt_size=300&number_of_excerpts=1",
   "status": 200,
-  "total": 1205,
+  "total": 1220,
   "exemplos": [
    {
     "cidade": "Adolfo",

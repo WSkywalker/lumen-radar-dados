@@ -4272,9 +4272,9 @@
   ],
   "vagas": 1,
   "prova": null,
-  "metodo": "ia",
-  "em": "2026-12-08T21:45:56.093Z",
-  "tentativas": 1
+  "metodo": "regras",
+  "em": "2026-12-17T02:09:10.372Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/abertura-concurso-fflch-flc-n-011-2026-2026120713422213672340076": {
   "cargos": [
@@ -4285,9 +4285,9 @@
   ],
   "vagas": 1,
   "prova": null,
-  "metodo": "ia",
-  "em": "2026-12-08T21:46:13.559Z",
-  "tentativas": 1
+  "metodo": "regras",
+  "em": "2026-12-17T02:09:11.332Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/abertura-concurso-fflch-flc-n-010-2026-2026120713422213672340061": {
   "cargos": [
@@ -4298,9 +4298,9 @@
   ],
   "vagas": 2,
   "prova": null,
-  "metodo": "ia",
-  "em": "2026-12-08T21:46:55.276Z",
-  "tentativas": 1
+  "metodo": "regras",
+  "em": "2026-12-17T02:09:12.303Z",
+  "tentativas": 2
  },
  "https://diofe.portal.ap.gov.br/portal/visualizacoes/pdf/10193/#e:10193/#p:17": {
   "erro": "sem texto (PDF escaneado?)",
@@ -4517,9 +4517,9 @@
   ],
   "vagas": 1,
   "prova": null,
-  "metodo": "ia",
-  "em": "2026-12-12T02:41:14.585Z",
-  "tentativas": 2
+  "metodo": "regras",
+  "em": "2026-12-17T02:09:06.148Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/abertura-concurso-n-38-2026-de-9-de-dezembro-de-2026-202612091342223672343972": {
   "cargos": [
@@ -4530,9 +4530,9 @@
   ],
   "vagas": 1,
   "prova": null,
-  "metodo": "ia",
-  "em": "2026-12-12T02:41:38.080Z",
-  "tentativas": 2
+  "metodo": "regras",
+  "em": "2026-12-17T02:09:07.225Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/executivo/universidade-estadual-paulista/edital-de-abertura-de-inscricoes-concurso-publico-n-218-2026-202612091344418162345797": {
   "cargos": [
@@ -4543,9 +4543,9 @@
   ],
   "vagas": 1,
   "prova": null,
-  "metodo": "ia",
-  "em": "2026-12-12T02:42:00.218Z",
-  "tentativas": 2
+  "metodo": "regras",
+  "em": "2026-12-17T02:09:08.452Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/abertura-concurso-n-39-2026-202612091342223672343987": {
   "cargos": [
@@ -4556,9 +4556,9 @@
   ],
   "vagas": 1,
   "prova": null,
-  "metodo": "ia",
-  "em": "2026-12-12T02:42:34.577Z",
-  "tentativas": 2
+  "metodo": "regras",
+  "em": "2026-12-17T02:09:09.409Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/executivo/universidade-estadual-paulista/edital-n-543-2026-de-9-de-dezembro-de-2026-abertura-de-inscricoes-20261209134445362345328": {
   "cargos": [
@@ -4965,28 +4965,186 @@
   "tentativas": 3
  },
  "https://cdn.cebraspe.org.br/concursos/PERICIA_OFICIAL_MA_26/arquivos/F257D3CCABAA4570C81B7CE65B0E80D2F9D9D1FCFE634D6B7C1E3BBC54B42BE9.pdf": {
-  "cargos": [],
-  "vagas": null,
+  "cargos": [
+   {
+    "nome": "Agente de Perícia Criminal – Especialidade: Generalista",
+    "vagas": 80
+   },
+   {
+    "nome": "Agente de Perícia Médico - Legal – Especialidade: Generalista",
+    "vagas": 80
+   },
+   {
+    "nome": "Médico Legista – Especialidade: Médico",
+    "vagas": 80
+   },
+   {
+    "nome": "Médico Legista – Especialidade: Psiquiatra",
+    "vagas": 5
+   },
+   {
+    "nome": "Médico Legista – Especialidade: Radiologista",
+    "vagas": 25
+   },
+   {
+    "nome": "Odontolegista – Especialidade: Odontólogo",
+    "vagas": 11
+   },
+   {
+    "nome": "Perito Criminal – Especialidade: Analista de Sistema, Engenheiro de Sistemas, Ba",
+    "vagas": 6
+   },
+   {
+    "nome": "Perito Criminal – Especialidade: Arquiteto",
+    "vagas": 5
+   },
+   {
+    "nome": "Perito Criminal – Especialidade: Assistente Social",
+    "vagas": 11
+   },
+   {
+    "nome": "Perito Criminal – Especialidade: Biólogo",
+    "vagas": 6
+   },
+   {
+    "nome": "Perito Criminal – Especialidade: Contador, Economista, Matemático",
+    "vagas": 8
+   },
+   {
+    "nome": "Perito Criminal – Especialidade: Engenheiro Agrônomo, Engenheiro Ambiental, Enge",
+    "vagas": 6
+   },
+   {
+    "nome": "Perito Criminal – Especialidade: Engenheiro Civil",
+    "vagas": 6
+   },
+   {
+    "nome": "Perito Criminal – Especialidade: Engenheiro Eletricista, Engenheiro Eletrônico, ",
+    "vagas": 6
+   },
+   {
+    "nome": "Perito Criminal – Especialidade: Engenheiro Mecânico, Engenheiro Mecatrônico",
+    "vagas": 6
+   },
+   {
+    "nome": "Perito Criminal – Especialidade: Farmacêutico, Biomédico",
+    "vagas": 6
+   },
+   {
+    "nome": "Perito Criminal – Especialidade: Físico",
+    "vagas": 6
+   },
+   {
+    "nome": "Perito Criminal – Especialidade: Fonoaudiólogo",
+    "vagas": 7
+   },
+   {
+    "nome": "Perito Criminal – Especialidade: Geólogo, Geógrafo",
+    "vagas": 5
+   },
+   {
+    "nome": "Perito Criminal – Especialidade: Médico Veterinário",
+    "vagas": 13
+   },
+   {
+    "nome": "Perito Criminal – Especialidade: Psicólogo",
+    "vagas": 11
+   },
+   {
+    "nome": "Perito Criminal – Especialidade: Químico, Químico Industrial, Engenheiro Químico",
+    "vagas": 6
+   }
+  ],
+  "vagas": 395,
   "prova": null,
-  "metodo": "regras",
-  "em": "2026-12-14T01:06:19.146Z",
-  "tentativas": 2
+  "metodo": "ia",
+  "em": "2026-12-17T02:08:21.791Z",
+  "tentativas": 3
  },
  "https://cdn.cebraspe.org.br/concursos/PF_25/arquivos/16B4BE4B74E9AAF75C64A2059B12669319FBF3A9273C06C79C6072F7AC069454.pdf": {
-  "cargos": [],
+  "cargos": [
+   {
+    "nome": "Delegado de Polícia Federal",
+    "vagas": null
+   },
+   {
+    "nome": "Perito Criminal Federal - Área 1: Contábil - Financeira",
+    "vagas": null
+   },
+   {
+    "nome": "Perito Criminal Federal - Área 2: Engenharia Elétrica/Eletrônica",
+    "vagas": null
+   },
+   {
+    "nome": "Perito Criminal Federal - Área 3: Informática Forense",
+    "vagas": null
+   },
+   {
+    "nome": "Perito Criminal Federal - Área 5: Geologia Forense",
+    "vagas": null
+   },
+   {
+    "nome": "Perito Criminal Federal - Área 7: Engenharia Civil",
+    "vagas": null
+   },
+   {
+    "nome": "Perito Criminal Federal - Área 11: Engenharia Cartográfica",
+    "vagas": null
+   },
+   {
+    "nome": "Perito Criminal Federal - Área 12: Medicina Legal",
+    "vagas": null
+   },
+   {
+    "nome": "Perito Criminal Federal - Área 16: Física Forense",
+    "vagas": null
+   },
+   {
+    "nome": "Perito Criminal Federal - Área 17: Engenharia de Minas",
+    "vagas": null
+   },
+   {
+    "nome": "Perito Criminal Federal - Área 19: Genética Forense",
+    "vagas": null
+   },
+   {
+    "nome": "Perito Criminal Federal - Área 20: Engenharia Ambiental",
+    "vagas": null
+   },
+   {
+    "nome": "Perito Criminal Federal - Área 21: Antropologia Forense",
+    "vagas": null
+   },
+   {
+    "nome": "Perito Criminal Federal - Área 22: Meio Ambiente",
+    "vagas": null
+   },
+   {
+    "nome": "Escrivão de Polícia Federal",
+    "vagas": null
+   },
+   {
+    "nome": "Agente de Polícia Federal",
+    "vagas": null
+   },
+   {
+    "nome": "Papiloscopista Policial Federal",
+    "vagas": null
+   }
+  ],
   "vagas": null,
   "prova": null,
-  "metodo": "regras",
-  "em": "2026-12-14T01:06:20.359Z",
-  "tentativas": 2
+  "metodo": "ia",
+  "em": "2026-12-17T02:08:43.668Z",
+  "tentativas": 3
  },
  "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/A030F3A507A49DFF6D9DBC1DAB08A2976A6A61D3E0715CA90A1EBCC35FBEDD61.pdf": {
   "cargos": [],
   "vagas": null,
   "prova": "2026-09-05",
   "metodo": "regras",
-  "em": "2026-12-14T01:06:21.251Z",
-  "tentativas": 2
+  "em": "2026-12-17T02:08:44.717Z",
+  "tentativas": 3
  },
  "https://cdn.cebraspe.org.br/concursos/PM_AL_26/arquivos/0C936C22C10E1FFA24889E80DBEDC85FB06BA86F3DD3B645A767CB80D9E17A7F.pdf": {
   "cargos": [],
@@ -5001,24 +5159,24 @@
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-12-14T01:06:22.123Z",
-  "tentativas": 2
+  "em": "2026-12-17T02:08:45.594Z",
+  "tentativas": 3
  },
  "https://cdn.cebraspe.org.br/concursos/PM_MA_26/arquivos/55ED07E38D2C967F87CE0B0A96BD0B63C11503459AC788C401A25D534AF98A38.pdf": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-12-14T01:06:23.272Z",
-  "tentativas": 2
+  "em": "2026-12-17T02:08:46.773Z",
+  "tentativas": 3
  },
  "https://cdn.cebraspe.org.br/concursos/PREF_PORTO_VELHO_26_PROCURADOR/arquivos/321B9EAB7B1F260D994CA944E5ED0BAEC1370FAC10770B613330265BE5A264D3.pdf": {
   "cargos": [],
   "vagas": null,
   "prova": "2026-06-21",
   "metodo": "regras",
-  "em": "2026-12-14T01:06:24.546Z",
-  "tentativas": 2
+  "em": "2026-12-17T02:08:48.008Z",
+  "tentativas": 3
  },
  "https://www.institutoaocp.org.br/concursos/725": {
   "cargos": [],
@@ -5213,32 +5371,32 @@
   "vagas": null,
   "prova": "2026-11-29",
   "metodo": "regras",
-  "em": "2026-12-14T01:06:25.692Z",
-  "tentativas": 1
+  "em": "2026-12-17T02:08:49.160Z",
+  "tentativas": 2
  },
  "https://cdn.cebraspe.org.br/concursos/SEAP_MA_26_ESPECIALISTA_ASSISTENTE/arquivos/2AD9FF6E260C6445CF3D832A7DE4E5609F4E8E685A47BEE53AED429DF3BD9DFF.pdf": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-12-14T01:06:26.956Z",
-  "tentativas": 1
+  "em": "2026-12-17T02:08:50.343Z",
+  "tentativas": 2
  },
  "https://cdn.cebraspe.org.br/concursos/SEAP_MA_26_INSPETOR_MONITOR/arquivos/F4128FEF48467ECD44F454AF1C39E7723829034486E0BE2BF1D1B803914B8742.pdf": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-12-14T01:06:28.199Z",
-  "tentativas": 1
+  "em": "2026-12-17T02:08:51.566Z",
+  "tentativas": 2
  },
  "https://cdn.cebraspe.org.br/concursos/SEDUC_AL_26/arquivos/4B33A8CFC5170B6860383DF65BD7FD2C00D698CB457BADA8F7A05083D64FBACF.pdf": {
   "cargos": [],
   "vagas": null,
   "prova": "2026-10-18",
   "metodo": "regras",
-  "em": "2026-12-14T01:06:29.670Z",
-  "tentativas": 1
+  "em": "2026-12-17T02:08:52.915Z",
+  "tentativas": 2
  },
  "https://cdn.cebraspe.org.br/concursos/SEFAZ_AL_26/arquivos/2B5730DDD358C0CDBDC1FB3C376F3E90E50A11D503FA6742A63289214E9CD983.pdf": {
   "cargos": [],
@@ -5253,16 +5411,16 @@
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-12-14T01:06:32.127Z",
-  "tentativas": 1
+  "em": "2026-12-17T02:08:53.817Z",
+  "tentativas": 2
  },
  "https://cdn.cebraspe.org.br/concursos/TC_DF_26_ANALISTA/arquivos/132841120D1767C91430042A81063E012CD5EDDBC11169982C8B711A9A932EBB.pdf": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-12-14T01:06:33.329Z",
-  "tentativas": 1
+  "em": "2026-12-17T02:08:54.984Z",
+  "tentativas": 2
  },
  "https://cdn.cebraspe.org.br/concursos/TCE_AC_26/arquivos/8384D11A6845FEBC73B179E59BEBB764046E268FD6FA7E51349F6B7BABED6943.pdf": {
   "cargos": [],
@@ -5277,24 +5435,24 @@
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-12-14T01:06:35.783Z",
-  "tentativas": 1
+  "em": "2026-12-17T02:08:56.213Z",
+  "tentativas": 2
  },
  "https://cdn.cebraspe.org.br/concursos/TCE_MS_25_CONSELHEIRO/arquivos/EA704310C3F62E24772926ADA0972466413CFEF3E5B0CF796B5BE77087FFFC67.pdf": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-12-14T01:06:36.614Z",
-  "tentativas": 1
+  "em": "2026-12-17T02:08:57.100Z",
+  "tentativas": 2
  },
  "https://cdn.cebraspe.org.br/concursos/TCU_25_AUFC/arquivos/1572BF109C591F19D954D227F600F6AC7C60709549C697A75A9624D3C1489E97.pdf": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-12-14T01:06:37.486Z",
-  "tentativas": 1
+  "em": "2026-12-17T02:08:57.965Z",
+  "tentativas": 2
  },
  "https://arquivos-site.institutoaocp.org.br/publicacoes/829460fe-d200-4218-8c64-ccad77a11f2f.pdf": {
   "cargos": [
@@ -5463,8 +5621,8 @@
   "vagas": 40,
   "prova": null,
   "metodo": "ia",
-  "em": "2026-12-15T06:59:52.369Z",
-  "tentativas": 1
+  "em": "2026-12-17T02:05:11.422Z",
+  "tentativas": 2
  },
  "https://cdn.cebraspe.org.br/concursos/AGSUS_26_SNF/arquivos/50B3F5258C111C1D240FC4E750F4A72B6392970FD8A3513790DEB533691BCFA9.pdf": {
   "cargos": [
@@ -5922,6 +6080,160 @@
  "https://diariooficial.abc.go.gov.br/portal/visualizacoes/pdf/7488/#e:7488/#p:54": {
   "erro": "sem texto (PDF escaneado?)",
   "em": "2026-12-16T19:45:03.840Z",
+  "tentativas": 1
+ },
+ "https://cdn.cebraspe.org.br/concursos/SES_DF_26_ESPECIALISTA/arquivos/1028DFC9A6E8A024E75FC207B2CB6634243946F77D55E8BBFFC948D0BC379162.pdf": {
+  "cargos": [
+   {
+    "nome": "ADMINISTRADOR",
+    "vagas": null
+   },
+   {
+    "nome": "ANALISTA DE SISTEMAS",
+    "vagas": null
+   },
+   {
+    "nome": "ASSISTENTE SOCIAL",
+    "vagas": null
+   },
+   {
+    "nome": "BIBLIOTECÁRIO",
+    "vagas": null
+   },
+   {
+    "nome": "BIÓLOGO",
+    "vagas": null
+   },
+   {
+    "nome": "BIOMÉDICO",
+    "vagas": null
+   },
+   {
+    "nome": "CONTADOR",
+    "vagas": null
+   },
+   {
+    "nome": "DIREITO E LEGISLAÇÃO",
+    "vagas": null
+   },
+   {
+    "nome": "ECONOMISTA",
+    "vagas": null
+   },
+   {
+    "nome": "EDUCADOR FÍSICO",
+    "vagas": null
+   },
+   {
+    "nome": "ESTATÍSTICO",
+    "vagas": null
+   },
+   {
+    "nome": "FARMACÊUTICO BIOQUÍMICO – FARMÁCIA",
+    "vagas": null
+   },
+   {
+    "nome": "FARMACÊUTICO BIOQUÍMICO – LABORATÓRIO",
+    "vagas": null
+   },
+   {
+    "nome": "FÍSICO – MEDICINA NUCLEAR",
+    "vagas": null
+   },
+   {
+    "nome": "FÍSICO – RADIODIAGNÓSTICO",
+    "vagas": null
+   },
+   {
+    "nome": "FÍSICO – RADIOTERAPIA",
+    "vagas": null
+   },
+   {
+    "nome": "FISIOTERAPEUTA",
+    "vagas": null
+   },
+   {
+    "nome": "FONOAUDIÓLOGO",
+    "vagas": null
+   },
+   {
+    "nome": "MÉDICO VETERINÁRIO",
+    "vagas": null
+   },
+   {
+    "nome": "NUTRICIONISTA",
+    "vagas": null
+   },
+   {
+    "nome": "PSICÓLOGO",
+    "vagas": null
+   },
+   {
+    "nome": "QUÍMICO",
+    "vagas": null
+   },
+   {
+    "nome": "TÉCNICO EM ASSUNTOS EDUCACIONAIS",
+    "vagas": null
+   },
+   {
+    "nome": "TÉCNICO EM COMUNICAÇÃO SOCIAL",
+    "vagas": null
+   },
+   {
+    "nome": "TERAPEUTA OCUPACIONAL",
+    "vagas": null
+   }
+  ],
+  "vagas": null,
+  "prova": null,
+  "metodo": "ia",
+  "em": "2026-12-17T02:04:48.727Z",
+  "tentativas": 1
+ },
+ "https://cdn.cebraspe.org.br/concursos/TJ_BA_25_NOTARIOS/arquivos/0329299B9EC46F692719E2BF96D2335C00FD337D8E8568ECBA3C4921654447A9.pdf": {
+  "cargos": [],
+  "vagas": null,
+  "prova": "2026-06-21",
+  "metodo": "regras",
+  "em": "2026-12-17T02:08:59.201Z",
+  "tentativas": 1
+ },
+ "https://www.cebraspe.org.br/concursos/TJ_MT_25_NOTARIOS": {
+  "erro": "sem texto (PDF escaneado?)",
+  "em": "2026-12-17T02:09:00.921Z",
+  "tentativas": 1
+ },
+ "https://cdn.cebraspe.org.br/concursos/TJ_RO_25_NOTARIOS/arquivos/9633968BA7CF843B97F0EA19208601578EE6096ECBB8B41E64BE7F658BAEE2C3.pdf": {
+  "cargos": [],
+  "vagas": null,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-12-17T02:09:01.810Z",
+  "tentativas": 1
+ },
+ "https://cdn.cebraspe.org.br/concursos/TJ_RR_25/arquivos/BC6CD5CD566C3B85071400DB6E5719CDD3C9EAA1CE5A6BC266E45A7FBCEF0F2D.pdf": {
+  "cargos": [],
+  "vagas": null,
+  "prova": "2025-12-06",
+  "metodo": "regras",
+  "em": "2026-12-17T02:09:03.008Z",
+  "tentativas": 1
+ },
+ "https://cdn.cebraspe.org.br/concursos/UNCISAL_26/arquivos/8C60CFA70621ECEF14906354366EE514D7B3C1E391DD0905BDCDDC2D52D6D2D6.pdf": {
+  "cargos": [],
+  "vagas": null,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-12-17T02:09:03.875Z",
+  "tentativas": 1
+ },
+ "https://cdn.cebraspe.org.br/concursos/UNE_AL_26/arquivos/20D5C3557B77C6BE58F78846648ECE0276C7904ED4D44344D778A08EF736BD0A.pdf": {
+  "cargos": [],
+  "vagas": null,
+  "prova": "2026-08-02",
+  "metodo": "regras",
+  "em": "2026-12-17T02:09:04.744Z",
   "tentativas": 1
  }
 }

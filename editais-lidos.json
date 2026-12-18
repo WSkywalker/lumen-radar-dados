@@ -5282,32 +5282,32 @@
   "vagas": null,
   "prova": "2026-11-29",
   "metodo": "regras",
-  "em": "2026-12-17T02:08:49.160Z",
-  "tentativas": 2
+  "em": "2026-12-18T16:14:17.956Z",
+  "tentativas": 3
  },
  "https://cdn.cebraspe.org.br/concursos/SEAP_MA_26_ESPECIALISTA_ASSISTENTE/arquivos/2AD9FF6E260C6445CF3D832A7DE4E5609F4E8E685A47BEE53AED429DF3BD9DFF.pdf": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-12-17T02:08:50.343Z",
-  "tentativas": 2
+  "em": "2026-12-18T16:14:19.104Z",
+  "tentativas": 3
  },
  "https://cdn.cebraspe.org.br/concursos/SEAP_MA_26_INSPETOR_MONITOR/arquivos/F4128FEF48467ECD44F454AF1C39E7723829034486E0BE2BF1D1B803914B8742.pdf": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-12-17T02:08:51.566Z",
-  "tentativas": 2
+  "em": "2026-12-18T16:14:20.264Z",
+  "tentativas": 3
  },
  "https://cdn.cebraspe.org.br/concursos/SEDUC_AL_26/arquivos/4B33A8CFC5170B6860383DF65BD7FD2C00D698CB457BADA8F7A05083D64FBACF.pdf": {
   "cargos": [],
   "vagas": null,
   "prova": "2026-10-18",
   "metodo": "regras",
-  "em": "2026-12-17T02:08:52.915Z",
-  "tentativas": 2
+  "em": "2026-12-18T16:14:22.140Z",
+  "tentativas": 3
  },
  "https://cdn.cebraspe.org.br/concursos/SEFAZ_AL_26/arquivos/2B5730DDD358C0CDBDC1FB3C376F3E90E50A11D503FA6742A63289214E9CD983.pdf": {
   "cargos": [],
@@ -5322,16 +5322,16 @@
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-12-17T02:08:53.817Z",
-  "tentativas": 2
+  "em": "2026-12-18T16:14:23.099Z",
+  "tentativas": 3
  },
  "https://cdn.cebraspe.org.br/concursos/TC_DF_26_ANALISTA/arquivos/132841120D1767C91430042A81063E012CD5EDDBC11169982C8B711A9A932EBB.pdf": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-12-17T02:08:54.984Z",
-  "tentativas": 2
+  "em": "2026-12-18T16:14:24.213Z",
+  "tentativas": 3
  },
  "https://cdn.cebraspe.org.br/concursos/TCE_AC_26/arquivos/8384D11A6845FEBC73B179E59BEBB764046E268FD6FA7E51349F6B7BABED6943.pdf": {
   "cargos": [],
@@ -5346,24 +5346,24 @@
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-12-17T02:08:56.213Z",
-  "tentativas": 2
+  "em": "2026-12-18T16:14:25.355Z",
+  "tentativas": 3
  },
  "https://cdn.cebraspe.org.br/concursos/TCE_MS_25_CONSELHEIRO/arquivos/EA704310C3F62E24772926ADA0972466413CFEF3E5B0CF796B5BE77087FFFC67.pdf": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-12-17T02:08:57.100Z",
-  "tentativas": 2
+  "em": "2026-12-18T16:14:26.285Z",
+  "tentativas": 3
  },
  "https://cdn.cebraspe.org.br/concursos/TCU_25_AUFC/arquivos/1572BF109C591F19D954D227F600F6AC7C60709549C697A75A9624D3C1489E97.pdf": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-12-17T02:08:57.965Z",
-  "tentativas": 2
+  "em": "2026-12-18T16:14:27.208Z",
+  "tentativas": 3
  },
  "https://arquivos-site.institutoaocp.org.br/publicacoes/829460fe-d200-4218-8c64-ccad77a11f2f.pdf": {
   "cargos": [
@@ -5531,9 +5531,9 @@
   ],
   "vagas": 40,
   "prova": null,
-  "metodo": "ia",
-  "em": "2026-12-17T02:05:11.422Z",
-  "tentativas": 2
+  "metodo": "regras",
+  "em": "2026-12-18T16:14:16.825Z",
+  "tentativas": 3
  },
  "https://cdn.cebraspe.org.br/concursos/AGSUS_26_SNF/arquivos/50B3F5258C111C1D240FC4E750F4A72B6392970FD8A3513790DEB533691BCFA9.pdf": {
   "cargos": [
@@ -5980,14 +5980,6 @@
   "em": "2026-12-17T16:11:33.474Z",
   "tentativas": 2
  },
- "https://arquivos-site.institutoaocp.org.br/publicacoes/90d9a9d7-e034-413c-828d-abe4d82489fb.pdf": {
-  "cargos": [],
-  "vagas": null,
-  "prova": null,
-  "metodo": "regras",
-  "em": "2026-12-18T01:00:53.974Z",
-  "tentativas": 2
- },
  "https://diariooficial.abc.go.gov.br/portal/visualizacoes/pdf/7488/#e:7488/#p:54": {
   "erro": "não baixou",
   "em": "2026-12-18T00:55:42.500Z",
@@ -6098,54 +6090,54 @@
   ],
   "vagas": null,
   "prova": null,
-  "metodo": "ia",
-  "em": "2026-12-17T02:04:48.727Z",
-  "tentativas": 1
+  "metodo": "regras",
+  "em": "2026-12-18T16:14:15.437Z",
+  "tentativas": 2
  },
  "https://cdn.cebraspe.org.br/concursos/TJ_BA_25_NOTARIOS/arquivos/0329299B9EC46F692719E2BF96D2335C00FD337D8E8568ECBA3C4921654447A9.pdf": {
   "cargos": [],
   "vagas": null,
   "prova": "2026-06-21",
   "metodo": "regras",
-  "em": "2026-12-17T02:08:59.201Z",
-  "tentativas": 1
+  "em": "2026-12-18T16:14:28.437Z",
+  "tentativas": 2
  },
  "https://www.cebraspe.org.br/concursos/TJ_MT_25_NOTARIOS": {
   "erro": "sem texto (PDF escaneado?)",
-  "em": "2026-12-17T02:09:00.921Z",
-  "tentativas": 1
+  "em": "2026-12-18T16:14:30.203Z",
+  "tentativas": 2
  },
  "https://cdn.cebraspe.org.br/concursos/TJ_RO_25_NOTARIOS/arquivos/9633968BA7CF843B97F0EA19208601578EE6096ECBB8B41E64BE7F658BAEE2C3.pdf": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-12-17T02:09:01.810Z",
-  "tentativas": 1
+  "em": "2026-12-18T16:14:31.135Z",
+  "tentativas": 2
  },
  "https://cdn.cebraspe.org.br/concursos/TJ_RR_25/arquivos/BC6CD5CD566C3B85071400DB6E5719CDD3C9EAA1CE5A6BC266E45A7FBCEF0F2D.pdf": {
   "cargos": [],
   "vagas": null,
   "prova": "2025-12-06",
   "metodo": "regras",
-  "em": "2026-12-17T02:09:03.008Z",
-  "tentativas": 1
+  "em": "2026-12-18T16:14:32.336Z",
+  "tentativas": 2
  },
  "https://cdn.cebraspe.org.br/concursos/UNCISAL_26/arquivos/8C60CFA70621ECEF14906354366EE514D7B3C1E391DD0905BDCDDC2D52D6D2D6.pdf": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-12-17T02:09:03.875Z",
-  "tentativas": 1
+  "em": "2026-12-18T16:14:33.276Z",
+  "tentativas": 2
  },
  "https://cdn.cebraspe.org.br/concursos/UNE_AL_26/arquivos/20D5C3557B77C6BE58F78846648ECE0276C7904ED4D44344D778A08EF736BD0A.pdf": {
   "cargos": [],
   "vagas": null,
   "prova": "2026-08-02",
   "metodo": "regras",
-  "em": "2026-12-17T02:09:04.744Z",
-  "tentativas": 1
+  "em": "2026-12-18T16:14:34.204Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/abertura-concurso-n-01-de-16-de-dezembro-de-2026-2026121613421133672364377": {
   "cargos": [
@@ -6187,6 +6179,196 @@
   "prova": "2026-12-20",
   "metodo": "regras",
   "em": "2026-12-18T01:00:52.636Z",
+  "tentativas": 1
+ },
+ "https://arquivos-site.institutoaocp.org.br/publicacoes/d7d326a2-6a67-452f-9e07-dd88a6f77b12.pdf": {
+  "cargos": [],
+  "vagas": null,
+  "prova": "2026-12-20",
+  "metodo": "regras",
+  "em": "2026-12-18T16:02:00.250Z",
+  "tentativas": 1
+ },
+ "https://doe.sp.gov.br/executivo/universidade-estadual-paulista/edital-n-548-de-17-de-dezembro-de-2026-20261217134445362369598": {
+  "cargos": [
+   {
+    "nome": "Assistente Administrativo II (Área de atuação: Acadêmica)",
+    "vagas": null
+   }
+  ],
+  "vagas": null,
+  "prova": null,
+  "metodo": "ia",
+  "em": "2026-12-18T16:04:19.547Z",
+  "tentativas": 1
+ },
+ "https://doe.sp.gov.br/empresarial/companhia-de-desenvolvimento-habitacional-e-urbano-do-estado-de-sao-paulo-cdhu/abertura-de-concurso-publico-2026121741562822368465": {
+  "cargos": [
+   {
+    "nome": "Técnico em Segurança do Trabalho",
+    "vagas": 1
+   },
+   {
+    "nome": "Técnico em Tecnologia da Informação",
+    "vagas": 2
+   },
+   {
+    "nome": "Advogado I",
+    "vagas": 9
+   },
+   {
+    "nome": "Analista Contábil I",
+    "vagas": 2
+   },
+   {
+    "nome": "Analista de Dados",
+    "vagas": 2
+   },
+   {
+    "nome": "Analista de Desenvolvimento Social e Urbano I",
+    "vagas": 13
+   },
+   {
+    "nome": "Analista de Planejamento de Operações",
+    "vagas": 3
+   },
+   {
+    "nome": "Analista de Planejamento e Políticas Públicas",
+    "vagas": 2
+   },
+   {
+    "nome": "Analista de Segurança da Informação",
+    "vagas": 2
+   },
+   {
+    "nome": "Analista de Tecnologia da Informação I",
+    "vagas": 6
+   },
+   {
+    "nome": "Arquiteto I",
+    "vagas": 24
+   },
+   {
+    "nome": "Assistente Social",
+    "vagas": 2
+   },
+   {
+    "nome": "Auditor I",
+    "vagas": 2
+   },
+   {
+    "nome": "Economista",
+    "vagas": 2
+   },
+   {
+    "nome": "Engenheiro I - Área: Engenharia Civil",
+    "vagas": 25
+   },
+   {
+    "nome": "Geólogo",
+    "vagas": 2
+   },
+   {
+    "nome": "Jornalista I",
+    "vagas": 1
+   }
+  ],
+  "vagas": 100,
+  "prova": null,
+  "metodo": "ia",
+  "em": "2026-12-18T16:04:56.239Z",
+  "tentativas": 1
+ },
+ "https://doe.sp.gov.br/municipios/tatui/edital-de-concurso-publico-n-02-2026-20261217316081142368414": {
+  "cargos": [],
+  "vagas": null,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-12-18T16:08:21.522Z",
+  "tentativas": 1
+ },
+ "https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/edital-dvacad-forp-058-2026-abertura-de-inscricoes-20261217134222862368582": {
+  "cargos": [
+   {
+    "nome": "Livre Docente - Estomatologia, Saúde Coletiva e Odontologia Legal",
+    "vagas": null
+   }
+  ],
+  "vagas": null,
+  "prova": null,
+  "metodo": "ia",
+  "em": "2026-12-18T16:08:51.863Z",
+  "tentativas": 1
+ },
+ "https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/edital-dvacad-forp-057-2026-abertura-de-inscricoes-20261217134222862368538": {
+  "cargos": [
+   {
+    "nome": "Livre Docente",
+    "vagas": null
+   }
+  ],
+  "vagas": null,
+  "prova": null,
+  "metodo": "ia",
+  "em": "2026-12-18T16:10:50.896Z",
+  "tentativas": 1
+ },
+ "https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/edital-dvacad-forp-059-2026-abertura-de-inscricoes-20261217134222862368617": {
+  "cargos": [
+   {
+    "nome": "Livre Docente - Departamento Biologia Básica e Oral",
+    "vagas": null
+   }
+  ],
+  "vagas": null,
+  "prova": null,
+  "metodo": "ia",
+  "em": "2026-12-18T16:14:04.996Z",
+  "tentativas": 1
+ },
+ "https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/edital-dvacad-forp-060-2026-abertura-de-inscricoes-20261217134222862368654": {
+  "cargos": [],
+  "vagas": null,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-12-18T16:14:06.600Z",
+  "tentativas": 1
+ },
+ "https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/edital-dvacad-forp-062-2026-abertura-de-inscricoes-20261217134222862368841": {
+  "cargos": [],
+  "vagas": null,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-12-18T16:14:07.631Z",
+  "tentativas": 1
+ },
+ "https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/edital-dvacad-forp-061-2026-abertura-de-inscricoes-20261217134222862368792": {
+  "cargos": [],
+  "vagas": null,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-12-18T16:14:08.667Z",
+  "tentativas": 1
+ },
+ "https://doe.sp.gov.br/municipios/capela-do-alto/abertura-de-concurso-publico-002-2026-2026121731119182367900": {
+  "cargos": [],
+  "vagas": null,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-12-18T16:14:09.739Z",
+  "tentativas": 1
+ },
+ "https://doe.sp.gov.br/municipios/capela-do-alto/abertura-de-concurso-publico-003-2026-2026121731119182367933": {
+  "cargos": [],
+  "vagas": null,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-12-18T16:14:10.754Z",
+  "tentativas": 1
+ },
+ "https://diariooficial.abc.go.gov.br/portal/visualizacoes/pdf/7492/#e:7492/#p:50": {
+  "erro": "sem texto (PDF escaneado?)",
+  "em": "2026-12-18T16:14:13.579Z",
   "tentativas": 1
  }
 }

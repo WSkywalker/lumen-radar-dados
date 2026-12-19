@@ -549,9 +549,9 @@
   ],
   "vagas": 1,
   "prova": null,
-  "metodo": "ia",
-  "em": "2026-11-25T04:40:38.357Z",
-  "tentativas": 2
+  "metodo": "regras",
+  "em": "2026-12-19T00:52:51.490Z",
+  "tentativas": 3
  },
  "https://www.iomat.mt.gov.br/portal/visualizacoes/pdf/19439/#e:19439/#p:78": {
   "erro": "sem texto (PDF escaneado?)",
@@ -1263,9 +1263,9 @@
   ],
   "vagas": 1,
   "prova": null,
-  "metodo": "ia",
-  "em": "2026-11-25T19:48:58.575Z",
-  "tentativas": 1
+  "metodo": "regras",
+  "em": "2026-12-19T00:52:57.090Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/universidade-estadual-paulista/edital-n-488-2026-de-10-de-novembro-de-2026-202611101344416162271854": {
   "cargos": [
@@ -1276,9 +1276,9 @@
   ],
   "vagas": 2,
   "prova": null,
-  "metodo": "ia",
-  "em": "2026-11-25T19:50:13.811Z",
-  "tentativas": 1
+  "metodo": "regras",
+  "em": "2026-12-19T00:52:59.353Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/universidade-estadual-paulista/edital-n-490-2026-de-9-de-novembro-de-2026-202611101344416162269054": {
   "cargos": [
@@ -1289,9 +1289,9 @@
   ],
   "vagas": 1,
   "prova": null,
-  "metodo": "ia",
-  "em": "2026-11-25T19:50:41.035Z",
-  "tentativas": 1
+  "metodo": "regras",
+  "em": "2026-12-19T00:53:00.456Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/universidade-estadual-paulista/edital-n-496-2026-de-10-de-novembro-de-2026-202611101344416162271943": {
   "cargos": [
@@ -1786,8 +1786,8 @@
   "vagas": 1,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-12-17T16:17:39.553Z",
-  "tentativas": 2
+  "em": "2026-12-19T00:52:49.403Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/executivo/universidade-estadual-paulista/comunicado-concurso-n-363-2026-20261125134441911662309479": {
   "cargos": [
@@ -1799,8 +1799,8 @@
   "vagas": 1,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-12-17T16:17:40.650Z",
-  "tentativas": 2
+  "em": "2026-12-19T00:52:50.355Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/executivo/secretaria-de-ciencia-tecnologia-e-inovacao/concurso-n-0302-de-4-de-novembro-de-2026-202611041314172742256663": {
   "cargos": [
@@ -3280,8 +3280,8 @@
   "vagas": 37,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-12-03T12:18:17.462Z",
-  "tentativas": 1
+  "em": "2026-12-19T00:52:54.437Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/secretaria-de-ciencia-tecnologia-e-inovacao/concurso-n-0801-de-3-de-dezembro-de-2026-202612031314172742334141": {
   "cargos": [
@@ -3374,8 +3374,8 @@
   "vagas": 1,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-12-17T16:17:21.241Z",
-  "tentativas": 2
+  "em": "2026-12-19T00:52:44.906Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/edital-ib-dvacad-24-2026-20261203134223562335301": {
   "cargos": [
@@ -3387,8 +3387,8 @@
   "vagas": 1,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-12-17T16:17:22.487Z",
-  "tentativas": 2
+  "em": "2026-12-19T00:52:46.008Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/executivo/secretaria-de-ciencia-tecnologia-e-inovacao/concurso-n-1301-de-3-de-dezembro-de-2026-202612031314172742334403": {
   "cargos": [
@@ -3417,8 +3417,8 @@
   "vagas": 1,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-12-17T16:17:23.520Z",
-  "tentativas": 2
+  "em": "2026-12-19T00:52:46.975Z",
+  "tentativas": 3
  },
  "https://diofe.portal.ap.gov.br/portal/visualizacoes/pdf/10191/#e:10191/#p:48": {
   "erro": "sem texto (PDF escaneado?)",
@@ -3439,9 +3439,9 @@
   ],
   "vagas": 1,
   "prova": null,
-  "metodo": "ia",
-  "em": "2026-12-04T11:27:46.793Z",
-  "tentativas": 1
+  "metodo": "regras",
+  "em": "2026-12-19T00:52:55.558Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/universidade-estadual-paulista/edital-n-151-2026-stgp-dtad-de-10-de-novembro-de-2026-processo-foa-n-672-2026-202611101344421162269980": {
   "cargos": [
@@ -3452,9 +3452,9 @@
   ],
   "vagas": 1,
   "prova": null,
-  "metodo": "ia",
-  "em": "2026-12-04T11:28:20.100Z",
-  "tentativas": 1
+  "metodo": "regras",
+  "em": "2026-12-19T00:52:58.251Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/secretaria-de-meio-ambiente-infraestrutura-e-logistica/edital-de-9-de-novembro-de-2026-2026110913311662266985": {
   "cargos": [],
@@ -3879,8 +3879,8 @@
   "vagas": 98,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-12-17T16:17:29.663Z",
-  "tentativas": 2
+  "em": "2026-12-19T00:52:48.422Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/executivo/secretaria-da-saude/abertura-concurso-n-39-2026-de-22-de-outubro-de-2026-202610221335223672225195": {
   "cargos": [
@@ -4113,8 +4113,8 @@
   "vagas": 1,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-12-17T16:17:07.119Z",
-  "tentativas": 2
+  "em": "2026-12-19T00:52:42.835Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/executivo/secretaria-de-ciencia-tecnologia-e-inovacao/concurso-n-1301-de-4-de-dezembro-de-2026-202612041314172742337497": {
   "cargos": [
@@ -4139,8 +4139,8 @@
   "vagas": 1,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-12-17T16:17:08.377Z",
-  "tentativas": 2
+  "em": "2026-12-19T00:52:43.941Z",
+  "tentativas": 3
  },
  "https://diariooficial.abc.go.gov.br/portal/visualizacoes/pdf/7473/#e:7473/#p:60": {
   "erro": "sem texto (PDF escaneado?)",
@@ -4184,8 +4184,8 @@
   "vagas": 1,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-12-17T02:09:10.372Z",
-  "tentativas": 2
+  "em": "2026-12-19T00:52:39.670Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/abertura-concurso-fflch-flc-n-011-2026-2026120713422213672340076": {
   "cargos": [
@@ -4197,8 +4197,8 @@
   "vagas": 1,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-12-17T02:09:11.332Z",
-  "tentativas": 2
+  "em": "2026-12-19T00:52:40.639Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/abertura-concurso-fflch-flc-n-010-2026-2026120713422213672340061": {
   "cargos": [
@@ -4210,8 +4210,8 @@
   "vagas": 2,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-12-17T02:09:12.303Z",
-  "tentativas": 2
+  "em": "2026-12-19T00:52:41.607Z",
+  "tentativas": 3
  },
  "https://diofe.portal.ap.gov.br/portal/visualizacoes/pdf/10193/#e:10193/#p:17": {
   "erro": "sem texto (PDF escaneado?)",
@@ -5817,9 +5817,9 @@
   ],
   "vagas": 2,
   "prova": null,
-  "metodo": "ia",
-  "em": "2026-12-17T16:15:47.236Z",
-  "tentativas": 2
+  "metodo": "regras",
+  "em": "2026-12-19T00:52:36.617Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/executivo/secretaria-da-fazenda-e-planejamento/edital-n-08-de-14-de-dezembro-de-2026-2026121413262162358511": {
   "cargos": [
@@ -5831,8 +5831,8 @@
   "vagas": null,
   "prova": null,
   "metodo": "ia",
-  "em": "2026-12-17T16:13:40.450Z",
-  "tentativas": 2
+  "em": "2026-12-19T00:52:25.384Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/abertura-concurso-n-070-2026-202612141342213672358018": {
   "cargos": [
@@ -5843,9 +5843,9 @@
   ],
   "vagas": 1,
   "prova": null,
-  "metodo": "ia",
-  "em": "2026-12-17T16:17:00.371Z",
-  "tentativas": 2
+  "metodo": "regras",
+  "em": "2026-12-19T00:52:37.595Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/municipios/nipoa/aviso-de-abertura-de-inscricoes-concurso-publico-n-02-2026-20261214313711242357845": {
   "cargos": [
@@ -5898,8 +5898,8 @@
   "vagas": 1,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-12-17T16:17:01.977Z",
-  "tentativas": 2
+  "em": "2026-12-19T00:52:38.695Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/abertura-concurso-n-iqsc-usp-026-2026-de-15-de-dezembro-de-2026-2026121513422493672361155": {
   "cargos": [
@@ -5910,9 +5910,9 @@
   ],
   "vagas": 1,
   "prova": null,
-  "metodo": "ia",
-  "em": "2026-12-17T16:14:50.055Z",
-  "tentativas": 2
+  "metodo": "regras",
+  "em": "2026-12-19T00:52:34.288Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/edital-dvacad-056-2026-de-15-de-dezembro-de-2026-20261215134224462362098": {
   "cargos": [
@@ -5923,62 +5923,102 @@
   ],
   "vagas": 1,
   "prova": null,
-  "metodo": "ia",
-  "em": "2026-12-17T16:15:14.715Z",
-  "tentativas": 2
+  "metodo": "regras",
+  "em": "2026-12-19T00:52:35.645Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/abertura-concurso-fflch-n-001-2027-de-15-de-dezembro-de-2026-2026121513422213672360213": {
   "cargos": [
    {
-    "nome": "Antropologia",
+    "nome": "Livre Docente - Teoria Antropológica: Significado e Poder",
     "vagas": null
    },
    {
-    "nome": "Ciência Política",
+    "nome": "Livre Docente - Constitucionalismo, Democracia e Instituições de Justiça",
     "vagas": null
    },
    {
-    "nome": "Filosofia",
+    "nome": "Livre Docente - Lógica e Filosofia da Lógica",
     "vagas": null
    },
    {
-    "nome": "Geografia",
+    "nome": "Livre Docente - Geografia",
     "vagas": null
    },
    {
-    "nome": "História",
+    "nome": "Livre Docente - História Ibérica",
     "vagas": null
    },
    {
-    "nome": "Letras Clássicas e Vernáculas",
+    "nome": "Livre Docente - História do Brasil Império",
     "vagas": null
    },
    {
-    "nome": "Letras Modernas",
+    "nome": "Livre Docente - Teoria e Metodologia de História (Teoria de História B)",
     "vagas": null
    },
    {
-    "nome": "Letras Orientais",
+    "nome": "Livre Docente - História Antiga",
     "vagas": null
    },
    {
-    "nome": "Linguística",
+    "nome": "Livre Docente - História do Brasil Colonial",
     "vagas": null
    },
    {
-    "nome": "Sociologia",
+    "nome": "Livre Docente - Filologia e Língua Portuguesa (Filologia Portuguesa)",
     "vagas": null
    },
    {
-    "nome": "Teoria Literária e Literatura Comparada",
+    "nome": "Livre Docente - Literatura Hispano-Americana",
+    "vagas": null
+   },
+   {
+    "nome": "Livre Docente - Literatura Italiana",
+    "vagas": null
+   },
+   {
+    "nome": "Livre Docente - História e Cultura Árabe",
+    "vagas": null
+   },
+   {
+    "nome": "Livre Docente - Língua Japonesa Clássica",
+    "vagas": null
+   },
+   {
+    "nome": "Livre Docente - Estudos sobre a língua japonesa e seu ensino",
+    "vagas": null
+   },
+   {
+    "nome": "Livre Docente - Historiografia Linguística",
+    "vagas": null
+   },
+   {
+    "nome": "Livre Docente - Sociologia das Desigualdades Raciais",
+    "vagas": null
+   },
+   {
+    "nome": "Livre Docente - Classes Sociais, Gosto e Estilos de Vida",
+    "vagas": null
+   },
+   {
+    "nome": "Livre Docente - Sociologia",
+    "vagas": null
+   },
+   {
+    "nome": "Livre Docente - Sociologia brasileira do sindicalismo",
+    "vagas": null
+   },
+   {
+    "nome": "Livre Docente - Teoria Literária e Literatura Comparada: Poesia, Pintura e Socie",
     "vagas": null
    }
   ],
   "vagas": null,
   "prova": null,
   "metodo": "ia",
-  "em": "2026-12-17T16:11:33.474Z",
-  "tentativas": 2
+  "em": "2026-12-19T00:50:34.494Z",
+  "tentativas": 3
  },
  "https://diariooficial.abc.go.gov.br/portal/visualizacoes/pdf/7488/#e:7488/#p:54": {
   "erro": "não baixou",
@@ -6142,6 +6182,23 @@
  "https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/abertura-concurso-n-01-de-16-de-dezembro-de-2026-2026121613421133672364377": {
   "cargos": [
    {
+    "nome": "Livre-Docente - Entomologia",
+    "vagas": null
+   },
+   {
+    "nome": "Livre-Docente - Museologia em Ciências",
+    "vagas": null
+   }
+  ],
+  "vagas": null,
+  "prova": null,
+  "metodo": "ia",
+  "em": "2026-12-19T00:48:13.895Z",
+  "tentativas": 2
+ },
+ "https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/abertura-edital-ep-concursos-n-214-2026-livre-docencia-202612161342293672364973": {
+  "cargos": [
+   {
     "nome": "Livre Docente",
     "vagas": null
    }
@@ -6149,21 +6206,8 @@
   "vagas": null,
   "prova": null,
   "metodo": "ia",
-  "em": "2026-12-17T16:14:08.575Z",
-  "tentativas": 1
- },
- "https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/abertura-edital-ep-concursos-n-214-2026-livre-docencia-202612161342293672364973": {
-  "cargos": [
-   {
-    "nome": "Livre Docente junto aos diversos Departamentos da Escola Politécnica da USP",
-    "vagas": null
-   }
-  ],
-  "vagas": null,
-  "prova": null,
-  "metodo": "ia",
-  "em": "2026-12-17T16:14:32.779Z",
-  "tentativas": 1
+  "em": "2026-12-19T00:49:19.389Z",
+  "tentativas": 2
  },
  "https://arquivos-site.institutoaocp.org.br/publicacoes/7ec33494-04e2-4935-a04c-91e7f587e354.pdf": {
   "cargos": [],
@@ -6369,6 +6413,40 @@
  "https://diariooficial.abc.go.gov.br/portal/visualizacoes/pdf/7492/#e:7492/#p:50": {
   "erro": "sem texto (PDF escaneado?)",
   "em": "2026-12-18T16:14:13.579Z",
+  "tentativas": 1
+ },
+ "https://cdn.cebraspe.org.br/concursos/PC_TO_26_DELEGADO/arquivos/20F85C2861FDA6790000B75AB78FB5EB2F52852F2C4A79DD9485CB5CF670254D.pdf": {
+  "cargos": [
+   {
+    "nome": "Delegado de Polícia Civil",
+    "vagas": 69
+   }
+  ],
+  "vagas": 69,
+  "prova": null,
+  "metodo": "ia",
+  "em": "2026-12-19T00:52:28.908Z",
+  "tentativas": 1
+ },
+ "https://cdn.cebraspe.org.br/concursos/PC_TO_26_OFICIAL/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf": {
+  "cargos": [
+   {
+    "nome": "Oficial Investigador de Polícia Civil",
+    "vagas": 323
+   }
+  ],
+  "vagas": 323,
+  "prova": null,
+  "metodo": "ia",
+  "em": "2026-12-19T00:52:31.502Z",
+  "tentativas": 1
+ },
+ "https://cdn.cebraspe.org.br/concursos/PC_TO_26_PERITO/arquivos/6BD799F3624F0A60B59873FC1C2865080DB1E698A6038F25831F5775C44EFD89.pdf": {
+  "cargos": [],
+  "vagas": null,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-12-19T00:52:32.779Z",
   "tentativas": 1
  }
 }

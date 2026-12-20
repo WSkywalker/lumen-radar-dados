@@ -1264,8 +1264,8 @@
   "vagas": 1,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-12-19T00:52:57.090Z",
-  "tentativas": 2
+  "em": "2026-12-20T15:33:41.601Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/executivo/universidade-estadual-paulista/edital-n-488-2026-de-10-de-novembro-de-2026-202611101344416162271854": {
   "cargos": [
@@ -1277,8 +1277,8 @@
   "vagas": 2,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-12-19T00:52:59.353Z",
-  "tentativas": 2
+  "em": "2026-12-20T15:33:43.965Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/executivo/universidade-estadual-paulista/edital-n-490-2026-de-9-de-novembro-de-2026-202611101344416162269054": {
   "cargos": [
@@ -1290,8 +1290,8 @@
   "vagas": 1,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-12-19T00:53:00.456Z",
-  "tentativas": 2
+  "em": "2026-12-20T15:33:45.139Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/executivo/universidade-estadual-paulista/edital-n-496-2026-de-10-de-novembro-de-2026-202611101344416162271943": {
   "cargos": [
@@ -1303,8 +1303,8 @@
   "vagas": 1,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-12-19T15:20:01.200Z",
-  "tentativas": 2
+  "em": "2026-12-20T15:33:46.305Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/executivo/universidade-estadual-paulista/edital-n-489-2026-de-9-de-novembro-de-2026-202611101344416162269041": {
   "cargos": [
@@ -2426,8 +2426,8 @@
   "vagas": 4,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-12-19T15:20:21.981Z",
-  "tentativas": 2
+  "em": "2026-12-20T15:33:49.641Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/abertura-concurso-edital-dvacad-fm-214-2026-2026102313422223672231458": {
   "cargos": [
@@ -3280,8 +3280,8 @@
   "vagas": 37,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-12-19T00:52:54.437Z",
-  "tentativas": 2
+  "em": "2026-12-20T15:33:38.830Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/executivo/secretaria-de-ciencia-tecnologia-e-inovacao/concurso-n-0801-de-3-de-dezembro-de-2026-202612031314172742334141": {
   "cargos": [
@@ -3440,8 +3440,8 @@
   "vagas": 1,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-12-19T00:52:55.558Z",
-  "tentativas": 2
+  "em": "2026-12-20T15:33:40.023Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/executivo/universidade-estadual-paulista/edital-n-151-2026-stgp-dtad-de-10-de-novembro-de-2026-processo-foa-n-672-2026-202611101344421162269980": {
   "cargos": [
@@ -3453,16 +3453,16 @@
   "vagas": 1,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-12-19T00:52:58.251Z",
-  "tentativas": 2
+  "em": "2026-12-20T15:33:42.798Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/executivo/secretaria-de-meio-ambiente-infraestrutura-e-logistica/edital-de-9-de-novembro-de-2026-2026110913311662266985": {
   "cargos": [],
   "vagas": 84,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-12-19T15:20:06.621Z",
-  "tentativas": 2
+  "em": "2026-12-20T15:33:47.303Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/executivo/secretaria-de-meio-ambiente-infraestrutura-e-logistica/edital-n-01-2026-2026110913311162268742": {
   "cargos": [
@@ -3486,8 +3486,8 @@
   "vagas": 23,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-12-19T15:20:07.801Z",
-  "tentativas": 2
+  "em": "2026-12-20T15:33:48.469Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/executivo/universidade-estadual-paulista/edital-n-279-2026-stgp-feb-abertura-de-inscricoes-2026110613444521662262727": {
   "cargos": [
@@ -6182,19 +6182,15 @@
  "https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/abertura-concurso-n-01-de-16-de-dezembro-de-2026-2026121613421133672364377": {
   "cargos": [
    {
-    "nome": "Livre-Docente - Entomologia",
-    "vagas": null
-   },
-   {
-    "nome": "Livre-Docente - Museologia em Ciências",
+    "nome": "Livre Docente",
     "vagas": null
    }
   ],
   "vagas": null,
   "prova": null,
   "metodo": "ia",
-  "em": "2026-12-19T00:48:13.895Z",
-  "tentativas": 2
+  "em": "2026-12-20T15:27:58.785Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/abertura-edital-ep-concursos-n-214-2026-livre-docencia-202612161342293672364973": {
   "cargos": [
@@ -6206,8 +6202,8 @@
   "vagas": null,
   "prova": null,
   "metodo": "ia",
-  "em": "2026-12-19T00:49:19.389Z",
-  "tentativas": 2
+  "em": "2026-12-20T15:29:00.307Z",
+  "tentativas": 3
  },
  "https://arquivos-site.institutoaocp.org.br/publicacoes/7ec33494-04e2-4935-a04c-91e7f587e354.pdf": {
   "cargos": [],
@@ -6222,8 +6218,8 @@
   "vagas": null,
   "prova": "2026-12-20",
   "metodo": "regras",
-  "em": "2026-12-19T15:12:05.058Z",
-  "tentativas": 2
+  "em": "2026-12-20T15:29:04.226Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/executivo/universidade-estadual-paulista/edital-n-548-de-17-de-dezembro-de-2026-20261217134445362369598": {
   "cargos": [
@@ -6557,8 +6553,8 @@
   "vagas": 69,
   "prova": null,
   "metodo": "ia",
-  "em": "2026-12-19T00:52:28.908Z",
-  "tentativas": 1
+  "em": "2026-12-20T15:32:13.944Z",
+  "tentativas": 2
  },
  "https://cdn.cebraspe.org.br/concursos/PC_TO_26_OFICIAL/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf": {
   "cargos": [
@@ -6570,16 +6566,16 @@
   "vagas": 323,
   "prova": null,
   "metodo": "ia",
-  "em": "2026-12-19T00:52:31.502Z",
-  "tentativas": 1
+  "em": "2026-12-20T15:33:31.284Z",
+  "tentativas": 2
  },
  "https://cdn.cebraspe.org.br/concursos/PC_TO_26_PERITO/arquivos/6BD799F3624F0A60B59873FC1C2865080DB1E698A6038F25831F5775C44EFD89.pdf": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-12-19T00:52:32.779Z",
-  "tentativas": 1
+  "em": "2026-12-20T15:33:32.861Z",
+  "tentativas": 2
  },
  "https://arquivos-site.institutoaocp.org.br/publicacoes/3c16dc2e-219a-41dd-b403-39d33b627b2b.pdf": {
   "cargos": [
@@ -6604,16 +6600,16 @@
  },
  "https://diofe.portal.ap.gov.br/portal/visualizacoes/pdf/10206/#e:10206/#p:57": {
   "erro": "sem texto (PDF escaneado?)",
-  "em": "2026-12-19T15:13:19.777Z",
-  "tentativas": 1
+  "em": "2026-12-20T15:26:07.583Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/secretaria-de-meio-ambiente-infraestrutura-e-logistica/edital-n-04-2026-de-18-de-dezembro-de-2026-20261218133112362371255": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-12-19T15:16:43.581Z",
-  "tentativas": 1
+  "em": "2026-12-20T15:33:35.855Z",
+  "tentativas": 2
  },
  "https://diofe.portal.ap.gov.br/portal/visualizacoes/pdf/10207/#e:10207/#p:3": {
   "erro": "sem texto (PDF escaneado?)",

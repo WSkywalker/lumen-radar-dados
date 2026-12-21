@@ -6224,15 +6224,15 @@
  "https://doe.sp.gov.br/executivo/universidade-estadual-paulista/edital-n-548-de-17-de-dezembro-de-2026-20261217134445362369598": {
   "cargos": [
    {
-    "nome": "Assistente Administrativo II (Área de atuação: Acadêmica)",
+    "nome": "Assistente Administrativo II",
     "vagas": null
    }
   ],
   "vagas": null,
   "prova": null,
   "metodo": "ia",
-  "em": "2026-12-20T00:11:16.450Z",
-  "tentativas": 2
+  "em": "2026-12-21T00:36:36.611Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/empresarial/companhia-de-desenvolvimento-habitacional-e-urbano-do-estado-de-sao-paulo-cdhu/abertura-de-concurso-publico-2026121741562822368465": {
   "cargos": [
@@ -6308,13 +6308,13 @@
   "vagas": 100,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-12-20T00:19:06.555Z",
-  "tentativas": 2
+  "em": "2026-12-21T00:37:49.922Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/municipios/tatui/edital-de-concurso-publico-n-02-2026-20261217316081142368414": {
   "cargos": [
    {
-    "nome": "ANALISTA DE PLANEJAMENTO ORÇAMENTÁRIO e FINANCEIRO",
+    "nome": "ANALISTA DE PLANEJAMENTO ORÇAMENTÁRIO E FINANCEIRO",
     "vagas": null
    },
    {
@@ -6433,34 +6433,34 @@
   "vagas": null,
   "prova": null,
   "metodo": "ia",
-  "em": "2026-12-20T00:12:02.340Z",
-  "tentativas": 2
+  "em": "2026-12-21T00:37:06.610Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/edital-dvacad-forp-058-2026-abertura-de-inscricoes-20261217134222862368582": {
   "cargos": [
    {
-    "nome": "Livre Docente",
+    "nome": "Livre Docente - Departamento de Estomatologia, Saúde Coletiva e Odontologia Lega",
     "vagas": null
    }
   ],
   "vagas": null,
   "prova": null,
   "metodo": "ia",
-  "em": "2026-12-20T00:13:02.262Z",
-  "tentativas": 2
+  "em": "2026-12-21T00:37:23.508Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/edital-dvacad-forp-057-2026-abertura-de-inscricoes-20261217134222862368538": {
   "cargos": [
    {
-    "nome": "Livre Docente",
+    "nome": "Livre Docente junto ao Departamento Clínica Infantil",
     "vagas": null
    }
   ],
   "vagas": null,
   "prova": null,
   "metodo": "ia",
-  "em": "2026-12-20T00:15:42.663Z",
-  "tentativas": 2
+  "em": "2026-12-21T00:37:34.626Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/edital-dvacad-forp-059-2026-abertura-de-inscricoes-20261217134222862368617": {
   "cargos": [
@@ -6472,8 +6472,8 @@
   "vagas": null,
   "prova": null,
   "metodo": "ia",
-  "em": "2026-12-20T00:16:46.135Z",
-  "tentativas": 2
+  "em": "2026-12-21T00:37:39.365Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/edital-dvacad-forp-060-2026-abertura-de-inscricoes-20261217134222862368654": {
   "cargos": [
@@ -6485,63 +6485,55 @@
   "vagas": null,
   "prova": null,
   "metodo": "ia",
-  "em": "2026-12-20T00:17:10.628Z",
-  "tentativas": 2
+  "em": "2026-12-21T00:37:41.010Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/edital-dvacad-forp-062-2026-abertura-de-inscricoes-20261217134222862368841": {
   "cargos": [
    {
-    "nome": "Cirurgia e Traumatologia Buco-Maxilo-Facial",
-    "vagas": null
-   },
-   {
-    "nome": "Periodontia",
-    "vagas": null
-   },
-   {
-    "nome": "Implantodontia",
+    "nome": "Livre Docente junto ao Departamento de Cirurgia e Traumatologia Buco-Maxilo-Faci",
     "vagas": null
    }
   ],
   "vagas": null,
   "prova": null,
   "metodo": "ia",
-  "em": "2026-12-20T00:18:48.275Z",
-  "tentativas": 2
+  "em": "2026-12-21T00:37:42.744Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/edital-dvacad-forp-061-2026-abertura-de-inscricoes-20261217134222862368792": {
   "cargos": [
    {
-    "nome": "Livre Docente junto ao Departamento de Materiais Dentários e Prótese",
+    "nome": "Livre Docente - Departamento de Materiais Dentários e Prótese",
     "vagas": null
    }
   ],
   "vagas": null,
   "prova": null,
   "metodo": "ia",
-  "em": "2026-12-20T00:18:50.312Z",
-  "tentativas": 2
+  "em": "2026-12-21T00:37:44.516Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/municipios/capela-do-alto/abertura-de-concurso-publico-002-2026-2026121731119182367900": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-12-20T00:18:51.255Z",
-  "tentativas": 2
+  "em": "2026-12-21T00:37:45.468Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/municipios/capela-do-alto/abertura-de-concurso-publico-003-2026-2026121731119182367933": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-12-20T00:18:52.203Z",
-  "tentativas": 2
+  "em": "2026-12-21T00:37:46.418Z",
+  "tentativas": 3
  },
  "https://diariooficial.abc.go.gov.br/portal/visualizacoes/pdf/7492/#e:7492/#p:50": {
-  "erro": "não baixou",
-  "em": "2026-12-20T00:19:03.499Z",
-  "tentativas": 2
+  "erro": "sem texto (PDF escaneado?)",
+  "em": "2026-12-21T00:37:48.974Z",
+  "tentativas": 3
  },
  "https://cdn.cebraspe.org.br/concursos/PC_TO_26_DELEGADO/arquivos/20F85C2861FDA6790000B75AB78FB5EB2F52852F2C4A79DD9485CB5CF670254D.pdf": {
   "cargos": [
@@ -6613,7 +6605,7 @@
  },
  "https://diofe.portal.ap.gov.br/portal/visualizacoes/pdf/10207/#e:10207/#p:3": {
   "erro": "sem texto (PDF escaneado?)",
-  "em": "2026-12-20T00:19:05.334Z",
-  "tentativas": 1
+  "em": "2026-12-21T00:33:23.180Z",
+  "tentativas": 2
  }
 }

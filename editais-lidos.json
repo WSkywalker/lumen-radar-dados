@@ -6545,8 +6545,8 @@
   "vagas": 69,
   "prova": null,
   "metodo": "ia",
-  "em": "2026-12-20T15:32:13.944Z",
-  "tentativas": 2
+  "em": "2026-12-21T19:20:42.530Z",
+  "tentativas": 3
  },
  "https://cdn.cebraspe.org.br/concursos/PC_TO_26_OFICIAL/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf": {
   "cargos": [
@@ -6558,16 +6558,53 @@
   "vagas": 323,
   "prova": null,
   "metodo": "ia",
-  "em": "2026-12-20T15:33:31.284Z",
-  "tentativas": 2
+  "em": "2026-12-21T19:22:02.272Z",
+  "tentativas": 3
  },
  "https://cdn.cebraspe.org.br/concursos/PC_TO_26_PERITO/arquivos/6BD799F3624F0A60B59873FC1C2865080DB1E698A6038F25831F5775C44EFD89.pdf": {
-  "cargos": [],
-  "vagas": null,
+  "cargos": [
+   {
+    "nome": "Perito Oficial de Polícia Civil – Área 1 (Ciências Contábeis ou Ciências Econômi",
+    "vagas": 2
+   },
+   {
+    "nome": "Perito Oficial de Polícia Civil – Área 2 (Engenharias Elétrica, Eletrônica, de R",
+    "vagas": 3
+   },
+   {
+    "nome": "Perito Oficial de Polícia Civil – Área 3 (Análise de Sistemas, Ciências da Compu",
+    "vagas": 4
+   },
+   {
+    "nome": "Perito Oficial de Polícia Civil – Área 4 (Engenharia Agronômica, Agronomia, Medi",
+    "vagas": 3
+   },
+   {
+    "nome": "Perito Oficial de Polícia Civil – Área 5 (Engenharia de Tráfego, Educação e Gest",
+    "vagas": 2
+   },
+   {
+    "nome": "Perito Oficial de Polícia Civil – Área 6 (Engenharia Química, Engenharia de Alim",
+    "vagas": 2
+   },
+   {
+    "nome": "Perito Oficial de Polícia Civil – Área 7 (Engenharia Civil ou Arquitetura)",
+    "vagas": 3
+   },
+   {
+    "nome": "Perito Oficial de Polícia Civil – Área 11 (Fonoaudiologia)",
+    "vagas": 1
+   },
+   {
+    "nome": "Perito Oficial de Polícia Civil – Área 14 (Medicina Legal)",
+    "vagas": 40
+   }
+  ],
+  "vagas": 60,
   "prova": null,
-  "metodo": "regras",
-  "em": "2026-12-20T15:33:32.861Z",
-  "tentativas": 2
+  "metodo": "ia",
+  "em": "2026-12-21T19:23:37.068Z",
+  "tentativas": 3
  },
  "https://arquivos-site.institutoaocp.org.br/publicacoes/3c16dc2e-219a-41dd-b403-39d33b627b2b.pdf": {
   "cargos": [
@@ -6592,20 +6629,210 @@
  },
  "https://diofe.portal.ap.gov.br/portal/visualizacoes/pdf/10206/#e:10206/#p:57": {
   "erro": "sem texto (PDF escaneado?)",
-  "em": "2026-12-20T15:26:07.583Z",
-  "tentativas": 2
+  "em": "2026-12-21T19:17:15.169Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/executivo/secretaria-de-meio-ambiente-infraestrutura-e-logistica/edital-n-04-2026-de-18-de-dezembro-de-2026-20261218133112362371255": {
-  "cargos": [],
-  "vagas": null,
+  "cargos": [
+   {
+    "nome": "Agroecologia e manejo sustentável: I - Agroecologia",
+    "vagas": 5
+   },
+   {
+    "nome": "Agroecologia e manejo sustentável: II - Sistemas Agroflorestais",
+    "vagas": 1
+   },
+   {
+    "nome": "Algas e cianobactérias de águas continentais",
+    "vagas": 1
+   },
+   {
+    "nome": "Algas marinhas",
+    "vagas": 1
+   },
+   {
+    "nome": "Anatomia e identificação de madeira",
+    "vagas": 2
+   },
+   {
+    "nome": "Anatomia ecológica vegetal",
+    "vagas": 2
+   },
+   {
+    "nome": "Biodiversidade animal",
+    "vagas": 2
+   },
+   {
+    "nome": "Bioeconomia",
+    "vagas": 2
+   },
+   {
+    "nome": "Bioinformática aplicada à biodiversidade",
+    "vagas": 2
+   },
+   {
+    "nome": "Bioprospecção e fitoquímica",
+    "vagas": 2
+   },
+   {
+    "nome": "Biorremediação",
+    "vagas": 3
+   },
+   {
+    "nome": "Biotecnologia vegetal",
+    "vagas": 1
+   },
+   {
+    "nome": "Botânica funcional e mudanças climáticas",
+    "vagas": 2
+   },
+   {
+    "nome": "Climatologia",
+    "vagas": 2
+   },
+   {
+    "nome": "Conservação de sementes nativas brasileiras",
+    "vagas": 2
+   },
+   {
+    "nome": "Conservação e melhoramento genético florestal",
+    "vagas": 2
+   },
+   {
+    "nome": "Ecofisiologia de sementes nativas brasileiras",
+    "vagas": 1
+   },
+   {
+    "nome": "Ecologia aquática",
+    "vagas": 1
+   },
+   {
+    "nome": "Ecologia reprodutiva e produção de sementes de espécies brasileiras",
+    "vagas": 1
+   },
+   {
+    "nome": "Ecologia terrestre",
+    "vagas": 1
+   },
+   {
+    "nome": "Educação ambiental",
+    "vagas": 1
+   },
+   {
+    "nome": "Etnobotânica e sociobiodiversidade",
+    "vagas": 1
+   },
+   {
+    "nome": "Finanças verdes e bioprospecção",
+    "vagas": 2
+   },
+   {
+    "nome": "Fitossociologia e fitogeografia",
+    "vagas": 3
+   },
+   {
+    "nome": "Fungos em ecossistemas aquáticos",
+    "vagas": 1
+   },
+   {
+    "nome": "Fungos terrestres",
+    "vagas": 1
+   },
+   {
+    "nome": "Geologia geral",
+    "vagas": 2
+   },
+   {
+    "nome": "Geomorfologia",
+    "vagas": 1
+   },
+   {
+    "nome": "Geomorfologia e hidrologia de sistemas cársticos",
+    "vagas": 1
+   },
+   {
+    "nome": "Geoprocessamento e geotecnologias",
+    "vagas": 2
+   },
+   {
+    "nome": "Hidrogeologia",
+    "vagas": 3
+   },
+   {
+    "nome": "Hidrologia florestal",
+    "vagas": 1
+   },
+   {
+    "nome": "Paleontologia",
+    "vagas": 1
+   },
+   {
+    "nome": "Palinologia",
+    "vagas": 2
+   },
+   {
+    "nome": "Pedologia",
+    "vagas": 2
+   },
+   {
+    "nome": "Processos geodinâmicos e gestão de risco e desastres",
+    "vagas": 6
+   },
+   {
+    "nome": "Recursos minerais",
+    "vagas": 2
+   },
+   {
+    "nome": "Resiliência e adaptação de ecossistemas às mudanças climáticas e poluentes",
+    "vagas": 2
+   },
+   {
+    "nome": "Restauração de ecossistemas",
+    "vagas": 10
+   },
+   {
+    "nome": "Sustentabilidade energética baseada em biodiversidade",
+    "vagas": 2
+   }
+  ],
+  "vagas": 98,
   "prova": null,
-  "metodo": "regras",
-  "em": "2026-12-20T15:33:35.855Z",
-  "tentativas": 2
+  "metodo": "ia",
+  "em": "2026-12-21T19:25:24.722Z",
+  "tentativas": 3
  },
  "https://diofe.portal.ap.gov.br/portal/visualizacoes/pdf/10207/#e:10207/#p:3": {
   "erro": "sem texto (PDF escaneado?)",
   "em": "2026-12-21T00:33:23.180Z",
   "tentativas": 2
+ },
+ "https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/comunicado-concurso-n-003-2026-de-16-de-dezembro-de-2026-2026121813421141662371570": {
+  "cargos": [
+   {
+    "nome": "Professor Doutor",
+    "vagas": null
+   }
+  ],
+  "vagas": null,
+  "prova": null,
+  "metodo": "ia",
+  "em": "2026-12-21T19:18:56.644Z",
+  "tentativas": 1
+ },
+ "https://cdn.cebraspe.org.br/concursos/ANPD_26/arquivos/377D9A2E4AD60C674546E6DD5AA50A1989AFE4FCADDB7868CEB38F4B39233F02.pdf": {
+  "cargos": [],
+  "vagas": null,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-12-21T19:25:26.531Z",
+  "tentativas": 1
+ },
+ "https://doe.sp.gov.br/executivo/secretaria-da-saude/edital-n-35-de-18-de-dezembro-de-2026-20261218133581162371133": {
+  "cargos": [],
+  "vagas": null,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-12-21T19:25:29.972Z",
+  "tentativas": 1
  }
 }

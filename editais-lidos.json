@@ -6844,5 +6844,18 @@
   "erro": "sem texto (PDF escaneado?)",
   "em": "2026-12-22T02:50:05.494Z",
   "tentativas": 1
+ },
+ "https://doe.sp.gov.br/executivo/universidade-estadual-paulista/edital-n-543-2026-de-21-de-dezembro-de-2026-202612211344416162373717": {
+  "cargos": [
+   {
+    "nome": "Professor Substituto",
+    "vagas": 1
+   }
+  ],
+  "vagas": 1,
+  "prova": null,
+  "metodo": "ia",
+  "em": "2026-12-22T17:05:27.959Z",
+  "tentativas": 1
  }
 }

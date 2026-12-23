@@ -6809,31 +6809,93 @@
  "https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/comunicado-concurso-n-003-2026-de-16-de-dezembro-de-2026-2026121813421141662371570": {
   "cargos": [
    {
-    "nome": "Professor Doutor",
+    "nome": "Livre-Docente - Ecologia, conservação e evolução de ambientes recifais",
     "vagas": null
    }
   ],
   "vagas": null,
   "prova": null,
   "metodo": "ia",
-  "em": "2026-12-21T19:18:56.644Z",
-  "tentativas": 1
+  "em": "2026-12-23T01:37:13.368Z",
+  "tentativas": 2
  },
  "https://cdn.cebraspe.org.br/concursos/ANPD_26/arquivos/377D9A2E4AD60C674546E6DD5AA50A1989AFE4FCADDB7868CEB38F4B39233F02.pdf": {
-  "cargos": [],
-  "vagas": null,
+  "cargos": [
+   {
+    "nome": "Especialista em Regulação de Proteção de Dados – Formação: Dados e Regulação",
+    "vagas": 10
+   },
+   {
+    "nome": "Especialista em Regulação de Proteção de Dados – Formação: Direito",
+    "vagas": 25
+   },
+   {
+    "nome": "Especialista em Regulação de Proteção de Dados – Formação: Qualquer Formação",
+    "vagas": 10
+   },
+   {
+    "nome": "Especialista em Regulação de Proteção de Dados – Formação: Tecnologia da Informa",
+    "vagas": 5
+   }
+  ],
+  "vagas": 50,
   "prova": null,
-  "metodo": "regras",
-  "em": "2026-12-21T19:25:26.531Z",
-  "tentativas": 1
+  "metodo": "ia",
+  "em": "2026-12-23T01:38:33.865Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/secretaria-da-saude/edital-n-35-de-18-de-dezembro-de-2026-20261218133581162371133": {
-  "cargos": [],
-  "vagas": null,
+  "cargos": [
+   {
+    "nome": "Anticorpos Monoclonais para Uso Médico",
+    "vagas": null
+   },
+   {
+    "nome": "Biotecnologia",
+    "vagas": null
+   },
+   {
+    "nome": "Desenvolvimento de Plataformas de Vacinas de Nova Geração",
+    "vagas": null
+   },
+   {
+    "nome": "Desenvolvimento de Processo",
+    "vagas": null
+   },
+   {
+    "nome": "Estudos Não Clínicos",
+    "vagas": null
+   },
+   {
+    "nome": "Formulação de Produtos Biológicos",
+    "vagas": null
+   },
+   {
+    "nome": "Museologia",
+    "vagas": null
+   },
+   {
+    "nome": "Toxinologia",
+    "vagas": null
+   },
+   {
+    "nome": "Vacinologia",
+    "vagas": null
+   },
+   {
+    "nome": "Vacinologia de Sistemas",
+    "vagas": null
+   },
+   {
+    "nome": "Virologia",
+    "vagas": null
+   }
+  ],
+  "vagas": 11,
   "prova": null,
-  "metodo": "regras",
-  "em": "2026-12-21T19:25:29.972Z",
-  "tentativas": 1
+  "metodo": "ia",
+  "em": "2026-12-23T01:41:44.662Z",
+  "tentativas": 2
  },
  "https://diofe.portal.ap.gov.br/portal/visualizacoes/pdf/10208/#e:10208/#p:609": {
   "erro": "sem texto (PDF escaneado?)",

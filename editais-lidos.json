@@ -6899,13 +6899,13 @@
  },
  "https://diofe.portal.ap.gov.br/portal/visualizacoes/pdf/10208/#e:10208/#p:609": {
   "erro": "sem texto (PDF escaneado?)",
-  "em": "2026-12-22T02:50:04.327Z",
-  "tentativas": 1
+  "em": "2026-12-23T17:01:33.809Z",
+  "tentativas": 2
  },
  "https://diofe.portal.ap.gov.br/portal/visualizacoes/pdf/10208/#e:10208/#p:399": {
   "erro": "sem texto (PDF escaneado?)",
-  "em": "2026-12-22T02:50:05.494Z",
-  "tentativas": 1
+  "em": "2026-12-23T17:01:35.026Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/universidade-estadual-paulista/edital-n-543-2026-de-21-de-dezembro-de-2026-202612211344416162373717": {
   "cargos": [
@@ -6918,6 +6918,58 @@
   "prova": null,
   "metodo": "ia",
   "em": "2026-12-22T17:05:27.959Z",
+  "tentativas": 1
+ },
+ "https://www.in.gov.br/web/dou/-/edital-ufsm-n-282-de-22-de-dezembro-de-2026-752364292": {
+  "erro": "não baixou",
+  "em": "2026-12-23T17:01:31.657Z",
+  "tentativas": 1
+ },
+ "https://www.in.gov.br/web/dou/-/edital-de-17-de-dezembro-de-2026-751105416": {
+  "erro": "não baixou",
+  "em": "2026-12-23T17:01:40.531Z",
+  "tentativas": 1
+ },
+ "https://doe.sp.gov.br/executivo/secretaria-da-saude/concurso-n-38-2026-de-22-de-dezembro-de-2026-202612221335222742377801": {
+  "cargos": [
+   {
+    "nome": "TÉCNICO DE ENFERMAGEM",
+    "vagas": null
+   }
+  ],
+  "vagas": null,
+  "prova": null,
+  "metodo": "ia",
+  "em": "2026-12-23T17:02:32.699Z",
+  "tentativas": 1
+ },
+ "https://doe.sp.gov.br/executivo/secretaria-da-saude/concurso-n-37-2026-de-22-de-dezembro-de-2026-202612221335222742377668": {
+  "cargos": [
+   {
+    "nome": "AGENTE TÉCNICO DE ASSISTÊNCIA À SAÚDE (BIOLOGISTA)",
+    "vagas": null
+   }
+  ],
+  "vagas": null,
+  "prova": null,
+  "metodo": "ia",
+  "em": "2026-12-23T17:03:01.336Z",
+  "tentativas": 1
+ },
+ "https://doe.sp.gov.br/executivo/secretaria-da-saude/concurso-n-39-2026-de-22-de-dezembro-de-2026-202612221335222742377614": {
+  "cargos": [],
+  "vagas": null,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-12-23T17:03:39.921Z",
+  "tentativas": 1
+ },
+ "https://doe.sp.gov.br/municipios/sao-miguel-arcanjo/concurso-publico-02-2026-20261222315671242377322": {
+  "cargos": [],
+  "vagas": null,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-12-23T17:05:08.933Z",
   "tentativas": 1
  }
 }

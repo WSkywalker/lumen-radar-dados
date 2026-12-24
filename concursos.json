@@ -1,8 +1,8 @@
 {
  "fonte": "Fontes oficiais: Diário Oficial da União (in.gov.br, Seção 3) e PNCP (pncp.gov.br)",
  "aviso": "Resumo automático de publicações oficiais. Confira sempre o edital no link.",
- "gerado_em": "2026-12-24T01:49:45.307Z",
- "total": 555,
+ "gerado_em": "2026-12-24T16:45:22.794Z",
+ "total": 557,
  "itens": [
   {
    "id": "dou:752364294",
@@ -53,7 +53,7 @@
    "observacoes": "CONCURSO Nº 38/2026, DE 22 DE DEZEMBRO DE 2026 — Diário Oficial do Estado de São Paulo de 23/12/2026.",
    "publicado_em": "2026-12-23",
    "verificado_em": "2026-12-23T16:55:30.972Z",
-   "visto_em": "2026-12-24T01:40:55.404Z",
+   "visto_em": "2026-12-24T16:39:24.074Z",
    "cargos": [
     {
      "nome": "TÉCNICO DE ENFERMAGEM",
@@ -89,7 +89,7 @@
    "observacoes": "CONCURSO Nº 37/2026, DE 22 DE DEZEMBRO DE 2026 — Diário Oficial do Estado de São Paulo de 23/12/2026.",
    "publicado_em": "2026-12-23",
    "verificado_em": "2026-12-23T16:55:32.578Z",
-   "visto_em": "2026-12-24T01:40:55.404Z",
+   "visto_em": "2026-12-24T16:39:24.074Z",
    "cargos": [
     {
      "nome": "AGENTE TÉCNICO DE ASSISTÊNCIA À SAÚDE (BIOLOGISTA)",
@@ -125,7 +125,7 @@
    "observacoes": "CONCURSO Nº 39/2026, DE 22 DE DEZEMBRO DE 2026 — Diário Oficial do Estado de São Paulo de 23/12/2026.",
    "publicado_em": "2026-12-23",
    "verificado_em": "2026-12-23T16:55:34.178Z",
-   "visto_em": "2026-12-24T01:40:55.404Z"
+   "visto_em": "2026-12-24T16:39:24.074Z"
   },
   {
    "id": "sp:8e67e108-57fd-4f78-084c-08df5d636d51",
@@ -151,7 +151,7 @@
    "observacoes": "CONCURSO PÚBLICO 02/2026 — Diário Oficial do Estado de São Paulo de 23/12/2026.",
    "publicado_em": "2026-12-23",
    "verificado_em": "2026-12-23T16:55:41.075Z",
-   "visto_em": "2026-12-24T01:40:59.884Z"
+   "visto_em": "2026-12-24T16:39:28.559Z"
   },
   {
    "id": "ap:2026-12-23-secretaria-de-estado-da-administracao-do",
@@ -176,7 +176,7 @@
    "observacoes": "Diário Oficial do Amapá de 23/12/2026, pág. 55.",
    "publicado_em": "2026-12-23",
    "verificado_em": "2026-12-24T01:41:14.378Z",
-   "visto_em": "2026-12-24T01:41:18.071Z"
+   "visto_em": "2026-12-24T16:39:46.922Z"
   },
   {
    "id": "ap:2026-12-23-secretaria-de-estado-da-administracao",
@@ -201,7 +201,59 @@
    "observacoes": "Diário Oficial do Amapá de 23/12/2026, pág. 23.",
    "publicado_em": "2026-12-23",
    "verificado_em": "2026-12-24T01:41:14.380Z",
-   "visto_em": "2026-12-24T01:41:21.650Z"
+   "visto_em": "2026-12-24T16:39:50.332Z"
+  },
+  {
+   "id": "pncp:87613014000169-2-000106/2026",
+   "fonte_chave": "pncp:87613014000169-2-000106/2026",
+   "origem": "robo",
+   "orgao": "Prefeitura de Bossoroca",
+   "cargo": "Fiscal de tributos da fazenda municipal,",
+   "area": "fiscal",
+   "objeto": "Contratação de empresa especializada para prestação de serviços técnicos de planejamento, organização, elaboração, execução e realização de Concurso Público destinado ao provimento de 01 (uma) vaga para o cargo de Fiscal de Tributos da Fazenda Municipal, do Município de Bossoroca/RS, em conformidade com a Lei Municipal nº 4.988/2024 e demais legislações",
+   "abrangencia": "municipal",
+   "uf": "RS",
+   "cidade": "Bossoroca",
+   "latitude": -28.729,
+   "longitude": -54.904,
+   "situacao": "banca_contratada",
+   "vagas": null,
+   "banca": "Legalle",
+   "inscricoes_inicio": null,
+   "inscricoes_fim": null,
+   "prova_data": null,
+   "edital_url": null,
+   "fonte_url": "https://pncp.gov.br/app/contratos/87613014000169/2026/106",
+   "observacoes": "Contrato com a banca publicado no PNCP em 2026-12-23. Objeto: Contratação de empresa especializada para prestação de serviços técnicos de planejamento, organização, elaboração, execução e realização de Concurso Público destinado ao provimento de 01 (uma) vaga para o cargo de Fiscal de Tributos da Fazenda Municipal, do Município de Bossoroca/RS, em conformidade",
+   "publicado_em": "2026-12-23",
+   "verificado_em": "2026-12-24T16:35:40.489Z",
+   "visto_em": "2026-12-24T16:35:40.489Z"
+  },
+  {
+   "id": "pncp:95815379000102-2-001062/2026",
+   "fonte_chave": "pncp:95815379000102-2-001062/2026",
+   "origem": "robo",
+   "orgao": "Prefeitura de Bombinhas",
+   "cargo": "Cargos a definir (banca contratada)",
+   "area": "administrativa",
+   "objeto": "Contratação de instituição especializada para o planejamento, organização e execução de concurso público destinado ao provimento de cargos efetivos e à formação de cadastro de reserva do Município de Bombinhas e das entidades municipais abrangidas pelo certame.",
+   "abrangencia": "municipal",
+   "uf": "SC",
+   "cidade": "Bombinhas",
+   "latitude": -27.138,
+   "longitude": -48.515,
+   "situacao": "banca_contratada",
+   "vagas": null,
+   "banca": "Fundacao Universidade Regional de Blumenau - Furb",
+   "inscricoes_inicio": null,
+   "inscricoes_fim": null,
+   "prova_data": null,
+   "edital_url": null,
+   "fonte_url": "https://pncp.gov.br/app/contratos/95815379000102/2026/1062",
+   "observacoes": "Contrato com a banca publicado no PNCP em 2026-12-23. Objeto: Contratação de instituição especializada para o planejamento, organização e execução de concurso público destinado ao provimento de cargos efetivos e à formação de cadastro de reserva do Município de Bombinhas e das entidades municipais abrangidas pelo certame.",
+   "publicado_em": "2026-12-23",
+   "verificado_em": "2026-12-24T16:37:12.010Z",
+   "visto_em": "2026-12-24T16:37:12.010Z"
   },
   {
    "id": "pncp:04035135000143-2-000017/2026",
@@ -227,7 +279,7 @@
    "observacoes": "Contrato com a banca publicado no PNCP em 2026-12-22. Objeto: Constitui objeto do presente Contrato a prestação de serviço técnico especializado para organização e realização de concurso público para provimento do cargo efetivo de Conselheiro Substituto (Auditor) do TCE/AC.",
    "publicado_em": "2026-12-22",
    "verificado_em": "2026-12-22T16:54:43.072Z",
-   "visto_em": "2026-12-23T16:51:40.761Z"
+   "visto_em": "2026-12-24T16:33:52.644Z"
   },
   {
    "id": "sp:97f2ecdb-f098-4b54-e438-08df5f5cc789",
@@ -253,7 +305,7 @@
    "observacoes": "EDITAL Nº 543/2026, DE 21 DE DEZEMBRO DE 2026 — Diário Oficial do Estado de São Paulo de 22/12/2026.",
    "publicado_em": "2026-12-22",
    "verificado_em": "2026-12-22T16:57:11.427Z",
-   "visto_em": "2026-12-24T01:40:55.404Z",
+   "visto_em": "2026-12-24T16:39:24.074Z",
    "cargos": [
     {
      "nome": "Professor Substituto",
@@ -289,7 +341,7 @@
    "observacoes": "Contrato com a banca publicado no PNCP em 2026-12-22. Objeto: CONTRATAÇÃO DE SERVIÇOS TÉCNICOS ESPECIALIZADOS PARA PLANEJAMENTO, ORGANIZAÇÃO, COORDENAÇÃO, EXECUÇÃO E PROCESSAMENTO DAS ETAPAS COMPLEMENTARES DO CONCURSO PÚBLICO Nº 001/2024, DESTINADAS A 30 (TRINTA) CANDIDATOS, CONTEMPLANDO OS PROCEDIMENTOS NECESSÁRIOS À CONTINUIDADE DO CERTAME, DE RESPONSABILIDA",
    "publicado_em": "2026-12-22",
    "verificado_em": "2026-12-23T16:52:41.466Z",
-   "visto_em": "2026-12-23T16:52:41.466Z"
+   "visto_em": "2026-12-24T16:34:07.316Z"
   },
   {
    "id": "cebraspe:anpd_26",
@@ -331,8 +383,8 @@
    "fonte_url": "https://www.cebraspe.org.br/concursos/ANPD_26",
    "observacoes": "ANPD_26. Salário até R$ 17.726,42. — fonte: site do Cebraspe.",
    "publicado_em": "2026-12-21",
-   "verificado_em": "2026-12-24T01:39:43.681Z",
-   "visto_em": "2026-12-24T01:39:43.681Z",
+   "verificado_em": "2026-12-24T16:38:11.478Z",
+   "visto_em": "2026-12-24T16:38:11.478Z",
    "edital_lido": {
     "em": "2026-12-23T01:38:33.865Z",
     "metodo": "ia"
@@ -362,7 +414,7 @@
    "observacoes": "COMUNICADO - CONCURSO Nº 003/2026, DE 16 DE DEZEMBRO DE 2026 — Diário Oficial do Estado de São Paulo de 21/12/2026.",
    "publicado_em": "2026-12-21",
    "verificado_em": "2026-12-21T19:09:18.223Z",
-   "visto_em": "2026-12-24T01:40:55.404Z",
+   "visto_em": "2026-12-24T16:39:24.074Z",
    "cargos": [
     {
      "nome": "Professor Doutor",
@@ -398,7 +450,7 @@
    "observacoes": "EDITAL Nº 35, DE 18 DE DEZEMBRO DE 2026 — Diário Oficial do Estado de São Paulo de 21/12/2026.",
    "publicado_em": "2026-12-21",
    "verificado_em": "2026-12-21T19:09:21.450Z",
-   "visto_em": "2026-12-24T01:40:59.884Z",
+   "visto_em": "2026-12-24T16:39:28.559Z",
    "cargos": [
     {
      "nome": "Pesquisador Científico I - Anticorpos Monoclonais para Uso Médico",
@@ -473,7 +525,7 @@
    "observacoes": "Diário Oficial do Amapá de 21/12/2026, pág. 609.",
    "publicado_em": "2026-12-21",
    "verificado_em": "2026-12-22T02:45:37.801Z",
-   "visto_em": "2026-12-24T01:41:21.651Z"
+   "visto_em": "2026-12-24T16:39:50.333Z"
   },
   {
    "id": "ap:2026-12-21-secretaria-de-estado-da-administracao-do",
@@ -498,7 +550,7 @@
    "observacoes": "Diário Oficial do Amapá de 21/12/2026, pág. 399.",
    "publicado_em": "2026-12-21",
    "verificado_em": "2026-12-22T02:45:37.803Z",
-   "visto_em": "2026-12-24T01:41:19.791Z"
+   "visto_em": "2026-12-24T16:39:48.520Z"
   },
   {
    "id": "pncp:44880060000111-2-003802/2026",
@@ -657,8 +709,8 @@
    "fonte_url": "https://www.cebraspe.org.br/concursos/PC_TO_26_DELEGADO",
    "observacoes": "PC TO 26 DELEGADO. Salário até R$ 21.901,70. — fonte: site do Cebraspe.",
    "publicado_em": "2026-12-18",
-   "verificado_em": "2026-12-24T01:39:44.824Z",
-   "visto_em": "2026-12-24T01:39:44.824Z",
+   "verificado_em": "2026-12-24T16:38:12.630Z",
+   "visto_em": "2026-12-24T16:38:12.630Z",
    "edital_lido": {
     "em": "2026-12-19T00:52:28.908Z",
     "metodo": "ia"
@@ -692,8 +744,8 @@
    "fonte_url": "https://www.cebraspe.org.br/concursos/PC_TO_26_OFICIAL",
    "observacoes": "PC TO 26 OFICIAL. Salário até R$ 7.917,97. — fonte: site do Cebraspe.",
    "publicado_em": "2026-12-18",
-   "verificado_em": "2026-12-24T01:39:45.966Z",
-   "visto_em": "2026-12-24T01:39:45.966Z",
+   "verificado_em": "2026-12-24T16:38:13.767Z",
+   "visto_em": "2026-12-24T16:38:13.767Z",
    "edital_lido": {
     "em": "2026-12-19T00:52:31.502Z",
     "metodo": "ia"
@@ -759,8 +811,8 @@
    "fonte_url": "https://www.cebraspe.org.br/concursos/PC_TO_26_PERITO",
    "observacoes": "PC TO 26 PERITO. Salário até R$ 17.694,68. — fonte: site do Cebraspe.",
    "publicado_em": "2026-12-18",
-   "verificado_em": "2026-12-24T01:39:47.100Z",
-   "visto_em": "2026-12-24T01:39:47.100Z",
+   "verificado_em": "2026-12-24T16:38:14.913Z",
+   "visto_em": "2026-12-24T16:38:14.913Z",
    "edital_lido": {
     "em": "2026-12-21T19:23:37.068Z",
     "metodo": "ia"
@@ -2307,8 +2359,8 @@
    "fonte_url": "https://www.cebraspe.org.br/concursos/SES_DF_26_ESPECIALISTA",
    "observacoes": "SES DF 26 ESPECIALISTA. Salário até R$ 4.191,37. — fonte: site do Cebraspe.",
    "publicado_em": "2026-12-16",
-   "verificado_em": "2026-12-24T01:39:48.246Z",
-   "visto_em": "2026-12-24T01:39:48.246Z",
+   "verificado_em": "2026-12-24T16:38:16.079Z",
+   "visto_em": "2026-12-24T16:38:16.079Z",
    "edital_lido": {
     "em": "2026-12-17T02:04:48.727Z",
     "metodo": "ia"
@@ -2387,8 +2439,8 @@
    "fonte_url": "https://www.institutoaocp.org.br/concursos/732",
    "observacoes": "Edital de Abertura n° 53/2026 - TAE - Publicado o Edital de Abertura. Inscrições das 09hh00 do dia 15/12 até às 23h59min do dia 18/01/2027. — fonte: site do Instituto AOCP.",
    "publicado_em": "2026-12-15",
-   "verificado_em": "2026-12-24T01:38:58.849Z",
-   "visto_em": "2026-12-24T01:38:58.849Z",
+   "verificado_em": "2026-12-24T16:37:27.235Z",
+   "visto_em": "2026-12-24T16:37:27.235Z",
    "cargos": [
     {
      "nome": "Técnico de Laboratório - Área (Mecânica)",
@@ -2482,8 +2534,8 @@
    "fonte_url": "https://www.institutoaocp.org.br/concursos/731",
    "observacoes": "Edital de Abertura n° 52/2026 - Docente - Publicado o Edital de Abertura. Inscrições das 09hh00 do dia 15/12 até às 23h59min do dia 18/01/2027. — fonte: site do Instituto AOCP.",
    "publicado_em": "2026-12-15",
-   "verificado_em": "2026-12-24T01:39:00.216Z",
-   "visto_em": "2026-12-24T01:39:00.216Z",
+   "verificado_em": "2026-12-24T16:37:28.573Z",
+   "visto_em": "2026-12-24T16:37:28.573Z",
    "cargos": [
     {
      "nome": "Administração",
@@ -2647,8 +2699,8 @@
    "fonte_url": "https://www.cebraspe.org.br/concursos/AGSUS_26_SNF",
    "observacoes": "AGSUS 26 SNF. — fonte: site do Cebraspe.",
    "publicado_em": "2026-12-15",
-   "verificado_em": "2026-12-24T01:39:42.557Z",
-   "visto_em": "2026-12-24T01:39:42.557Z",
+   "verificado_em": "2026-12-24T16:38:10.348Z",
+   "visto_em": "2026-12-24T16:38:10.348Z",
    "edital_lido": {
     "em": "2026-12-16T19:43:23.354Z",
     "metodo": "ia"
@@ -2682,8 +2734,8 @@
    "fonte_url": "https://www.cebraspe.org.br/concursos/ANEEL_25_CF",
    "observacoes": "ANEEL 25 CF. — fonte: site do Cebraspe.",
    "publicado_em": "2026-12-15",
-   "verificado_em": "2026-12-24T01:39:57.473Z",
-   "visto_em": "2026-12-24T01:39:57.473Z",
+   "verificado_em": "2026-12-24T16:38:25.344Z",
+   "visto_em": "2026-12-24T16:38:25.344Z",
    "edital_lido": {
     "em": "2026-12-16T19:43:49.677Z",
     "metodo": "ia"
@@ -2717,8 +2769,8 @@
    "fonte_url": "https://www.cebraspe.org.br/concursos/ANS_25_CF",
    "observacoes": "ANS 25 CF. — fonte: site do Cebraspe.",
    "publicado_em": "2026-12-15",
-   "verificado_em": "2026-12-24T01:39:59.781Z",
-   "visto_em": "2026-12-24T01:39:59.781Z",
+   "verificado_em": "2026-12-24T16:38:27.663Z",
+   "visto_em": "2026-12-24T16:38:27.663Z",
    "edital_lido": {
     "em": "2026-12-16T19:43:59.297Z",
     "metodo": "ia"
@@ -3626,8 +3678,8 @@
    "fonte_url": "https://www.institutoaocp.org.br/concursos/725",
    "observacoes": "Concurso Público nº 545/2026 - Divulgado o Edital de Deferimento e Indeferimento das Solicitações de Isenção. INSCRIÇÕES ABERTAS das 09h do dia 14/12/2026 às 23h59h do dia 11/02/2027. — fonte: site do Instituto AOCP.",
    "publicado_em": "2026-12-12",
-   "verificado_em": "2026-12-24T01:39:01.587Z",
-   "visto_em": "2026-12-24T01:39:01.587Z"
+   "verificado_em": "2026-12-24T16:37:29.892Z",
+   "visto_em": "2026-12-24T16:37:29.892Z"
   },
   {
    "id": "cebraspe:anm_24",
@@ -3757,8 +3809,8 @@
    "fonte_url": "https://www.cebraspe.org.br/concursos/ANM_24",
    "observacoes": "ANM 24. — fonte: site do Cebraspe.",
    "publicado_em": "2026-12-12",
-   "verificado_em": "2026-12-24T01:39:58.636Z",
-   "visto_em": "2026-12-24T01:39:58.636Z",
+   "verificado_em": "2026-12-24T16:38:26.512Z",
+   "visto_em": "2026-12-24T16:38:26.512Z",
    "edital_lido": {
     "em": "2026-12-13T01:21:18.821Z",
     "metodo": "ia"
@@ -4156,8 +4208,8 @@
    "fonte_url": "https://www.cebraspe.org.br/concursos/DPE_RN_26_DEFENSOR",
    "observacoes": "DPE RN 26 DEFENSOR. Salário até R$ 32.379,22. — fonte: site do Cebraspe.",
    "publicado_em": "2026-12-10",
-   "verificado_em": "2026-12-24T01:39:50.544Z",
-   "visto_em": "2026-12-24T01:39:50.544Z"
+   "verificado_em": "2026-12-24T16:38:18.393Z",
+   "visto_em": "2026-12-24T16:38:18.393Z"
   },
   {
    "id": "cebraspe:tj_ce_25_notarios",
@@ -4187,8 +4239,8 @@
    "fonte_url": "https://www.cebraspe.org.br/concursos/TJ_CE_25_NOTARIOS",
    "observacoes": "TJ CE 25 NOTÁRIOS. — fonte: site do Cebraspe.",
    "publicado_em": "2026-12-10",
-   "verificado_em": "2026-12-24T01:39:49.397Z",
-   "visto_em": "2026-12-24T01:39:49.397Z"
+   "verificado_em": "2026-12-24T16:38:17.232Z",
+   "visto_em": "2026-12-24T16:38:17.232Z"
   },
   {
    "id": "cebraspe:pc_pe_26",
@@ -4226,8 +4278,8 @@
    "fonte_url": "https://www.cebraspe.org.br/concursos/PC_PE_26",
    "observacoes": "PC PE 26. Salário até R$ 13.560,00. — fonte: site do Cebraspe.",
    "publicado_em": "2026-12-10",
-   "verificado_em": "2026-12-24T01:40:20.599Z",
-   "visto_em": "2026-12-24T01:40:20.599Z",
+   "verificado_em": "2026-12-24T16:38:48.525Z",
+   "visto_em": "2026-12-24T16:38:48.525Z",
    "edital_lido": {
     "em": "2026-12-11T02:54:45.390Z",
     "metodo": "ia"
@@ -4261,8 +4313,8 @@
    "fonte_url": "https://www.cebraspe.org.br/concursos/SEAP_PE_26",
    "observacoes": "SEAP PE 26. Salário até R$ 5.667,92. — fonte: site do Cebraspe.",
    "publicado_em": "2026-12-10",
-   "verificado_em": "2026-12-24T01:39:51.672Z",
-   "visto_em": "2026-12-24T01:39:51.672Z",
+   "verificado_em": "2026-12-24T16:38:19.545Z",
+   "visto_em": "2026-12-24T16:38:19.545Z",
    "edital_lido": {
     "em": "2026-12-16T04:36:39.363Z",
     "metodo": "regras"
@@ -4300,8 +4352,8 @@
    "fonte_url": "https://www.cebraspe.org.br/concursos/ADEAL_26",
    "observacoes": "ADEAL 26. Salário até R$ 7.320,42. — fonte: site do Cebraspe.",
    "publicado_em": "2026-12-10",
-   "verificado_em": "2026-12-24T01:39:52.821Z",
-   "visto_em": "2026-12-24T01:39:52.821Z",
+   "verificado_em": "2026-12-24T16:38:20.704Z",
+   "visto_em": "2026-12-24T16:38:20.704Z",
    "edital_lido": {
     "em": "2026-12-10T18:26:17.297Z",
     "metodo": "regras"
@@ -4335,8 +4387,8 @@
    "fonte_url": "https://www.cebraspe.org.br/concursos/AGEPAR_PR_26",
    "observacoes": "AGEPAR PR 26. Salário até R$ 9.975,00. — fonte: site do Cebraspe.",
    "publicado_em": "2026-12-10",
-   "verificado_em": "2026-12-24T01:39:54.027Z",
-   "visto_em": "2026-12-24T01:39:54.027Z",
+   "verificado_em": "2026-12-24T16:38:21.866Z",
+   "visto_em": "2026-12-24T16:38:21.866Z",
    "edital_lido": {
     "em": "2026-12-16T04:36:40.218Z",
     "metodo": "regras"
@@ -4386,8 +4438,8 @@
    "fonte_url": "https://www.cebraspe.org.br/concursos/AGSUS_26_SESMT",
    "observacoes": "AGSUS 26 SESMT. — fonte: site do Cebraspe.",
    "publicado_em": "2026-12-10",
-   "verificado_em": "2026-12-24T01:39:55.179Z",
-   "visto_em": "2026-12-24T01:39:55.179Z",
+   "verificado_em": "2026-12-24T16:38:23.027Z",
+   "visto_em": "2026-12-24T16:38:23.027Z",
    "edital_lido": {
     "em": "2026-12-14T01:03:54.004Z",
     "metodo": "ia"
@@ -4441,8 +4493,8 @@
    "fonte_url": "https://www.cebraspe.org.br/concursos/ALPREV_26",
    "observacoes": "ALPREV 26. Salário até R$ 8.501,49. — fonte: site do Cebraspe.",
    "publicado_em": "2026-12-10",
-   "verificado_em": "2026-12-24T01:39:56.333Z",
-   "visto_em": "2026-12-24T01:39:56.333Z"
+   "verificado_em": "2026-12-24T16:38:24.193Z",
+   "visto_em": "2026-12-24T16:38:24.193Z"
   },
   {
    "id": "cebraspe:ansa_26",
@@ -4580,8 +4632,8 @@
    "fonte_url": "https://www.cebraspe.org.br/concursos/ANSA_26",
    "observacoes": "ANSA 26. Salário até R$ 8.248,49. — fonte: site do Cebraspe.",
    "publicado_em": "2026-12-10",
-   "verificado_em": "2026-12-24T01:40:00.948Z",
-   "visto_em": "2026-12-24T01:40:00.948Z"
+   "verificado_em": "2026-12-24T16:38:28.834Z",
+   "visto_em": "2026-12-24T16:38:28.834Z"
   },
   {
    "id": "cebraspe:antaq_25_cf",
@@ -4611,8 +4663,8 @@
    "fonte_url": "https://www.cebraspe.org.br/concursos/ANTAQ_25_CF",
    "observacoes": "ANTAQ 25 CF. — fonte: site do Cebraspe.",
    "publicado_em": "2026-12-10",
-   "verificado_em": "2026-12-24T01:40:02.091Z",
-   "visto_em": "2026-12-24T01:40:02.091Z",
+   "verificado_em": "2026-12-24T16:38:29.981Z",
+   "visto_em": "2026-12-24T16:38:29.981Z",
    "edital_lido": {
     "em": "2026-12-10T18:21:16.018Z",
     "metodo": "ia"
@@ -4682,8 +4734,8 @@
    "fonte_url": "https://www.cebraspe.org.br/concursos/CD_26_ANALISTA",
    "observacoes": "CÂMARA DOS DEPUTADOS 26 ANALISTA. Salário até R$ 32.070,88. — fonte: site do Cebraspe.",
    "publicado_em": "2026-12-10",
-   "verificado_em": "2026-12-24T01:40:03.227Z",
-   "visto_em": "2026-12-24T01:40:03.227Z"
+   "verificado_em": "2026-12-24T16:38:31.134Z",
+   "visto_em": "2026-12-24T16:38:31.134Z"
   },
   {
    "id": "cebraspe:cd_26_pl",
@@ -4713,8 +4765,8 @@
    "fonte_url": "https://www.cebraspe.org.br/concursos/CD_26_PL",
    "observacoes": "CÂMARA DOS DEPUTADOS 26 PLF. — fonte: site do Cebraspe.",
    "publicado_em": "2026-12-10",
-   "verificado_em": "2026-12-24T01:40:04.401Z",
-   "visto_em": "2026-12-24T01:40:04.401Z",
+   "verificado_em": "2026-12-24T16:38:32.307Z",
+   "visto_em": "2026-12-24T16:38:32.307Z",
    "edital_lido": {
     "em": "2026-12-10T18:22:52.021Z",
     "metodo": "ia"
@@ -4772,8 +4824,8 @@
    "fonte_url": "https://www.cebraspe.org.br/concursos/CAMARA_MUNICIPAL_PONTAPORA_MS_26",
    "observacoes": "CAMARA MUNICIPAL PONTA PORA MS 26. Salário até R$ 7.999,59. — fonte: site do Cebraspe.",
    "publicado_em": "2026-12-10",
-   "verificado_em": "2026-12-24T01:40:05.553Z",
-   "visto_em": "2026-12-24T01:40:05.553Z"
+   "verificado_em": "2026-12-24T16:38:33.461Z",
+   "visto_em": "2026-12-24T16:38:33.461Z"
   },
   {
    "id": "cebraspe:cbm_al_26",
@@ -4811,8 +4863,8 @@
    "fonte_url": "https://www.cebraspe.org.br/concursos/CBM_AL_26",
    "observacoes": "CBM AL 26. Salário até R$ 11.563,77. — fonte: site do Cebraspe.",
    "publicado_em": "2026-12-10",
-   "verificado_em": "2026-12-24T01:40:06.703Z",
-   "visto_em": "2026-12-24T01:40:06.703Z",
+   "verificado_em": "2026-12-24T16:38:34.614Z",
+   "visto_em": "2026-12-24T16:38:34.614Z",
    "edital_lido": {
     "em": "2026-12-11T02:55:08.866Z",
     "metodo": "regras"
@@ -4882,8 +4934,8 @@
    "fonte_url": "https://www.cebraspe.org.br/concursos/CBM_MA_26",
    "observacoes": "CBM MA 26. Salário até R$ 6.149,08. — fonte: site do Cebraspe.",
    "publicado_em": "2026-12-10",
-   "verificado_em": "2026-12-24T01:40:07.862Z",
-   "visto_em": "2026-12-24T01:40:07.862Z"
+   "verificado_em": "2026-12-24T16:38:35.743Z",
+   "visto_em": "2026-12-24T16:38:35.743Z"
   },
   {
    "id": "cebraspe:cgu_26_affc",
@@ -4917,8 +4969,8 @@
    "fonte_url": "https://www.cebraspe.org.br/concursos/CGU_26_AFFC",
    "observacoes": "CGU 26 AFFC. Salário até R$ 20.000,00. — fonte: site do Cebraspe.",
    "publicado_em": "2026-12-10",
-   "verificado_em": "2026-12-24T01:40:09.009Z",
-   "visto_em": "2026-12-24T01:40:09.009Z",
+   "verificado_em": "2026-12-24T16:38:36.882Z",
+   "visto_em": "2026-12-24T16:38:36.882Z",
    "edital_lido": {
     "em": "2026-12-11T02:55:10.992Z",
     "metodo": "regras"
@@ -4952,8 +5004,8 @@
    "fonte_url": "https://www.cebraspe.org.br/concursos/DER_AL_26",
    "observacoes": "DER AL 26. Salário até R$ 8.458,49. — fonte: site do Cebraspe.",
    "publicado_em": "2026-12-10",
-   "verificado_em": "2026-12-24T01:40:10.138Z",
-   "visto_em": "2026-12-24T01:40:10.138Z"
+   "verificado_em": "2026-12-24T16:38:38.052Z",
+   "visto_em": "2026-12-24T16:38:38.052Z"
   },
   {
    "id": "cebraspe:detran_al_26",
@@ -5011,8 +5063,8 @@
    "fonte_url": "https://www.cebraspe.org.br/concursos/DETRAN_AL_26",
    "observacoes": "DETRAN AL 26. Salário até R$ 7.800,00. — fonte: site do Cebraspe.",
    "publicado_em": "2026-12-10",
-   "verificado_em": "2026-12-24T01:40:11.321Z",
-   "visto_em": "2026-12-24T01:40:11.321Z"
+   "verificado_em": "2026-12-24T16:38:39.235Z",
+   "visto_em": "2026-12-24T16:38:39.235Z"
   },
   {
    "id": "cebraspe:fapeal_26",
@@ -5058,8 +5110,8 @@
    "fonte_url": "https://www.cebraspe.org.br/concursos/FAPEAL_26",
    "observacoes": "FAPE AL 26. Salário até R$ 5.767,15. — fonte: site do Cebraspe.",
    "publicado_em": "2026-12-10",
-   "verificado_em": "2026-12-24T01:40:12.498Z",
-   "visto_em": "2026-12-24T01:40:12.498Z"
+   "verificado_em": "2026-12-24T16:38:40.409Z",
+   "visto_em": "2026-12-24T16:38:40.409Z"
   },
   {
    "id": "cebraspe:mre_23",
@@ -5089,8 +5141,8 @@
    "fonte_url": "https://www.cebraspe.org.br/concursos/MRE_23",
    "observacoes": "MRE 23. — fonte: site do Cebraspe.",
    "publicado_em": "2026-12-10",
-   "verificado_em": "2026-12-24T01:40:13.648Z",
-   "visto_em": "2026-12-24T01:40:13.648Z",
+   "verificado_em": "2026-12-24T16:38:41.567Z",
+   "visto_em": "2026-12-24T16:38:41.567Z",
    "edital_lido": {
     "em": "2026-12-10T19:00:07.819Z",
     "metodo": "ia"
@@ -5128,8 +5180,8 @@
    "fonte_url": "https://www.cebraspe.org.br/concursos/PC_AL_26",
    "observacoes": "PC AL 26. Salário até R$ 5.318,63. — fonte: site do Cebraspe.",
    "publicado_em": "2026-12-10",
-   "verificado_em": "2026-12-24T01:40:14.806Z",
-   "visto_em": "2026-12-24T01:40:14.806Z"
+   "verificado_em": "2026-12-24T16:38:42.715Z",
+   "visto_em": "2026-12-24T16:38:42.715Z"
   },
   {
    "id": "cebraspe:pc_df_26_delegado",
@@ -5159,8 +5211,8 @@
    "fonte_url": "https://www.cebraspe.org.br/concursos/PC_DF_26_DELEGADO",
    "observacoes": "PC DF 26 DELEGADO. Salário até R$ 26.690,15. — fonte: site do Cebraspe.",
    "publicado_em": "2026-12-10",
-   "verificado_em": "2026-12-24T01:40:16.006Z",
-   "visto_em": "2026-12-24T01:40:16.006Z"
+   "verificado_em": "2026-12-24T16:38:43.891Z",
+   "visto_em": "2026-12-24T16:38:43.891Z"
   },
   {
    "id": "cebraspe:pc_es_22_delegado",
@@ -5190,8 +5242,8 @@
    "fonte_url": "https://www.cebraspe.org.br/concursos/PC_ES_22_DELEGADO",
    "observacoes": "PC ES 22 DELEGADO. — fonte: site do Cebraspe.",
    "publicado_em": "2026-12-10",
-   "verificado_em": "2026-12-24T01:40:17.152Z",
-   "visto_em": "2026-12-24T01:40:17.152Z",
+   "verificado_em": "2026-12-24T16:38:45.052Z",
+   "visto_em": "2026-12-24T16:38:45.052Z",
    "edital_lido": {
     "em": "2026-12-10T19:00:10.825Z",
     "metodo": "ia"
@@ -5225,8 +5277,8 @@
    "fonte_url": "https://www.cebraspe.org.br/concursos/PC_MA_26_DELEGADO",
    "observacoes": "PC MA 26 DELEGADO. Salário até R$ 22.820,23. — fonte: site do Cebraspe.",
    "publicado_em": "2026-12-10",
-   "verificado_em": "2026-12-24T01:40:18.306Z",
-   "visto_em": "2026-12-24T01:40:18.306Z"
+   "verificado_em": "2026-12-24T16:38:46.223Z",
+   "visto_em": "2026-12-24T16:38:46.223Z"
   },
   {
    "id": "cebraspe:pc_ma_26_investigador",
@@ -5256,8 +5308,8 @@
    "fonte_url": "https://www.cebraspe.org.br/concursos/PC_MA_26_INVESTIGADOR",
    "observacoes": "PC MA 26 INVESTIGADOR. Salário até R$ 6.514,30. — fonte: site do Cebraspe.",
    "publicado_em": "2026-12-10",
-   "verificado_em": "2026-12-24T01:40:19.461Z",
-   "visto_em": "2026-12-24T01:40:19.461Z"
+   "verificado_em": "2026-12-24T16:38:47.377Z",
+   "visto_em": "2026-12-24T16:38:47.377Z"
   },
   {
    "id": "cebraspe:pc_ro_22",
@@ -5307,8 +5359,8 @@
    "fonte_url": "https://www.cebraspe.org.br/concursos/PC_RO_22",
    "observacoes": "PC_RO_22. Salário até R$ 15.500,00. — fonte: site do Cebraspe.",
    "publicado_em": "2026-12-10",
-   "verificado_em": "2026-12-24T01:40:21.755Z",
-   "visto_em": "2026-12-24T01:40:21.755Z"
+   "verificado_em": "2026-12-24T16:38:49.687Z",
+   "visto_em": "2026-12-24T16:38:49.687Z"
   },
   {
    "id": "cebraspe:pericia_oficial_ma_26",
@@ -5422,8 +5474,8 @@
    "fonte_url": "https://www.cebraspe.org.br/concursos/PERICIA_OFICIAL_MA_26",
    "observacoes": "PERICIA OFICIAL MA 26. Salário até R$ 14.675,58. — fonte: site do Cebraspe.",
    "publicado_em": "2026-12-10",
-   "verificado_em": "2026-12-24T01:40:22.882Z",
-   "visto_em": "2026-12-24T01:40:22.882Z",
+   "verificado_em": "2026-12-24T16:38:50.849Z",
+   "visto_em": "2026-12-24T16:38:50.849Z",
    "edital_lido": {
     "em": "2026-12-17T02:08:21.791Z",
     "metodo": "ia"
@@ -5521,8 +5573,8 @@
    "fonte_url": "https://www.cebraspe.org.br/concursos/PF_25",
    "observacoes": "PF 25. Salário até R$ 26.800,00. — fonte: site do Cebraspe.",
    "publicado_em": "2026-12-10",
-   "verificado_em": "2026-12-24T01:40:24.187Z",
-   "visto_em": "2026-12-24T01:40:24.187Z",
+   "verificado_em": "2026-12-24T16:38:52.216Z",
+   "visto_em": "2026-12-24T16:38:52.216Z",
    "edital_lido": {
     "em": "2026-12-17T02:08:43.668Z",
     "metodo": "ia"
@@ -5556,8 +5608,8 @@
    "fonte_url": "https://www.cebraspe.org.br/concursos/PGE_AL_26",
    "observacoes": "PGE AL 26. Salário até R$ 35.877,28. — fonte: site do Cebraspe.",
    "publicado_em": "2026-12-10",
-   "verificado_em": "2026-12-24T01:40:25.362Z",
-   "visto_em": "2026-12-24T01:40:25.362Z"
+   "verificado_em": "2026-12-24T16:38:53.389Z",
+   "visto_em": "2026-12-24T16:38:53.389Z"
   },
   {
    "id": "cebraspe:pm_al_26",
@@ -5591,8 +5643,8 @@
    "fonte_url": "https://www.cebraspe.org.br/concursos/PM_AL_26",
    "observacoes": "PM AL 26. Salário até R$ 11.563,77. — fonte: site do Cebraspe.",
    "publicado_em": "2026-12-10",
-   "verificado_em": "2026-12-24T01:40:26.515Z",
-   "visto_em": "2026-12-24T01:40:26.515Z",
+   "verificado_em": "2026-12-24T16:38:54.553Z",
+   "visto_em": "2026-12-24T16:38:54.553Z",
    "edital_lido": {
     "em": "2026-12-11T02:55:24.412Z",
     "metodo": "regras"
@@ -5626,8 +5678,8 @@
    "fonte_url": "https://www.cebraspe.org.br/concursos/PM_DF_25_CFO",
    "observacoes": "PM DF 25 CFO. Salário até R$ 18.014,79. — fonte: site do Cebraspe.",
    "publicado_em": "2026-12-10",
-   "verificado_em": "2026-12-24T01:40:27.690Z",
-   "visto_em": "2026-12-24T01:40:27.690Z"
+   "verificado_em": "2026-12-24T16:38:55.762Z",
+   "visto_em": "2026-12-24T16:38:55.762Z"
   },
   {
    "id": "cebraspe:pm_ma_26",
@@ -5701,8 +5753,8 @@
    "fonte_url": "https://www.cebraspe.org.br/concursos/PM_MA_26",
    "observacoes": "PM MA 26. Salário até R$ 6.149,08. — fonte: site do Cebraspe.",
    "publicado_em": "2026-12-10",
-   "verificado_em": "2026-12-24T01:40:28.810Z",
-   "visto_em": "2026-12-24T01:40:28.810Z"
+   "verificado_em": "2026-12-24T16:38:56.911Z",
+   "visto_em": "2026-12-24T16:38:56.911Z"
   },
   {
    "id": "cebraspe:pref_porto_velho_26_procurador",
@@ -5732,8 +5784,8 @@
    "fonte_url": "https://www.cebraspe.org.br/concursos/PREF_PORTO_VELHO_26_PROCURADOR",
    "observacoes": "PREF PORTO VELHO 26 PROCURADOR. Salário até R$ 22.108,22. — fonte: site do Cebraspe.",
    "publicado_em": "2026-12-10",
-   "verificado_em": "2026-12-24T01:40:29.969Z",
-   "visto_em": "2026-12-24T01:40:29.969Z"
+   "verificado_em": "2026-12-24T16:38:58.110Z",
+   "visto_em": "2026-12-24T16:38:58.110Z"
   },
   {
    "id": "cebraspe:seplag_al_26_procon",
@@ -5771,8 +5823,8 @@
    "fonte_url": "https://www.cebraspe.org.br/concursos/SEPLAG_AL_26_PROCON",
    "observacoes": "PROCON AL 26. Salário até R$ 5.501,43. — fonte: site do Cebraspe.",
    "publicado_em": "2026-12-10",
-   "verificado_em": "2026-12-24T01:40:31.138Z",
-   "visto_em": "2026-12-24T01:40:31.138Z"
+   "verificado_em": "2026-12-24T16:38:59.321Z",
+   "visto_em": "2026-12-24T16:38:59.321Z"
   },
   {
    "id": "cebraspe:seap_ma_26_especialista_assistente",
@@ -5826,8 +5878,8 @@
    "fonte_url": "https://www.cebraspe.org.br/concursos/SEAP_MA_26_ESPECIALISTA_ASSISTENTE",
    "observacoes": "SEAP MA 26 ESPECIALISTA E ASSISTENTE. Salário até R$ 3.521,43. — fonte: site do Cebraspe.",
    "publicado_em": "2026-12-10",
-   "verificado_em": "2026-12-24T01:40:32.294Z",
-   "visto_em": "2026-12-24T01:40:32.294Z"
+   "verificado_em": "2026-12-24T16:39:00.502Z",
+   "visto_em": "2026-12-24T16:39:00.502Z"
   },
   {
    "id": "cebraspe:seap_ma_26_inspetor_monitor",
@@ -5861,8 +5913,8 @@
    "fonte_url": "https://www.cebraspe.org.br/concursos/SEAP_MA_26_INSPETOR_MONITOR",
    "observacoes": "SEAP MA 26 INSPETOR E MONITOR. Salário até R$ 8.638,77. — fonte: site do Cebraspe.",
    "publicado_em": "2026-12-10",
-   "verificado_em": "2026-12-24T01:40:33.419Z",
-   "visto_em": "2026-12-24T01:40:33.419Z"
+   "verificado_em": "2026-12-24T16:39:01.713Z",
+   "visto_em": "2026-12-24T16:39:01.713Z"
   },
   {
    "id": "cebraspe:seduc_al_26",
@@ -5936,8 +5988,8 @@
    "fonte_url": "https://www.cebraspe.org.br/concursos/SEDUC_AL_26",
    "observacoes": "SEDUC AL 26. Salário até R$ 4.325,37. — fonte: site do Cebraspe.",
    "publicado_em": "2026-12-10",
-   "verificado_em": "2026-12-24T01:40:34.548Z",
-   "visto_em": "2026-12-24T01:40:34.548Z"
+   "verificado_em": "2026-12-24T16:39:02.899Z",
+   "visto_em": "2026-12-24T16:39:02.899Z"
   },
   {
    "id": "cebraspe:sefaz_al_26",
@@ -5967,8 +6019,8 @@
    "fonte_url": "https://www.cebraspe.org.br/concursos/SEFAZ_AL_26",
    "observacoes": "SEFAZ AL 26. Salário até R$ 25.270,68. — fonte: site do Cebraspe.",
    "publicado_em": "2026-12-10",
-   "verificado_em": "2026-12-24T01:40:35.664Z",
-   "visto_em": "2026-12-24T01:40:35.664Z",
+   "verificado_em": "2026-12-24T16:39:04.071Z",
+   "visto_em": "2026-12-24T16:39:04.071Z",
    "edital_lido": {
     "em": "2026-12-14T01:06:31.266Z",
     "metodo": "regras"
@@ -6058,8 +6110,8 @@
    "fonte_url": "https://www.cebraspe.org.br/concursos/SESAU_AL_26",
    "observacoes": "SESAU AL 26. Salário até R$ 5.757,15. — fonte: site do Cebraspe.",
    "publicado_em": "2026-12-10",
-   "verificado_em": "2026-12-24T01:40:36.814Z",
-   "visto_em": "2026-12-24T01:40:36.814Z"
+   "verificado_em": "2026-12-24T16:39:05.234Z",
+   "visto_em": "2026-12-24T16:39:05.234Z"
   },
   {
    "id": "cebraspe:tc_df_26_analista",
@@ -6089,8 +6141,8 @@
    "fonte_url": "https://www.cebraspe.org.br/concursos/TC_DF_26_ANALISTA",
    "observacoes": "TC DF 26 ANALISTA. Salário até R$ 14.990,41. — fonte: site do Cebraspe.",
    "publicado_em": "2026-12-10",
-   "verificado_em": "2026-12-24T01:40:37.977Z",
-   "visto_em": "2026-12-24T01:40:37.977Z"
+   "verificado_em": "2026-12-24T16:39:06.426Z",
+   "visto_em": "2026-12-24T16:39:06.426Z"
   },
   {
    "id": "cebraspe:tce_ac_26",
@@ -6120,8 +6172,8 @@
    "fonte_url": "https://www.cebraspe.org.br/concursos/TCE_AC_26",
    "observacoes": "TCE AC 26. Salário até R$ 39.753,22. — fonte: site do Cebraspe.",
    "publicado_em": "2026-12-10",
-   "verificado_em": "2026-12-24T01:40:39.098Z",
-   "visto_em": "2026-12-24T01:40:39.098Z",
+   "verificado_em": "2026-12-24T16:39:07.637Z",
+   "visto_em": "2026-12-24T16:39:07.637Z",
    "edital_lido": {
     "em": "2026-12-14T01:06:34.535Z",
     "metodo": "regras"
@@ -6215,8 +6267,8 @@
    "fonte_url": "https://www.cebraspe.org.br/concursos/TCE_MA_26",
    "observacoes": "TCE MA 26. Salário até R$ 20.112,20. — fonte: site do Cebraspe.",
    "publicado_em": "2026-12-10",
-   "verificado_em": "2026-12-24T01:40:40.264Z",
-   "visto_em": "2026-12-24T01:40:40.264Z"
+   "verificado_em": "2026-12-24T16:39:08.837Z",
+   "visto_em": "2026-12-24T16:39:08.837Z"
   },
   {
    "id": "cebraspe:tce_ms_25_conselheiro",
@@ -6246,8 +6298,8 @@
    "fonte_url": "https://www.cebraspe.org.br/concursos/TCE_MS_25_CONSELHEIRO",
    "observacoes": "TCE MS 25 CONSELHEIRO. Salário até R$ 39.753,22. — fonte: site do Cebraspe.",
    "publicado_em": "2026-12-10",
-   "verificado_em": "2026-12-24T01:40:41.418Z",
-   "visto_em": "2026-12-24T01:40:41.418Z"
+   "verificado_em": "2026-12-24T16:39:10.027Z",
+   "visto_em": "2026-12-24T16:39:10.027Z"
   },
   {
    "id": "cebraspe:tcu_25_aufc",
@@ -6277,8 +6329,8 @@
    "fonte_url": "https://www.cebraspe.org.br/concursos/TCU_25_AUFC",
    "observacoes": "TCU 25 AUFC. Salário até R$ 26.159,01. — fonte: site do Cebraspe.",
    "publicado_em": "2026-12-10",
-   "verificado_em": "2026-12-24T01:40:42.579Z",
-   "visto_em": "2026-12-24T01:40:42.579Z"
+   "verificado_em": "2026-12-24T16:39:11.213Z",
+   "visto_em": "2026-12-24T16:39:11.213Z"
   },
   {
    "id": "cebraspe:tj_ba_25_notarios",
@@ -6308,8 +6360,8 @@
    "fonte_url": "https://www.cebraspe.org.br/concursos/TJ_BA_25_NOTARIOS",
    "observacoes": "TJ BA 25 NOTÁRIOS. — fonte: site do Cebraspe.",
    "publicado_em": "2026-12-10",
-   "verificado_em": "2026-12-24T01:40:43.768Z",
-   "visto_em": "2026-12-24T01:40:43.768Z"
+   "verificado_em": "2026-12-24T16:39:12.406Z",
+   "visto_em": "2026-12-24T16:39:12.406Z"
   },
   {
    "id": "cebraspe:tj_mt_25_notarios",
@@ -6339,8 +6391,8 @@
    "fonte_url": "https://www.cebraspe.org.br/concursos/TJ_MT_25_NOTARIOS",
    "observacoes": "TJ MT 25 NOTARIOS. — fonte: site do Cebraspe.",
    "publicado_em": "2026-12-10",
-   "verificado_em": "2026-12-24T01:40:44.929Z",
-   "visto_em": "2026-12-24T01:40:44.929Z"
+   "verificado_em": "2026-12-24T16:39:13.578Z",
+   "visto_em": "2026-12-24T16:39:13.578Z"
   },
   {
    "id": "cebraspe:tj_ro_25_notarios",
@@ -6370,8 +6422,8 @@
    "fonte_url": "https://www.cebraspe.org.br/concursos/TJ_RO_25_NOTARIOS",
    "observacoes": "TJ RO 25 NOTÁRIOS. — fonte: site do Cebraspe.",
    "publicado_em": "2026-12-10",
-   "verificado_em": "2026-12-24T01:40:46.094Z",
-   "visto_em": "2026-12-24T01:40:46.094Z"
+   "verificado_em": "2026-12-24T16:39:14.745Z",
+   "visto_em": "2026-12-24T16:39:14.745Z"
   },
   {
    "id": "cebraspe:tj_rr_25",
@@ -6401,8 +6453,8 @@
    "fonte_url": "https://www.cebraspe.org.br/concursos/TJ_RR_25",
    "observacoes": "TJ RR 25 NOTARIOS. — fonte: site do Cebraspe.",
    "publicado_em": "2026-12-10",
-   "verificado_em": "2026-12-24T01:40:47.255Z",
-   "visto_em": "2026-12-24T01:40:47.255Z"
+   "verificado_em": "2026-12-24T16:39:15.916Z",
+   "visto_em": "2026-12-24T16:39:15.916Z"
   },
   {
    "id": "cebraspe:udesc_26",
@@ -6476,8 +6528,8 @@
    "fonte_url": "https://www.cebraspe.org.br/concursos/UDESC_26",
    "observacoes": "UDESC 26. — fonte: site do Cebraspe.",
    "publicado_em": "2026-12-10",
-   "verificado_em": "2026-12-24T01:40:48.409Z",
-   "visto_em": "2026-12-24T01:40:48.409Z",
+   "verificado_em": "2026-12-24T16:39:17.086Z",
+   "visto_em": "2026-12-24T16:39:17.086Z",
    "edital_lido": {
     "em": "2026-12-10T19:00:20.306Z",
     "metodo": "ia"
@@ -6547,8 +6599,8 @@
    "fonte_url": "https://www.cebraspe.org.br/concursos/UNCISAL_26",
    "observacoes": "UNCISAL 26. Salário até R$ 9.097,49. — fonte: site do Cebraspe.",
    "publicado_em": "2026-12-10",
-   "verificado_em": "2026-12-24T01:40:49.603Z",
-   "visto_em": "2026-12-24T01:40:49.603Z"
+   "verificado_em": "2026-12-24T16:39:18.258Z",
+   "visto_em": "2026-12-24T16:39:18.258Z"
   },
   {
    "id": "cebraspe:une_al_26",
@@ -6622,8 +6674,8 @@
    "fonte_url": "https://www.cebraspe.org.br/concursos/UNE_AL_26",
    "observacoes": "UNE AL 26. Salário até R$ 5.324,13. — fonte: site do Cebraspe.",
    "publicado_em": "2026-12-10",
-   "verificado_em": "2026-12-24T01:40:50.773Z",
-   "visto_em": "2026-12-24T01:40:50.773Z"
+   "verificado_em": "2026-12-24T16:39:19.433Z",
+   "visto_em": "2026-12-24T16:39:19.433Z"
   },
   {
    "id": "sp:5c6f1f6f-d208-4454-4749-08df5578781a",
@@ -8351,8 +8403,8 @@
    "fonte_url": "https://www.institutoaocp.org.br/concursos/730",
    "observacoes": "Concurso Público IFG EBTT (DOCENTE) - Divulgado o Edital de Abertura. Período para solicitação de isenção da taxa de inscrição. INSCRIÇÕES ABERTAS das 09h do dia 17/12/2026 até 23h59 do dia 14/01/2027. — fonte: site do Instituto AOCP.",
    "publicado_em": "2026-12-03",
-   "verificado_em": "2026-12-24T01:38:57.484Z",
-   "visto_em": "2026-12-24T01:38:57.484Z",
+   "verificado_em": "2026-12-24T16:37:25.912Z",
+   "visto_em": "2026-12-24T16:37:25.912Z",
    "edital_lido": {
     "em": "2026-12-03T12:17:12.342Z",
     "metodo": "regras"
@@ -9371,7 +9423,7 @@
    "observacoes": "Edital 01/2023 — Diário Oficial do Município de Capela, edição 1452/2026.",
    "publicado_em": "2026-12-02",
    "verificado_em": "2026-12-03T12:08:58.489Z",
-   "visto_em": "2026-12-24T01:46:20.885Z"
+   "visto_em": "2026-12-24T16:41:57.997Z"
   },
   {
    "id": "sp:43c58387-db3d-43a0-93a4-08df2e916917",
@@ -12286,8 +12338,8 @@
    "fonte_url": "https://www.institutoaocp.org.br/concursos/proseleta-3",
    "observacoes": "POLÍCIA MILITAR DE SANTA CATARINA - PMSC - Edital 002/CCP/2026 - CFP — fonte: site do Instituto AOCP.",
    "publicado_em": "2026-11-16",
-   "verificado_em": "2026-12-24T01:39:38.204Z",
-   "visto_em": "2026-12-24T01:39:38.204Z"
+   "verificado_em": "2026-12-24T16:38:06.027Z",
+   "visto_em": "2026-12-24T16:38:06.027Z"
   },
   {
    "id": "aocp:714",
@@ -12311,8 +12363,8 @@
    "fonte_url": "https://www.institutoaocp.org.br/concursos/714",
    "observacoes": "Concurso Público nº 001/2026 - Polícia Militar de Pernambuco (PMPE) - Publicado o Edital de Deferimento das Inscrições - Pós-Recursos - Soldado QPMG, 2º Tenente QOPM e 2º Tenente QOD Dentista. — fonte: site do Instituto AOCP.",
    "publicado_em": "2026-11-16",
-   "verificado_em": "2026-12-24T01:39:11.149Z",
-   "visto_em": "2026-12-24T01:39:11.149Z",
+   "verificado_em": "2026-12-24T16:37:39.364Z",
+   "visto_em": "2026-12-24T16:37:39.364Z",
    "cargos": [
     {
      "nome": "Oficiais Policiais Militares",
@@ -12358,8 +12410,8 @@
    "fonte_url": "https://www.institutoaocp.org.br/concursos/715",
    "observacoes": "Concurso Público nº 002/2026 - Corpo de Bombeiros Militar de Pernambuco (CBMPE) - Publicado o Edital de Deferimento das Inscrições - Pós-Recursos. — fonte: site do Instituto AOCP.",
    "publicado_em": "2026-11-16",
-   "verificado_em": "2026-12-24T01:39:09.786Z",
-   "visto_em": "2026-12-24T01:39:09.786Z",
+   "verificado_em": "2026-12-24T16:37:38.043Z",
+   "visto_em": "2026-12-24T16:37:38.043Z",
    "cargos": [
     {
      "nome": "Oficiais Combatente",
@@ -12397,8 +12449,8 @@
    "fonte_url": "https://www.institutoaocp.org.br/concursos/701",
    "observacoes": "Concurso Público Nº 03/2026 - Corpo de Bombeiros e Polícia Militar do Estado da Bahia - Concurso suspenso, em breve novas atualizações. — fonte: site do Instituto AOCP.",
    "publicado_em": "2026-11-16",
-   "verificado_em": "2026-12-24T01:39:02.934Z",
-   "visto_em": "2026-12-24T01:39:02.934Z",
+   "verificado_em": "2026-12-24T16:37:31.232Z",
+   "visto_em": "2026-12-24T16:37:31.232Z",
    "cargos": [
     {
      "nome": "Oficial Médico",
@@ -12436,8 +12488,8 @@
    "fonte_url": "https://www.institutoaocp.org.br/concursos/720",
    "observacoes": "Concurso Público nº 01/2026 - Divulgação do Edital de Horário e Local de Realização da Prova Objetiva. — fonte: site do Instituto AOCP.",
    "publicado_em": "2026-11-16",
-   "verificado_em": "2026-12-24T01:39:07.082Z",
-   "visto_em": "2026-12-24T01:39:07.082Z",
+   "verificado_em": "2026-12-24T16:37:35.361Z",
+   "visto_em": "2026-12-24T16:37:35.361Z",
    "edital_lido": {
     "em": "2026-11-30T23:00:48.848Z",
     "metodo": "ia"
@@ -12495,8 +12547,8 @@
    "fonte_url": "https://www.institutoaocp.org.br/concursos/717",
    "observacoes": "Concurso Público nº 5/2026 - Cargos de Nível Médio, Técnico e Superior - Divulgado o Edital de deferimento das inscrições. — fonte: site do Instituto AOCP.",
    "publicado_em": "2026-11-16",
-   "verificado_em": "2026-12-24T01:39:08.428Z",
-   "visto_em": "2026-12-24T01:39:08.428Z",
+   "verificado_em": "2026-12-24T16:37:36.703Z",
+   "visto_em": "2026-12-24T16:37:36.703Z",
    "cargos": [
     {
      "nome": "Assistente de Aluno",
@@ -12606,8 +12658,8 @@
    "fonte_url": "https://www.institutoaocp.org.br/concursos/713",
    "observacoes": "Edital de Abertura n° 001/2026. Divulgado o edital de deferimento das inscrições. — fonte: site do Instituto AOCP.",
    "publicado_em": "2026-11-16",
-   "verificado_em": "2026-12-24T01:39:12.501Z",
-   "visto_em": "2026-12-24T01:39:12.501Z",
+   "verificado_em": "2026-12-24T16:37:40.688Z",
+   "visto_em": "2026-12-24T16:37:40.688Z",
    "cargos": [
     {
      "nome": "Médico II – Cirurgia Pediátrica",
@@ -12649,8 +12701,8 @@
    "fonte_url": "https://www.institutoaocp.org.br/concursos/712",
    "observacoes": "Concurso Público Nº 002/2026 - Cargos de Nível Técnico - Divulgados o Gabarito Preliminar e o Caderno de Questões da Prova Objetiva. — fonte: site do Instituto AOCP.",
    "publicado_em": "2026-11-16",
-   "verificado_em": "2026-12-24T01:39:13.853Z",
-   "visto_em": "2026-12-24T01:39:13.853Z"
+   "verificado_em": "2026-12-24T16:37:42.044Z",
+   "visto_em": "2026-12-24T16:37:42.044Z"
   },
   {
    "id": "aocp:711",
@@ -12674,8 +12726,8 @@
    "fonte_url": "https://www.institutoaocp.org.br/concursos/711",
    "observacoes": "Concurso Público Nº 003/2026 - Cargos de Nível Superior - Divulgados o Gabarito Preliminar e o Caderno de Questões da Prova Objetiva. — fonte: site do Instituto AOCP.",
    "publicado_em": "2026-11-16",
-   "verificado_em": "2026-12-24T01:39:15.199Z",
-   "visto_em": "2026-12-24T01:39:15.199Z"
+   "verificado_em": "2026-12-24T16:37:43.360Z",
+   "visto_em": "2026-12-24T16:37:43.360Z"
   },
   {
    "id": "aocp:709",
@@ -12699,8 +12751,8 @@
    "fonte_url": "https://www.institutoaocp.org.br/concursos/709",
    "observacoes": "Concurso Público Nº 001/2026 - Cargos de Nível Médio - Divulgados o Gabarito Preliminar e o Caderno de Questões da Prova Objetiva. — fonte: site do Instituto AOCP.",
    "publicado_em": "2026-11-16",
-   "verificado_em": "2026-12-24T01:39:16.545Z",
-   "visto_em": "2026-12-24T01:39:16.545Z"
+   "verificado_em": "2026-12-24T16:37:44.693Z",
+   "visto_em": "2026-12-24T16:37:44.693Z"
   },
   {
    "id": "aocp:706",
@@ -12724,8 +12776,8 @@
    "fonte_url": "https://www.institutoaocp.org.br/concursos/706",
    "observacoes": "Concurso Público Nº 02/2026 - Polícia Civil do Estado da Bahia - Divulgado o Gabarito Preliminar e os Cadernos de Questões da Prova Objetiva. Prazo para recurso das 00h00 do dia 08/12/2026 até 23h59 do dia 09/12/2026. — fonte: site do Instituto AOCP.",
    "publicado_em": "2026-11-16",
-   "verificado_em": "2026-12-24T01:39:17.886Z",
-   "visto_em": "2026-12-24T01:39:17.886Z"
+   "verificado_em": "2026-12-24T16:37:46.005Z",
+   "visto_em": "2026-12-24T16:37:46.005Z"
   },
   {
    "id": "aocp:690",
@@ -12820,8 +12872,8 @@
    "fonte_url": "https://www.institutoaocp.org.br/concursos/672",
    "observacoes": "Concurso Público Nº 01/2025. Curso de Formação Técnico-Profissional em andamento. — fonte: site do Instituto AOCP.",
    "publicado_em": "2026-11-16",
-   "verificado_em": "2026-12-24T01:39:19.327Z",
-   "visto_em": "2026-12-24T01:39:19.327Z",
+   "verificado_em": "2026-12-24T16:37:47.391Z",
+   "visto_em": "2026-12-24T16:37:47.391Z",
    "cargos": [
     {
      "nome": "Policial Penal",
@@ -12855,8 +12907,8 @@
    "fonte_url": "https://www.institutoaocp.org.br/concursos/669",
    "observacoes": "Edital de Abertura nº 2/2025. Divulgado o Edital de Resultado Provisório da Avaliação Psicológica. — fonte: site do Instituto AOCP.",
    "publicado_em": "2026-11-16",
-   "verificado_em": "2026-12-24T01:39:20.677Z",
-   "visto_em": "2026-12-24T01:39:20.677Z",
+   "verificado_em": "2026-12-24T16:37:48.717Z",
+   "visto_em": "2026-12-24T16:37:48.717Z",
    "cargos": [
     {
      "nome": "GUARDA MUNICIPAL",
@@ -12890,8 +12942,8 @@
    "fonte_url": "https://www.institutoaocp.org.br/concursos/664",
    "observacoes": "Concurso Público nº 004/2025 – Breve, divulgação do Procedimento de Heteroidenticação dos Candidatos Pretos e Pardos. — fonte: site do Instituto AOCP.",
    "publicado_em": "2026-11-16",
-   "verificado_em": "2026-12-24T01:39:22.040Z",
-   "visto_em": "2026-12-24T01:39:22.040Z",
+   "verificado_em": "2026-12-24T16:37:50.056Z",
+   "visto_em": "2026-12-24T16:37:50.056Z",
    "cargos": [
     {
      "nome": "Policial Penal",
@@ -12925,8 +12977,8 @@
    "fonte_url": "https://www.institutoaocp.org.br/concursos/635",
    "observacoes": "Edital de Abertura nº 001/2025 – Divulgado o Edital de Convocação para o procedimento de Heteroidentificação - Candidatos Negros e Indígenas. — fonte: site do Instituto AOCP.",
    "publicado_em": "2026-11-16",
-   "verificado_em": "2026-12-24T01:39:23.389Z",
-   "visto_em": "2026-12-24T01:39:23.389Z",
+   "verificado_em": "2026-12-24T16:37:51.371Z",
+   "visto_em": "2026-12-24T16:37:51.371Z",
    "cargos": [
     {
      "nome": "Especialista em Orizicultura",
@@ -12964,8 +13016,8 @@
    "fonte_url": "https://www.institutoaocp.org.br/concursos/632",
    "observacoes": "Edital de Abertura TJPA nº 01/2025 - Divulgado o Gabarito pós-recursos e o Edital de resultado da Prova Objetiva. — fonte: site do Instituto AOCP.",
    "publicado_em": "2026-11-16",
-   "verificado_em": "2026-12-24T01:39:24.734Z",
-   "visto_em": "2026-12-24T01:39:24.734Z"
+   "verificado_em": "2026-12-24T16:37:52.695Z",
+   "visto_em": "2026-12-24T16:37:52.695Z"
   },
   {
    "id": "aocp:628",
@@ -12989,8 +13041,8 @@
    "fonte_url": "https://www.institutoaocp.org.br/concursos/628",
    "observacoes": "Edital de Abertura nº 001/2025 - Publicado o Edital nº 007/2026 (Resultado Preliminar da Prova de Redação) em 15/12/2026. — fonte: site do Instituto AOCP.",
    "publicado_em": "2026-11-16",
-   "verificado_em": "2026-12-24T01:39:26.079Z",
-   "visto_em": "2026-12-24T01:39:26.079Z"
+   "verificado_em": "2026-12-24T16:37:54.005Z",
+   "visto_em": "2026-12-24T16:37:54.005Z"
   },
   {
    "id": "aocp:620",
@@ -13014,8 +13066,8 @@
    "fonte_url": "https://www.institutoaocp.org.br/concursos/620",
    "observacoes": "Edital de Abertura nº01/2024 – Divulgado o Edital de Homologação do Resultado Final e Classificação. — fonte: site do Instituto AOCP.",
    "publicado_em": "2026-11-16",
-   "verificado_em": "2026-12-24T01:39:27.458Z",
-   "visto_em": "2026-12-24T01:39:27.458Z"
+   "verificado_em": "2026-12-24T16:37:55.322Z",
+   "visto_em": "2026-12-24T16:37:55.322Z"
   },
   {
    "id": "aocp:604",
@@ -13039,8 +13091,8 @@
    "fonte_url": "https://www.institutoaocp.org.br/concursos/604",
    "observacoes": "Edital de Abertura nº 001/2024 - Divulgado o Resultado e Classificação. — fonte: site do Instituto AOCP.",
    "publicado_em": "2026-11-16",
-   "verificado_em": "2026-12-24T01:39:28.809Z",
-   "visto_em": "2026-12-24T01:39:28.809Z",
+   "verificado_em": "2026-12-24T16:37:56.763Z",
+   "visto_em": "2026-12-24T16:37:56.763Z",
    "cargos": [
     {
      "nome": "Policial Penal",
@@ -13074,8 +13126,8 @@
    "fonte_url": "https://www.institutoaocp.org.br/concursos/425",
    "observacoes": "Edital de Abertura n°004/2022 - Cargo de Soldado Combatente - Divulgado o Edital de Homologação do Resultado Final do Concurso. — fonte: site do Instituto AOCP.",
    "publicado_em": "2026-11-16",
-   "verificado_em": "2026-12-24T01:39:30.149Z",
-   "visto_em": "2026-12-24T01:39:30.149Z"
+   "verificado_em": "2026-12-24T16:37:58.086Z",
+   "visto_em": "2026-12-24T16:37:58.086Z"
   },
   {
    "id": "aocp:418",
@@ -13099,8 +13151,8 @@
    "fonte_url": "https://www.institutoaocp.org.br/concursos/418",
    "observacoes": "Edital de Abertura n°004/2022 - Cargo de Cadete - Divulgado o Edital de Homologação do Resultado Final do Concurso. — fonte: site do Instituto AOCP.",
    "publicado_em": "2026-11-16",
-   "verificado_em": "2026-12-24T01:39:31.499Z",
-   "visto_em": "2026-12-24T01:39:31.499Z"
+   "verificado_em": "2026-12-24T16:37:59.413Z",
+   "visto_em": "2026-12-24T16:37:59.413Z"
   },
   {
    "id": "aocp:400",
@@ -13124,8 +13176,8 @@
    "fonte_url": "https://www.institutoaocp.org.br/concursos/400",
    "observacoes": "Edital de Abertura 003/2022 - Cargo: Cadete e 2º Tenente QOS - Divulgado o Edital de Resultado e Classificação dos Candidatos. — fonte: site do Instituto AOCP.",
    "publicado_em": "2026-11-16",
-   "verificado_em": "2026-12-24T01:39:32.841Z",
-   "visto_em": "2026-12-24T01:39:32.841Z"
+   "verificado_em": "2026-12-24T16:38:00.733Z",
+   "visto_em": "2026-12-24T16:38:00.733Z"
   },
   {
    "id": "aocp:396",
@@ -13149,8 +13201,8 @@
    "fonte_url": "https://www.institutoaocp.org.br/concursos/396",
    "observacoes": "Edital de Abertura 002/2022 - Cargo: Soldado 2º Classe Combatente e Músico - Divulgado o Resultado Final e Classificação. — fonte: site do Instituto AOCP.",
    "publicado_em": "2026-11-16",
-   "verificado_em": "2026-12-24T01:39:34.193Z",
-   "visto_em": "2026-12-24T01:39:34.193Z"
+   "verificado_em": "2026-12-24T16:38:02.053Z",
+   "visto_em": "2026-12-24T16:38:02.053Z"
   },
   {
    "id": "aocp:259",
@@ -13174,8 +13226,8 @@
    "fonte_url": "https://www.institutoaocp.org.br/concursos/259",
    "observacoes": "Edital de Abertura nº 001/2020. — fonte: site do Instituto AOCP.",
    "publicado_em": "2026-11-16",
-   "verificado_em": "2026-12-24T01:39:35.533Z",
-   "visto_em": "2026-12-24T01:39:35.533Z"
+   "verificado_em": "2026-12-24T16:38:03.384Z",
+   "visto_em": "2026-12-24T16:38:03.384Z"
   },
   {
    "id": "aocp:26",
@@ -13199,8 +13251,8 @@
    "fonte_url": "https://www.institutoaocp.org.br/concursos/26",
    "observacoes": "Edital de Abertura nº 198/2013 - Divulgado o Edital Nº 100/2022 - CONVOCAÇÃO PARA AVALIAÇÃO PSICOLÓGICA SUB JUDICE. — fonte: site do Instituto AOCP.",
    "publicado_em": "2026-11-16",
-   "verificado_em": "2026-12-24T01:39:36.874Z",
-   "visto_em": "2026-12-24T01:39:36.874Z"
+   "verificado_em": "2026-12-24T16:38:04.725Z",
+   "visto_em": "2026-12-24T16:38:04.725Z"
   },
   {
    "id": "sp:6c318941-6e32-49e5-df65-08df2e3e9a56",
@@ -13432,8 +13484,8 @@
    "fonte_url": "https://www.institutoaocp.org.br/concursos/724",
    "observacoes": "Concurso Público IFG TAE – Divulgado o Edital de deferimento das solicitações de isenção da taxa de inscrição. INSCRIÇÕES ABERTAS. — fonte: site do Instituto AOCP.",
    "publicado_em": "2026-11-16",
-   "verificado_em": "2026-12-24T01:39:04.263Z",
-   "visto_em": "2026-12-24T01:39:04.263Z",
+   "verificado_em": "2026-12-24T16:37:32.562Z",
+   "visto_em": "2026-12-24T16:37:32.562Z",
    "edital_lido": {
     "em": "2026-11-29T02:21:16.484Z",
     "metodo": "ia"

@@ -6809,15 +6809,15 @@
  "https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/comunicado-concurso-n-003-2026-de-16-de-dezembro-de-2026-2026121813421141662371570": {
   "cargos": [
    {
-    "nome": "Livre-Docente - Ecologia, conservação e evolução de ambientes recifais",
+    "nome": "Professor Doutor",
     "vagas": null
    }
   ],
   "vagas": null,
   "prova": null,
   "metodo": "ia",
-  "em": "2026-12-23T01:37:13.368Z",
-  "tentativas": 2
+  "em": "2026-12-24T01:51:55.909Z",
+  "tentativas": 3
  },
  "https://cdn.cebraspe.org.br/concursos/ANPD_26/arquivos/377D9A2E4AD60C674546E6DD5AA50A1989AFE4FCADDB7868CEB38F4B39233F02.pdf": {
   "cargos": [
@@ -6841,61 +6841,61 @@
   "vagas": 50,
   "prova": null,
   "metodo": "ia",
-  "em": "2026-12-23T01:38:33.865Z",
-  "tentativas": 2
+  "em": "2026-12-24T01:53:47.042Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/executivo/secretaria-da-saude/edital-n-35-de-18-de-dezembro-de-2026-20261218133581162371133": {
   "cargos": [
    {
-    "nome": "Anticorpos Monoclonais para Uso Médico",
+    "nome": "Pesquisador Científico I - Anticorpos Monoclonais para Uso Médico",
     "vagas": null
    },
    {
-    "nome": "Biotecnologia",
+    "nome": "Pesquisador Científico I - Biotecnologia",
     "vagas": null
    },
    {
-    "nome": "Desenvolvimento de Plataformas de Vacinas de Nova Geração",
+    "nome": "Pesquisador Científico I - Desenvolvimento de Plataformas de Vacinas de Nova Ger",
     "vagas": null
    },
    {
-    "nome": "Desenvolvimento de Processo",
+    "nome": "Pesquisador Científico I - Desenvolvimento de Processo",
     "vagas": null
    },
    {
-    "nome": "Estudos Não Clínicos",
+    "nome": "Pesquisador Científico I - Estudos Não Clínicos",
     "vagas": null
    },
    {
-    "nome": "Formulação de Produtos Biológicos",
+    "nome": "Pesquisador Científico I - Formulação de Produtos Biológicos",
     "vagas": null
    },
    {
-    "nome": "Museologia",
+    "nome": "Pesquisador Científico I - Museologia",
     "vagas": null
    },
    {
-    "nome": "Toxinologia",
+    "nome": "Pesquisador Científico I - Toxinologia",
     "vagas": null
    },
    {
-    "nome": "Vacinologia",
+    "nome": "Pesquisador Científico I - Vacinologia",
     "vagas": null
    },
    {
-    "nome": "Vacinologia de Sistemas",
+    "nome": "Pesquisador Científico I - Vacinologia de Sistemas",
     "vagas": null
    },
    {
-    "nome": "Virologia",
+    "nome": "Pesquisador Científico I - Virologia",
     "vagas": null
    }
   ],
   "vagas": 11,
   "prova": null,
   "metodo": "ia",
-  "em": "2026-12-23T01:41:44.662Z",
-  "tentativas": 2
+  "em": "2026-12-24T01:53:56.049Z",
+  "tentativas": 3
  },
  "https://diofe.portal.ap.gov.br/portal/visualizacoes/pdf/10208/#e:10208/#p:609": {
   "erro": "sem texto (PDF escaneado?)",
@@ -6917,8 +6917,8 @@
   "vagas": 1,
   "prova": null,
   "metodo": "ia",
-  "em": "2026-12-22T17:05:27.959Z",
-  "tentativas": 1
+  "em": "2026-12-24T01:52:04.263Z",
+  "tentativas": 2
  },
  "https://www.in.gov.br/web/dou/-/edital-ufsm-n-282-de-22-de-dezembro-de-2026-752364292": {
   "erro": "não baixou",
@@ -6970,6 +6970,16 @@
   "prova": null,
   "metodo": "regras",
   "em": "2026-12-23T17:05:08.933Z",
+  "tentativas": 1
+ },
+ "https://diofe.portal.ap.gov.br/portal/visualizacoes/pdf/10210/#e:10210/#p:55": {
+  "erro": "sem texto (PDF escaneado?)",
+  "em": "2026-12-24T01:51:57.924Z",
+  "tentativas": 1
+ },
+ "https://diofe.portal.ap.gov.br/portal/visualizacoes/pdf/10210/#e:10210/#p:23": {
+  "erro": "sem texto (PDF escaneado?)",
+  "em": "2026-12-24T01:51:59.180Z",
   "tentativas": 1
  }
 }

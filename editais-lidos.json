@@ -6899,13 +6899,13 @@
  },
  "https://diofe.portal.ap.gov.br/portal/visualizacoes/pdf/10208/#e:10208/#p:609": {
   "erro": "sem texto (PDF escaneado?)",
-  "em": "2026-12-23T17:01:33.809Z",
-  "tentativas": 2
+  "em": "2026-12-25T01:41:05.310Z",
+  "tentativas": 3
  },
  "https://diofe.portal.ap.gov.br/portal/visualizacoes/pdf/10208/#e:10208/#p:399": {
   "erro": "sem texto (PDF escaneado?)",
-  "em": "2026-12-23T17:01:35.026Z",
-  "tentativas": 2
+  "em": "2026-12-25T01:41:06.510Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/executivo/universidade-estadual-paulista/edital-n-543-2026-de-21-de-dezembro-de-2026-202612211344416162373717": {
   "cargos": [
@@ -6921,56 +6921,93 @@
   "tentativas": 2
  },
  "https://www.in.gov.br/web/dou/-/edital-ufsm-n-282-de-22-de-dezembro-de-2026-752364292": {
-  "erro": "não baixou",
-  "em": "2026-12-23T17:01:31.657Z",
-  "tentativas": 1
+  "cargos": [
+   {
+    "nome": "Professor Assistente - Ciências da Saúde/Odontologia/Cirurgia Buco-Maxilo-Facial",
+    "vagas": 1
+   },
+   {
+    "nome": "Professor Assistente - Linguística, Letras e Artes/Letras (com ênfase em Francês",
+    "vagas": 1
+   },
+   {
+    "nome": "Professor Assistente - Ciências Agrárias/Agronomia/Ciência do Solo/Química do So",
+    "vagas": 1
+   },
+   {
+    "nome": "Professor Assistente - Engenharias/Engenharia Elétrica/Telecomunicações/Teoria E",
+    "vagas": 1
+   },
+   {
+    "nome": "Professor Assistente - Ciências Sociais Aplicadas/Comunicação/Relações Públicas ",
+    "vagas": 1
+   }
+  ],
+  "vagas": 5,
+  "prova": "2027-03-09",
+  "metodo": "ia",
+  "em": "2026-12-25T01:40:06.920Z",
+  "tentativas": 2
  },
  "https://www.in.gov.br/web/dou/-/edital-de-17-de-dezembro-de-2026-751105416": {
-  "erro": "não baixou",
-  "em": "2026-12-23T17:01:40.531Z",
-  "tentativas": 1
+  "cargos": [
+   {
+    "nome": "Militar da ativa",
+    "vagas": 1000
+   }
+  ],
+  "vagas": 1000,
+  "prova": null,
+  "metodo": "ia",
+  "em": "2026-12-25T01:44:16.318Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/secretaria-da-saude/concurso-n-38-2026-de-22-de-dezembro-de-2026-202612221335222742377801": {
   "cargos": [
    {
-    "nome": "TÉCNICO DE ENFERMAGEM",
+    "nome": "Técnico de Enfermagem",
     "vagas": null
    }
   ],
   "vagas": null,
   "prova": null,
   "metodo": "ia",
-  "em": "2026-12-23T17:02:32.699Z",
-  "tentativas": 1
+  "em": "2026-12-25T01:40:22.558Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/secretaria-da-saude/concurso-n-37-2026-de-22-de-dezembro-de-2026-202612221335222742377668": {
   "cargos": [
    {
-    "nome": "AGENTE TÉCNICO DE ASSISTÊNCIA À SAÚDE (BIOLOGISTA)",
+    "nome": "Agente Técnico de Assistência à Saúde (Biologista)",
     "vagas": null
    }
   ],
   "vagas": null,
   "prova": null,
   "metodo": "ia",
-  "em": "2026-12-23T17:03:01.336Z",
-  "tentativas": 1
+  "em": "2026-12-25T01:40:50.252Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/secretaria-da-saude/concurso-n-39-2026-de-22-de-dezembro-de-2026-202612221335222742377614": {
-  "cargos": [],
+  "cargos": [
+   {
+    "nome": "Agente Técnico de Assistência à Saúde (Fisioterapeuta)",
+    "vagas": null
+   }
+  ],
   "vagas": null,
   "prova": null,
-  "metodo": "regras",
-  "em": "2026-12-23T17:03:39.921Z",
-  "tentativas": 1
+  "metodo": "ia",
+  "em": "2026-12-25T01:40:57.808Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/municipios/sao-miguel-arcanjo/concurso-publico-02-2026-20261222315671242377322": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-12-23T17:05:08.933Z",
-  "tentativas": 1
+  "em": "2026-12-25T01:41:03.621Z",
+  "tentativas": 2
  },
  "https://diofe.portal.ap.gov.br/portal/visualizacoes/pdf/10210/#e:10210/#p:55": {
   "erro": "sem texto (PDF escaneado?)",

@@ -6917,8 +6917,8 @@
   "vagas": 1,
   "prova": null,
   "metodo": "ia",
-  "em": "2026-12-24T01:52:04.263Z",
-  "tentativas": 2
+  "em": "2026-12-25T16:48:40.167Z",
+  "tentativas": 3
  },
  "https://www.in.gov.br/web/dou/-/edital-ufsm-n-282-de-22-de-dezembro-de-2026-752364292": {
   "cargos": [
@@ -7011,12 +7011,12 @@
  },
  "https://diofe.portal.ap.gov.br/portal/visualizacoes/pdf/10210/#e:10210/#p:55": {
   "erro": "sem texto (PDF escaneado?)",
-  "em": "2026-12-24T01:51:57.924Z",
-  "tentativas": 1
+  "em": "2026-12-25T16:47:06.678Z",
+  "tentativas": 2
  },
  "https://diofe.portal.ap.gov.br/portal/visualizacoes/pdf/10210/#e:10210/#p:23": {
   "erro": "sem texto (PDF escaneado?)",
-  "em": "2026-12-24T01:51:59.180Z",
-  "tentativas": 1
+  "em": "2026-12-25T16:47:07.864Z",
+  "tentativas": 2
  }
 }

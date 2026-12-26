@@ -6959,55 +6959,55 @@
   "vagas": 1000,
   "prova": null,
   "metodo": "ia",
-  "em": "2026-12-25T01:44:16.318Z",
-  "tentativas": 2
+  "em": "2026-12-26T15:57:03.156Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/executivo/secretaria-da-saude/concurso-n-38-2026-de-22-de-dezembro-de-2026-202612221335222742377801": {
   "cargos": [
    {
-    "nome": "Técnico de Enfermagem",
+    "nome": "TÉCNICO DE ENFERMAGEM",
     "vagas": null
    }
   ],
   "vagas": null,
   "prova": null,
   "metodo": "ia",
-  "em": "2026-12-25T01:40:22.558Z",
-  "tentativas": 2
+  "em": "2026-12-26T15:51:28.326Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/executivo/secretaria-da-saude/concurso-n-37-2026-de-22-de-dezembro-de-2026-202612221335222742377668": {
   "cargos": [
    {
-    "nome": "Agente Técnico de Assistência à Saúde (Biologista)",
+    "nome": "AGENTE TÉCNICO DE ASSISTÊNCIA À SAÚDE (BIOLOGISTA)",
     "vagas": null
    }
   ],
   "vagas": null,
   "prova": null,
   "metodo": "ia",
-  "em": "2026-12-25T01:40:50.252Z",
-  "tentativas": 2
+  "em": "2026-12-26T15:53:10.932Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/executivo/secretaria-da-saude/concurso-n-39-2026-de-22-de-dezembro-de-2026-202612221335222742377614": {
   "cargos": [
    {
-    "nome": "Agente Técnico de Assistência à Saúde (Fisioterapeuta)",
+    "nome": "AGENTE TÉCNICO DE ASSISTÊNCIA À SAÚDE (FISIOTERAPEUTA)",
     "vagas": null
    }
   ],
   "vagas": null,
   "prova": null,
   "metodo": "ia",
-  "em": "2026-12-25T01:40:57.808Z",
-  "tentativas": 2
+  "em": "2026-12-26T15:53:26.345Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/municipios/sao-miguel-arcanjo/concurso-publico-02-2026-20261222315671242377322": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-12-25T01:41:03.621Z",
-  "tentativas": 2
+  "em": "2026-12-26T15:55:22.324Z",
+  "tentativas": 3
  },
  "https://diofe.portal.ap.gov.br/portal/visualizacoes/pdf/10210/#e:10210/#p:55": {
   "erro": "sem texto (PDF escaneado?)",

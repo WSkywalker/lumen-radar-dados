@@ -7011,12 +7011,12 @@
  },
  "https://diofe.portal.ap.gov.br/portal/visualizacoes/pdf/10210/#e:10210/#p:55": {
   "erro": "sem texto (PDF escaneado?)",
-  "em": "2026-12-25T16:47:06.678Z",
-  "tentativas": 2
+  "em": "2026-12-27T01:00:33.440Z",
+  "tentativas": 3
  },
  "https://diofe.portal.ap.gov.br/portal/visualizacoes/pdf/10210/#e:10210/#p:23": {
   "erro": "sem texto (PDF escaneado?)",
-  "em": "2026-12-25T16:47:07.864Z",
-  "tentativas": 2
+  "em": "2026-12-27T01:00:34.736Z",
+  "tentativas": 3
  }
 }

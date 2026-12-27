@@ -1,6 +1,6 @@
 [
  {
-  "testado_em": "2026-12-27T00:53:16.777Z",
+  "testado_em": "2026-12-27T16:15:10.165Z",
   "url": "https://api.queridodiario.org.br/gazettes?querystring=%22concurso%20p%C3%BAblico%22&published_since=2026-11-01&size=3&excerpt_size=300&number_of_excerpts=1",
   "status": 200,
   "total": 1479,
@@ -29,7 +29,7 @@
   ]
  },
  {
-  "testado_em": "2026-12-27T00:53:28.073Z",
+  "testado_em": "2026-12-27T16:15:23.390Z",
   "url": "https://queridodiario.org.br/api/gazettes?querystring=%22concurso%20p%C3%BAblico%22&published_since=2026-11-01&size=3&excerpt_size=300&number_of_excerpts=1",
   "status": 200,
   "total": 1479,
@@ -58,12 +58,12 @@
   ]
  },
  {
-  "testado_em": "2026-12-27T00:53:29.093Z",
+  "testado_em": "2026-12-27T16:15:24.320Z",
   "url": "https://api.queridodiario.ok.org.br/gazettes?querystring=%22concurso%20p%C3%BAblico%22&published_since=2026-11-01&size=3&excerpt_size=300&number_of_excerpts=1",
   "erro": "ERR_SSL_SSLV3_ALERT_HANDSHAKE_FAILURE"
  },
  {
-  "testado_em": "2026-12-27T00:53:29.267Z",
+  "testado_em": "2026-12-27T16:15:24.375Z",
   "url": "https://queridodiario.ok.org.br/api/gazettes?querystring=%22concurso%20p%C3%BAblico%22&published_since=2026-11-01&size=3&excerpt_size=300&number_of_excerpts=1",
   "status": 200,
   "total": 1479,

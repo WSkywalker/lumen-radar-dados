@@ -7023,5 +7023,26 @@
   "erro": "sem texto (PDF escaneado?)",
   "em": "2026-12-30T02:02:26.099Z",
   "tentativas": 2
+ },
+ "https://www.in.gov.br/web/dou/-/edital-n-2903-de-28-de-dezembro-de-2026-753313692": {
+  "cargos": [],
+  "vagas": null,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-12-30T17:16:21.835Z",
+  "tentativas": 1
+ },
+ "https://doe.sp.gov.br/executivo/secretaria-da-saude/concurso-n-40-2026-de-29-de-dezembro-de-2026-202612291335222742385693": {
+  "cargos": [
+   {
+    "nome": "AGENTE TÉCNICO DE ASSISTÊNCIA À SAÚDE (TERAPEUTA OCUPACIONAL)",
+    "vagas": null
+   }
+  ],
+  "vagas": null,
+  "prova": null,
+  "metodo": "ia",
+  "em": "2026-12-30T17:18:06.579Z",
+  "tentativas": 1
  }
 }

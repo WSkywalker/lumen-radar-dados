@@ -5365,176 +5365,6 @@
   "em": "2026-12-18T16:14:27.208Z",
   "tentativas": 3
  },
- "https://arquivos-site.institutoaocp.org.br/publicacoes/829460fe-d200-4218-8c64-ccad77a11f2f.pdf": {
-  "cargos": [
-   {
-    "nome": "Técnico de Laboratório - Área (Mecânica)",
-    "vagas": 2
-   },
-   {
-    "nome": "Técnico de Laboratório - Área (Química)",
-    "vagas": 3
-   },
-   {
-    "nome": "Técnico em Educação: Área Administração e Informação. Especialidade: Administrat",
-    "vagas": 26
-   },
-   {
-    "nome": "Técnico de Tecnologia da Informação",
-    "vagas": 4
-   },
-   {
-    "nome": "Técnico em Educação: Área Meio Ambiente e Fenômenos da Natureza. Especialidade: ",
-    "vagas": 3
-   },
-   {
-    "nome": "Administrador",
-    "vagas": 1
-   },
-   {
-    "nome": "Analista em Educação: Área Administração e Informação. Especialidade: Gestão Púb",
-    "vagas": 19
-   },
-   {
-    "nome": "Assistente Social",
-    "vagas": 3
-   },
-   {
-    "nome": "Bibliotecário - Documentalista",
-    "vagas": 4
-   },
-   {
-    "nome": "Contador",
-    "vagas": 5
-   },
-   {
-    "nome": "Economista",
-    "vagas": 1
-   },
-   {
-    "nome": "Médico - Área (Psiquiatra)",
-    "vagas": 1
-   },
-   {
-    "nome": "Nutricionista",
-    "vagas": 5
-   },
-   {
-    "nome": "Pedagogo",
-    "vagas": 4
-   },
-   {
-    "nome": "Psicólogo",
-    "vagas": 3
-   },
-   {
-    "nome": "Técnico em Assuntos Educacionais",
-    "vagas": 1
-   }
-  ],
-  "vagas": 91,
-  "prova": null,
-  "metodo": "regras",
-  "em": "2026-12-18T01:00:55.221Z",
-  "tentativas": 3
- },
- "https://arquivos-site.institutoaocp.org.br/publicacoes/f3490dd0-e410-42f6-b896-579e42cbe369.pdf": {
-  "cargos": [
-   {
-    "nome": "Administração",
-    "vagas": 2
-   },
-   {
-    "nome": "Artes - Música",
-    "vagas": 1
-   },
-   {
-    "nome": "Artes - Teatro",
-    "vagas": 1
-   },
-   {
-    "nome": "Artes Visuais",
-    "vagas": 1
-   },
-   {
-    "nome": "Biologia",
-    "vagas": 1
-   },
-   {
-    "nome": "Construção Civil",
-    "vagas": 1
-   },
-   {
-    "nome": "Educação",
-    "vagas": 1
-   },
-   {
-    "nome": "Educação Física",
-    "vagas": 1
-   },
-   {
-    "nome": "Eletrônica",
-    "vagas": 1
-   },
-   {
-    "nome": "Eletrotécnica",
-    "vagas": 1
-   },
-   {
-    "nome": "Engenharia da Computação",
-    "vagas": 2
-   },
-   {
-    "nome": "Engenharia de Produção",
-    "vagas": 1
-   },
-   {
-    "nome": "Engenharia Mecânica",
-    "vagas": 3
-   },
-   {
-    "nome": "Física",
-    "vagas": 2
-   },
-   {
-    "nome": "Geografia",
-    "vagas": 3
-   },
-   {
-    "nome": "História",
-    "vagas": 1
-   },
-   {
-    "nome": "Informática",
-    "vagas": 1
-   },
-   {
-    "nome": "Jogos Digitais",
-    "vagas": 1
-   },
-   {
-    "nome": "Letras - Inglês/Português",
-    "vagas": 4
-   },
-   {
-    "nome": "Matemática",
-    "vagas": 7
-   },
-   {
-    "nome": "Química",
-    "vagas": 1
-   },
-   {
-    "nome": "Sociologia",
-    "vagas": 3
-   }
-  ],
-  "vagas": 40,
-  "prova": null,
-  "metodo": "regras",
-  "em": "2026-12-18T16:14:16.825Z",
-  "tentativas": 3
- },
  "https://cdn.cebraspe.org.br/concursos/AGSUS_26_SNF/arquivos/50B3F5258C111C1D240FC4E750F4A72B6392970FD8A3513790DEB533691BCFA9.pdf": {
   "cargos": [
    {
@@ -7043,6 +6873,97 @@
   "prova": null,
   "metodo": "ia",
   "em": "2026-12-30T17:18:06.579Z",
+  "tentativas": 1
+ },
+ "https://www.cebraspe.org.br/concursos/AGU_26": {
+  "erro": "sem texto (PDF escaneado?)",
+  "em": "2026-12-31T01:58:06.690Z",
+  "tentativas": 1
+ },
+ "https://cdn.cebraspe.org.br/concursos/AGU_26_ENAP/arquivos/8CCBE90C930FA3007990EA60B165969C60F8F1CB2866F5928654FEECD9F021B4.pdf": {
+  "cargos": [
+   {
+    "nome": "Advogado da União",
+    "vagas": null
+   },
+   {
+    "nome": "Procurador da Fazenda Nacional",
+    "vagas": null
+   },
+   {
+    "nome": "Procurador Federal",
+    "vagas": null
+   },
+   {
+    "nome": "Procurador do Banco Central do Brasil",
+    "vagas": null
+   }
+  ],
+  "vagas": null,
+  "prova": null,
+  "metodo": "ia",
+  "em": "2026-12-31T01:59:49.231Z",
+  "tentativas": 1
+ },
+ "https://arquivos-site.institutoaocp.org.br/publicacoes/76695dc5-b163-412e-87ea-d291a3d0e159.pdf": {
+  "cargos": [],
+  "vagas": null,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-12-31T02:00:21.827Z",
+  "tentativas": 1
+ },
+ "https://arquivos-site.institutoaocp.org.br/publicacoes/e999618f-3099-4092-9e3e-28053bc7704c.pdf": {
+  "cargos": [],
+  "vagas": null,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-12-31T02:02:08.175Z",
+  "tentativas": 1
+ },
+ "https://cdn.cebraspe.org.br/concursos/AGU_26_ADVOGADO/arquivos/95238C8423D9B140878FFF03BB288E046F950E830C129B87FAFB76D0D5B0F2EA.pdf": {
+  "cargos": [
+   {
+    "nome": "Advogado da União",
+    "vagas": 50
+   }
+  ],
+  "vagas": 50,
+  "prova": null,
+  "metodo": "ia",
+  "em": "2026-12-31T02:02:51.025Z",
+  "tentativas": 1
+ },
+ "https://cdn.cebraspe.org.br/concursos/AGU_26_PROCURADOR_BCB/arquivos/F69AA8C6139AB78DE118922401A8B0CA79A6BF223F3A3956C6F76CF75482B9A5.pdf": {
+  "cargos": [],
+  "vagas": null,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-12-31T02:02:52.723Z",
+  "tentativas": 1
+ },
+ "https://cdn.cebraspe.org.br/concursos/AGU_26_PROCURADOR_FAZENDA/arquivos/7157CE3021A28C1EA7FA000379F9C6829CD22DCA06C1DCB57FC1BCDD37DA52B8.pdf": {
+  "cargos": [],
+  "vagas": null,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-12-31T02:02:54.200Z",
+  "tentativas": 1
+ },
+ "https://cdn.cebraspe.org.br/concursos/AGU_26_PROCURADOR_FEDERAL/arquivos/A353CC8D52C6E0181C5038427CDCEF588587FEC56811FC5B100E8F282EA82316.pdf": {
+  "cargos": [],
+  "vagas": null,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-12-31T02:02:55.676Z",
+  "tentativas": 1
+ },
+ "https://cdn.cebraspe.org.br/concursos/DPU_26_DEFENSOR/arquivos/0456741281038BF66F719809F2AD061E5775853ABB1F2164A725386E863E9175.pdf": {
+  "cargos": [],
+  "vagas": null,
+  "prova": null,
+  "metodo": "regras",
+  "em": "2026-12-31T02:02:57.147Z",
   "tentativas": 1
  }
 }

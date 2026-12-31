@@ -6851,16 +6851,16 @@
  },
  "https://ioes.dio.es.gov.br/portal/visualizacoes/pdf/11770/#e:11770/#p:77": {
   "erro": "sem texto (PDF escaneado?)",
-  "em": "2026-12-30T02:02:26.099Z",
-  "tentativas": 2
+  "em": "2026-12-31T17:28:13.875Z",
+  "tentativas": 3
  },
  "https://www.in.gov.br/web/dou/-/edital-n-2903-de-28-de-dezembro-de-2026-753313692": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-12-30T17:16:21.835Z",
-  "tentativas": 1
+  "em": "2026-12-31T17:27:52.724Z",
+  "tentativas": 2
  },
  "https://doe.sp.gov.br/executivo/secretaria-da-saude/concurso-n-40-2026-de-29-de-dezembro-de-2026-202612291335222742385693": {
   "cargos": [
@@ -6872,8 +6872,8 @@
   "vagas": null,
   "prova": null,
   "metodo": "ia",
-  "em": "2026-12-30T17:18:06.579Z",
-  "tentativas": 1
+  "em": "2026-12-31T17:28:12.183Z",
+  "tentativas": 2
  },
  "https://www.cebraspe.org.br/concursos/AGU_26": {
   "erro": "sem texto (PDF escaneado?)",
@@ -6964,6 +6964,19 @@
   "prova": null,
   "metodo": "regras",
   "em": "2026-12-31T02:02:57.147Z",
+  "tentativas": 1
+ },
+ "https://www.in.gov.br/web/dou/-/edital-n-78-de-28-de-dezembro-de-2026-753621064": {
+  "cargos": [
+   {
+    "nome": "Professor do Ensino Básico, Técnico e Tecnológico",
+    "vagas": 6
+   }
+  ],
+  "vagas": 6,
+  "prova": "2027-08-01",
+  "metodo": "ia",
+  "em": "2026-12-31T17:26:18.902Z",
   "tentativas": 1
  }
 }

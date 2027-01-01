@@ -6877,8 +6877,8 @@
  },
  "https://www.cebraspe.org.br/concursos/AGU_26": {
   "erro": "sem texto (PDF escaneado?)",
-  "em": "2026-12-31T01:58:06.690Z",
-  "tentativas": 1
+  "em": "2027-01-01T02:06:06.019Z",
+  "tentativas": 2
  },
  "https://cdn.cebraspe.org.br/concursos/AGU_26_ENAP/arquivos/8CCBE90C930FA3007990EA60B165969C60F8F1CB2866F5928654FEECD9F021B4.pdf": {
   "cargos": [
@@ -6902,24 +6902,24 @@
   "vagas": null,
   "prova": null,
   "metodo": "ia",
-  "em": "2026-12-31T01:59:49.231Z",
-  "tentativas": 1
+  "em": "2027-01-01T02:06:26.389Z",
+  "tentativas": 2
  },
  "https://arquivos-site.institutoaocp.org.br/publicacoes/76695dc5-b163-412e-87ea-d291a3d0e159.pdf": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-12-31T02:00:21.827Z",
-  "tentativas": 1
+  "em": "2027-01-01T02:08:45.169Z",
+  "tentativas": 2
  },
  "https://arquivos-site.institutoaocp.org.br/publicacoes/e999618f-3099-4092-9e3e-28053bc7704c.pdf": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-12-31T02:02:08.175Z",
-  "tentativas": 1
+  "em": "2027-01-01T02:08:46.492Z",
+  "tentativas": 2
  },
  "https://cdn.cebraspe.org.br/concursos/AGU_26_ADVOGADO/arquivos/95238C8423D9B140878FFF03BB288E046F950E830C129B87FAFB76D0D5B0F2EA.pdf": {
   "cargos": [
@@ -6931,40 +6931,50 @@
   "vagas": 50,
   "prova": null,
   "metodo": "ia",
-  "em": "2026-12-31T02:02:51.025Z",
-  "tentativas": 1
+  "em": "2027-01-01T02:06:51.719Z",
+  "tentativas": 2
  },
  "https://cdn.cebraspe.org.br/concursos/AGU_26_PROCURADOR_BCB/arquivos/F69AA8C6139AB78DE118922401A8B0CA79A6BF223F3A3956C6F76CF75482B9A5.pdf": {
-  "cargos": [],
+  "cargos": [
+   {
+    "nome": "Procurador do Banco Central do Brasil",
+    "vagas": null
+   }
+  ],
   "vagas": null,
   "prova": null,
-  "metodo": "regras",
-  "em": "2026-12-31T02:02:52.723Z",
-  "tentativas": 1
+  "metodo": "ia",
+  "em": "2027-01-01T02:07:32.695Z",
+  "tentativas": 2
  },
  "https://cdn.cebraspe.org.br/concursos/AGU_26_PROCURADOR_FAZENDA/arquivos/7157CE3021A28C1EA7FA000379F9C6829CD22DCA06C1DCB57FC1BCDD37DA52B8.pdf": {
-  "cargos": [],
-  "vagas": null,
+  "cargos": [
+   {
+    "nome": "Procurador da Fazenda Nacional",
+    "vagas": 50
+   }
+  ],
+  "vagas": 50,
   "prova": null,
-  "metodo": "regras",
-  "em": "2026-12-31T02:02:54.200Z",
-  "tentativas": 1
+  "metodo": "ia",
+  "em": "2027-01-01T02:08:40.245Z",
+  "tentativas": 2
  },
  "https://cdn.cebraspe.org.br/concursos/AGU_26_PROCURADOR_FEDERAL/arquivos/A353CC8D52C6E0181C5038427CDCEF588587FEC56811FC5B100E8F282EA82316.pdf": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-12-31T02:02:55.676Z",
-  "tentativas": 1
+  "em": "2027-01-01T02:08:42.028Z",
+  "tentativas": 2
  },
  "https://cdn.cebraspe.org.br/concursos/DPU_26_DEFENSOR/arquivos/0456741281038BF66F719809F2AD061E5775853ABB1F2164A725386E863E9175.pdf": {
   "cargos": [],
   "vagas": null,
   "prova": null,
   "metodo": "regras",
-  "em": "2026-12-31T02:02:57.147Z",
-  "tentativas": 1
+  "em": "2027-01-01T02:08:43.236Z",
+  "tentativas": 2
  },
  "https://www.in.gov.br/web/dou/-/edital-n-78-de-28-de-dezembro-de-2026-753621064": {
   "cargos": [

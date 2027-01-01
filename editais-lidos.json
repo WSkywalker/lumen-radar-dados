@@ -6855,25 +6855,22 @@
   "tentativas": 3
  },
  "https://www.in.gov.br/web/dou/-/edital-n-2903-de-28-de-dezembro-de-2026-753313692": {
-  "cargos": [],
-  "vagas": null,
-  "prova": null,
-  "metodo": "regras",
-  "em": "2026-12-31T17:27:52.724Z",
-  "tentativas": 2
+  "erro": "não baixou",
+  "em": "2027-01-01T17:51:02.886Z",
+  "tentativas": 3
  },
  "https://doe.sp.gov.br/executivo/secretaria-da-saude/concurso-n-40-2026-de-29-de-dezembro-de-2026-202612291335222742385693": {
   "cargos": [
    {
-    "nome": "AGENTE TÉCNICO DE ASSISTÊNCIA À SAÚDE (TERAPEUTA OCUPACIONAL)",
+    "nome": "Agente Técnico de Assistência à Saúde (Terapeuta Ocupacional)",
     "vagas": null
    }
   ],
   "vagas": null,
   "prova": null,
   "metodo": "ia",
-  "em": "2026-12-31T17:28:12.183Z",
-  "tentativas": 2
+  "em": "2027-01-01T17:52:35.458Z",
+  "tentativas": 3
  },
  "https://www.cebraspe.org.br/concursos/AGU_26": {
   "erro": "sem texto (PDF escaneado?)",

@@ -1,9 +1,9 @@
 [
  {
-  "testado_em": "2027-01-01T01:56:04.922Z",
+  "testado_em": "2027-01-01T17:41:12.984Z",
   "url": "https://api.queridodiario.org.br/gazettes?querystring=%22concurso%20p%C3%BAblico%22&published_since=2026-11-01&size=3&excerpt_size=300&number_of_excerpts=1",
   "status": 200,
-  "total": 1549,
+  "total": 1554,
   "exemplos": [
    {
     "cidade": "Petrolina",
@@ -29,10 +29,10 @@
   ]
  },
  {
-  "testado_em": "2027-01-01T01:56:48.757Z",
+  "testado_em": "2027-01-01T17:41:28.243Z",
   "url": "https://queridodiario.org.br/api/gazettes?querystring=%22concurso%20p%C3%BAblico%22&published_since=2026-11-01&size=3&excerpt_size=300&number_of_excerpts=1",
   "status": 200,
-  "total": 1549,
+  "total": 1554,
   "exemplos": [
    {
     "cidade": "Petrolina",
@@ -58,15 +58,15 @@
   ]
  },
  {
-  "testado_em": "2027-01-01T01:57:07.537Z",
+  "testado_em": "2027-01-01T17:41:45.686Z",
   "url": "https://api.queridodiario.ok.org.br/gazettes?querystring=%22concurso%20p%C3%BAblico%22&published_since=2026-11-01&size=3&excerpt_size=300&number_of_excerpts=1",
   "erro": "ERR_SSL_SSLV3_ALERT_HANDSHAKE_FAILURE"
  },
  {
-  "testado_em": "2027-01-01T01:57:07.626Z",
+  "testado_em": "2027-01-01T17:41:45.878Z",
   "url": "https://queridodiario.ok.org.br/api/gazettes?querystring=%22concurso%20p%C3%BAblico%22&published_since=2026-11-01&size=3&excerpt_size=300&number_of_excerpts=1",
   "status": 200,
-  "total": 1549,
+  "total": 1554,
   "exemplos": [
    {
     "cidade": "Petrolina",
